@@ -22,7 +22,7 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 | Navigation tabs | 15 | Table below |
 | External tools installed | 58 | Only Gradescope is course-relevant (see tabs) |
 | Gradescope assignments | 0 released | `canvas/gradescope/INDEX.md` |
-| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | `canvas/her-submissions/FEEDBACK.md` (her handwritten scans of PS1, PS2, PS3 are kept out of git: they carry her name). The instructor's PS5 key (comment attachment) is in git with a transcription of its handwritten answers: `canvas/her-submissions/PS5_key_answers.md` |
+| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | Kept out of this public repo: the instructor's comments on her work, her handwritten scans (PS1-PS3) and the annotated PS5 key PDF. The PS5 key's answers are transcribed, without anything personal, in `canvas/her-submissions/PS5_key_answers.md` |
 
 ## Files (73)
 
@@ -138,7 +138,7 @@ Text extraction: `pdftotext -layout`. Files whose PDFs draw ↔ as two glyphs al
 
 ## Discussion: Logic Lounge
 
-Opening post by the instructor links the P. D. Magnus lectures and edition (captured in `canvas/external/`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The five reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are saved in `canvas/files/discussion-images/`; descriptions in `canvas/files/discussion-images/DESCRIPTIONS.md`.
+Opening post by the instructor links the P. D. Magnus lectures and edition (captured in `canvas/external/`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The five reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are kept local only (other students' posts; the repo is public); descriptions in `canvas/files/discussion-images/DESCRIPTIONS.md`.
 
 ## Navigation tabs (15)
 

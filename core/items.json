@@ -1288,7 +1288,7 @@
   },
   "answer": "D",
   "why": "Instructor key. Two separate existentials: one funder who trusts J.D. and one who does not. One x cannot do both.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-1; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1333,7 +1333,7 @@
   },
   "answer": "C",
   "why": "Instructor key. \"Only\" marks a necessary condition: if J.D. trusts x, x is a senator or a funder.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; original had two correct answers (a and d); rewritten as single-answer with (d) replaced by a new distractor",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/PS5_key_answers.md; original had two correct answers (a and d); rewritten as single-answer with (d) replaced by a new distractor",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1378,7 +1378,7 @@
   },
   "answer": "D",
   "why": "Instructor key: ¬(P ∧ ¬Q) is equivalent to P → Q, so this says the same as ∀x[Tjx → (Sx ∨ Fx)].",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; original had two correct answers (a and d); rewritten as single-answer with (a) replaced by a new distractor",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/PS5_key_answers.md; original had two correct answers (a and d); rewritten as single-answer with (a) replaced by a new distractor",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1423,7 +1423,7 @@
   },
   "answer": "D",
   "why": "Instructor key. Rxj: x threatens J.D. Tmx: Marco trusts x.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-3; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course"
  },
  {
@@ -1439,7 +1439,7 @@
   },
   "answer": "C",
   "why": "Instructor key. \"Exactly one\" needs at least one (∨) and not both (¬∧).",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-4; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1484,7 +1484,7 @@
   },
   "answer": "C",
   "why": "Instructor key. \"P unless Q\" is ¬Q → P: if J.D. does not threaten the funder, the funder trusts Marco.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-5; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-5; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1529,7 +1529,7 @@
   },
   "answer": "D",
   "why": "Instructor key. If there is a funder who trusts J.D., then some such funder also trusts Marco.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-6; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-6; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1574,7 +1574,7 @@
   },
   "answer": "D",
   "why": "Instructor key. ¬∀x(A → B) is ∃x(A ∧ ¬B): a funder who trusts Marco and not J.D.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-7; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-7; answer from instructor key canvas/her-submissions/PS5_key_answers.md; choices reordered",
   "origin": "course"
  },
  {
@@ -1590,7 +1590,7 @@
   },
   "answer": "B",
   "why": "Instructor key: Oeh ∧ ¬Ahe. \"But\" is ∧. Ahe: Walter would accept money from Elliott.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-1; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1635,7 +1635,7 @@
   },
   "answer": "B",
   "why": "Instructor key: ∃x(Rhx ∧ ¬Ahx). An existential takes ∧, and Walter is the one respecting and refusing.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-3; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1680,7 +1680,7 @@
   },
   "answer": "B",
   "why": "Instructor key: ∀x(Ogx → Wxg). \"Only\" puts working for Gus after the arrow. The key marks ∀x(Wxg → Ogx) wrong.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-4; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1725,7 +1725,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∀x[Rmx → ∃y(Dy ∧ Oxy)]. The person in debt can differ for each x, so ∃y sits inside the ∀x.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-7; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-7; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1770,7 +1770,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∃x(Vax ∧ Kjx). Kjx: Jean took x captive. Vax: Armin spoke up for x.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-11; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-11; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1815,7 +1815,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∃x(Cx ∧ Vax ∧ ¬Tax). One captive x: Armin spoke up for x and does not trust x.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-13; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-13; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1860,7 +1860,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∃x(Sx ∧ ∃y(Vxy ∧ Kyx)). Kyx: y took the Scout x captive. The Scout x is the one speaking up.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-14; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-14; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1905,7 +1905,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∀x[Tex → ∃y(Cy ∧ Vxy)]. Tex: Eren trusts x. The captive may differ for each x.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-15; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-15; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -1950,7 +1950,7 @@
   },
   "answer": "D",
   "why": "Instructor key (same shape, with a fresh variable for the second captive). z must have spoken up for some captive of its own; the y from the antecedent is out of scope there.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-16; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-16; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course"
  },
  {
@@ -1966,7 +1966,7 @@
   },
   "answer": "A",
   "why": "Instructor key: ∀x(Lx → ∃y(Ly ∧ Txy)). ∀x∃y Txy is the key's answer only when the domain is lawyers.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-1; answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -2011,7 +2011,7 @@
   },
   "answer": "C",
   "why": "Instructor key: T then F. Each lawyer questioned a witness, but no one witness was questioned by both lawyers.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; key's formulas rewritten in the standard ∀x(Lx → …) shape; turned into MC",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-2; answer from instructor key canvas/her-submissions/PS5_key_answers.md; key's formulas rewritten in the standard ∀x(Lx → …) shape; turned into MC",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -2103,7 +2103,7 @@
   },
   "answer": "D",
   "why": "Instructor key. Without the brackets the quantifier only reaches Lx, so the x in Qxb is free.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; turned into MC",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-3; answer from instructor key canvas/her-submissions/PS5_key_answers.md; turned into MC",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -2136,7 +2136,7 @@
   },
   "answer": "C",
   "why": "Instructor key: the inner part is ∃y Qny. The inner ∃x rebinds x, so Qnx is not about the lawyer.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; fourth choice added",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-4; answer from instructor key canvas/her-submissions/PS5_key_answers.md; fourth choice added",
   "origin": "course"
  },
  {
@@ -2152,7 +2152,7 @@
   },
   "answer": "B",
   "why": "Instructor key: ∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]. The witness x does the trusting: Txy. The key marks Tyx wrong.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-5 (iii); answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-5 (iii); answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",
@@ -2213,7 +2213,7 @@
   },
   "answer": "C",
   "why": "Instructor key: ∃y(Wy ∧ Tyn). The witness does the trusting, so Tyn; an existential takes ∧.",
-  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-6 (iii); answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+  "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-6 (iii); answer from instructor key canvas/her-submissions/PS5_key_answers.md; free response in the original, turned into MC with new distractors",
   "origin": "course",
   "check": {
    "kind": "pl",

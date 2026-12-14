@@ -28,7 +28,7 @@ o += `| Calendar events (assignment dates) | ${cal.length} | Same dates as the a
 o += `| Navigation tabs | ${tabs.length} | Table below |\n`;
 o += `| External tools installed | ${tools.length} | Only Gradescope is course-relevant (see tabs) |\n`;
 o += `| Gradescope assignments | 0 released | \`canvas/gradescope/INDEX.md\` |\n`;
-o += `| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | \`canvas/her-submissions/FEEDBACK.md\` (her handwritten scans of PS1, PS2, PS3 are kept out of git: they carry her name). The instructor's PS5 key (comment attachment) is in git with a transcription of its handwritten answers: \`canvas/her-submissions/PS5_key_answers.md\` |\n\n`;
+o += `| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | Kept out of this public repo: the instructor's comments on her work, her handwritten scans (PS1-PS3) and the annotated PS5 key PDF. The PS5 key's answers are transcribed, without anything personal, in \`canvas/her-submissions/PS5_key_answers.md\` |\n\n`;
 o += `## Files (${files.length})\n\n| Canvas id | Name | Folder | Original | Text copy |\n|---|---|---|---|---|\n`;
 for (const f of files) {
   const orig = all.find(p => p.includes("/" + f._id + "_")) || "MISSING";
@@ -44,7 +44,7 @@ for (const a of asg) {
 }
 o += `\n## Announcements (${anns.length})\n\n| Posted | Title | Link |\n|---|---|---|\n`;
 for (const a of anns) o += `| ${a.posted_at.slice(0, 10)} | ${a.title} | ${a.html_url} |\n`;
-o += `\n## Discussion: Logic Lounge\n\nOpening post by the instructor links the P. D. Magnus lectures and edition (captured in \`canvas/external/\`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The five reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are saved in \`canvas/files/discussion-images/\`; descriptions in \`canvas/files/discussion-images/DESCRIPTIONS.md\`.\n\n`;
+o += `\n## Discussion: Logic Lounge\n\nOpening post by the instructor links the P. D. Magnus lectures and edition (captured in \`canvas/external/\`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The five reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are kept local only (other students' posts; the repo is public); descriptions in \`canvas/files/discussion-images/DESCRIPTIONS.md\`.\n\n`;
 o += `## Navigation tabs (${tabs.length})\n\n| Tab | Captured |\n|---|---|\n`;
 const tabNote: Record<string, string> = { Home: "Syllabus view; see Syllabus", Announcements: "Yes", Assignments: "Yes", Discussions: "Yes", Grades: "Used only for weighting; the syllabus gives the weights. Scores not copied.", People: "Not copied (other students' names)", Files: "Yes, all", Syllabus: "Yes", Namecoach: "Not course content", "Library Course Reserves": "Not opened; the textbooks are in Files", "Microsoft Education": "Not course content", Collaborations: "Not opened (no collaborations linked anywhere)", "Course Analytics": "Not course content", "Course Evaluations": "Not course content", Gradescope: "Opened: no released assignments (canvas/gradescope/INDEX.md)" };
 for (const t of tabs) o += `| ${t.label} | ${tabNote[t.label] || "Not captured"} |\n`;

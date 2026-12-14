@@ -6,15 +6,13 @@ Everything from Canvas for the Emory PHIL 110 (Introduction to Logic, Fall 2026)
 
 ## Option 1: Google Antigravity (recommended)
 
-The repo is private. Use the repo link the owner sent you (below it is written `<repo URL>`; it ends in `/phil110-final-study`).
+You need only the repo's HTTPS link, the one you were sent (on the GitHub page: green **Code** button > **HTTPS**; it ends in `/phil110-final-study.git`). Below it is written `<repo URL>`. No GitHub account or login is needed.
 
-1. Get access: the repo owner adds your GitHub account as a collaborator. Accept the email invite (or open github.com/notifications).
-2. Sign in to GitHub on your computer so git can clone a private repo. Easiest: install GitHub Desktop and sign in, or run `gh auth login` if you have the GitHub CLI. (Antigravity's agent can also run `gh auth login` for you and show you the one-time code.)
-3. In Antigravity, open a new workspace and tell the agent: **"Clone <repo URL>.git and open the folder."** Or run `git clone <repo URL>.git` in a terminal and open the folder in Antigravity. Clone it rather than downloading a ZIP: a clone gets updates, a ZIP does not.
-4. With the folder open, tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point the agent there and tell it to run `git pull` at the start of every session, so new material shows up on its own.
-5. Your progress is saved in `tutor/progress.md` on your computer. It is never pushed.
+1. In Antigravity, open a new workspace and tell the agent: **"Clone <repo URL> and open the folder."** Or run `git clone <repo URL>` in a terminal and open the folder in Antigravity. Clone it rather than downloading a ZIP: a clone gets updates, a ZIP does not.
+2. With the folder open, tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point the agent there and tell it to run `git pull` at the start of every session, so new material shows up on its own.
+3. Your progress is saved in `tutor/progress.md` on your computer. It is never pushed.
 
-No time for setup? Download the ZIP from the repo page (Code > Download ZIP), unzip it, open the folder in Antigravity, and do step 4. You will not get updates that way.
+No time for setup? Download the ZIP from the repo page (Code > Download ZIP), unzip it, open the folder in Antigravity, and do step 2. You will not get updates that way.
 
 ## Option 2: Claude Code
 
@@ -58,5 +56,5 @@ Clone or download the repo, give Cowork the folder, and say: "Follow PROJECT-INS
 
 ## Notes
 
-- This repo is private. Keep it inside the class.
+- This repo is public. It holds no student names or grades; the course materials belong to their authors.
 - Text copies of the course PDFs keep the logic symbols. Files ending `.layout.txt` keep table columns but can split ↔ across two lines.

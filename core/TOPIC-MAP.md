@@ -31,7 +31,7 @@ Teaching order for the night before: K12 → K14 → K13 → K10 → K09 → K11
 - **Valid:** "An argument is valid if and only if it is impossible for its premises to all be true while its conclusion is simultaneously false." (H2)
 - **Sound:** "An argument is sound if and only if it is valid and it has all true premises." (H2)
 - Valid also means: the premises plus the negation of the conclusion are jointly impossible (H3). So an argument with jointly impossible premises, or with a necessary conclusion, is valid.
-- Form vs content: validity due to form is what SL and PL capture (H4, Pitt ch. 4). Instructor's comment on PS3: "the scope of necessity in english is bigger than the scope of tautology in SL" (`canvas/her-submissions/FEEDBACK.md`).
+- Form vs content: validity due to form is what SL and PL capture (H4, Pitt ch. 4). Instructor's comment on PS3: "the scope of necessity in english is bigger than the scope of tautology in SL" (comment on a PS3 submission; not in this public repo).
 - **Trap:** thinking a valid argument needs true premises or a true conclusion.
 - Sources: H1, H2, H3, H4; Pitt ch. 1-4; Slides 2, 3_revised, 4.
 

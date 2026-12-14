@@ -2,3 +2,10 @@
 *.wav
 # The student's own handwritten submission scans carry her name; kept local only.
 canvas/her-submissions/*__submitted__*
+# The repo is public: the instructor's private comments on the student's work, her annotated PS5 key,
+# and other students' discussion images stay local only.
+canvas/her-submissions/FEEDBACK.md
+canvas/her-submissions/*.pdf
+canvas/files/discussion-images/*.png
+canvas/files/discussion-images/*.webp
+canvas/files/discussion-images/*.jpeg
