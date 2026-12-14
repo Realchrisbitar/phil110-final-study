@@ -158,3 +158,22 @@ a: 1
 
 - Venn diagrams (syllabus, Sep 24, "Canvas handout"): no Venn handout is in the course files. Low priority.
 - Identity (=) and definite descriptions: not in the Pitt edition's chapters 1-34 and not on the mock.
+
+## Practice exercises and where their solutions are
+
+The Dec 14 announcement says to work the textbook's practice exercises and check them against the Calgary solutions (`canvas/text/Calgary-Edition-and-Solution/16852345_forallxyyc-solutions.txt`). The solutions booklet is numbered by Calgary chapter. Chapters with the same title:
+
+| Skill | Pitt chapter | Calgary chapter (solutions) |
+|---|---|---|
+| K02 | 11 Semantic concepts | 12 Semantic concepts |
+| K05 | 10 Complete truth tables; 13 Partial truth tables | 11 Complete truth tables; 15 Partial truth tables |
+| K06 | 15 Basic rules for SL | 17 Basic rules for TFL |
+| K07 | 17 Additional rules; 19 Derived rules | 19 Additional rules for TFL; 21 Derived rules |
+| K09 | 22 Sentences with one quantifier | 24 Sentences with one quantifier |
+| K10 | 23 Multiple generality | 25 Multiple generality |
+| K11 | 24 Sentences of PL | 27 Sentences of FOL |
+| K12 | 26 Truth in PL | 31 Truth in FOL |
+| K14 | 27 Semantic concepts; 28 Using interpretations | 32 Semantic concepts; 33 Using interpretations |
+| K15 | 30 Basic rules for PL; 32 Conversion of quantifiers | 36 Basic rules for FOL; 38 Conversion of quantifiers |
+
+Matching is by chapter title only; exercise numbers can differ between the editions. Skip Calgary exercises that use identity (=) or definite descriptions.

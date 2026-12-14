@@ -81,6 +81,7 @@ Parked: <tangents>
 ## Course gotchas
 
 - Chapter numbers mean the Pitt edition (`canvas/text/root/16847634_ForAll_X_Pitt_edition.txt`). The Calgary edition and its solutions (`canvas/text/Calgary-Edition-and-Solution/`) number chapters differently; the instructor points to the Calgary solutions for practice answers.
+- The Calgary book and its solutions say TFL and FOL for SL and PL, and label some rules differently: Calgary's ¬E (from A and ¬A get ⊥) is Pitt's ⊥I; Calgary's X (explosion) is Pitt's ⊥E; Calgary's IP (assume ¬A, get ⊥, conclude A) is Pitt's ¬E. When you use a Calgary solution, translate the labels to the Pitt names. Calgary chapters on identity and definite descriptions are not in this course.
 - In the Pitt rules, ¬E is the rule "assume ¬A, derive ⊥, conclude A". That is not the same as ⊥E (from ⊥, anything). See `core/RULES.md`.
 - The course PDFs draw ↔ as two glyphs. In `*.layout.txt` copies you may see "←" with "→" on another line; read it as ↔.
 - Predicate-logic natural deduction was only touched briefly at the end (Dec 3 announcement), and the mock final has no PL proof. Teach it last and lightly.
