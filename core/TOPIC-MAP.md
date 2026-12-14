@@ -108,8 +108,8 @@ Teaching order for the night before: K12 → K14 → K13 → K10 → K09 → K11
 - Atomic: an N-place predicate followed by exactly N terms (H19). Mock Q4: with R two-place and F one-place, only `∀x(Rxa → Fx)` is a sentence.
 - Bound vs free (H19): "A variable, x, in a sentence of PL, is bound iff it occurs within the scope of a quantifier, ∀x or ∃x, whose associated variable is x." Otherwise free. A quantifier binds only free occurrences of its variable.
 - Mock Q3: in `∀x(Rxy → ∃y Sxy)` only the y in Rxy is free; the ∃y begins after the arrow.
-- Closed (no free variables) vs open. Translations must be closed. On the exam, "sentence of PL" means a closed one (mock Q4, option B has a free y).
-- **Traps:** H19 calls open expressions "sentences" too (Gallow's convention), but the mock and Pitt ch. 24 count only closed ones as sentences. Wrong arity (`Rx` with a two-place R; `Fxa` with a one-place F).
+- Closed (no free variables) vs open (H19; Pitt ch. 24). Translations must be closed. The mock key treats only the closed choice as "a sentence of PL" (Q4: option B has a free y and is marked wrong).
+- **Traps:** H19 and Pitt ch. 24 both call open expressions "open sentences", yet the mock key counts only the closed one as a sentence. On the exam, when asked for "a sentence of PL", pick the closed one with the right arity. Wrong arity (`Rx` with a two-place R; `Fxa` with a one-place F).
 - Sources: H19; Pitt ch. 24; Slides S19; `canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt`.
 
 ## K12 Interpretations and truth

@@ -85,3 +85,5 @@ Parked: <tangents>
 - In the Pitt rules, ¬E is the rule "assume ¬A, derive ⊥, conclude A". That is not the same as ⊥E (from ⊥, anything). See `core/RULES.md`.
 - The course PDFs draw ↔ as two glyphs. In `*.layout.txt` copies you may see "←" with "→" on another line; read it as ↔.
 - Predicate-logic natural deduction was only touched briefly at the end (Dec 3 announcement), and the mock final has no PL proof. Teach it last and lightly.
+- "Sentence of PL": H19 and Pitt ch. 24 call formulas with free variables "open sentences", but the mock key (Q4) counts only the closed one as "a sentence of PL". Teach her to pick the closed sentence with the right arity on the exam, and to know the textbook's open/closed terms.
+- The PS5 key is handwritten; its transcription is in `canvas/her-submissions/PS5_key_answers.md` (green = correct, purple = wrong). Some subscripts were hard to read; check a formula's logic before you rely on it.

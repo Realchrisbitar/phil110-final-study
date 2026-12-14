@@ -1,0 +1,6986 @@
+[
+  {
+    "id": "MF-01",
+    "skill": "K02",
+    "section": "concepts-syntax",
+    "stem": "An SL argument has a contradiction among its premises. What follows about the argument?",
+    "choices": {
+      "A": "It is sound if its conclusion happens to be true.",
+      "B": "It is valid only if its conclusion is a tautology.",
+      "C": "It is valid, whatever its conclusion.",
+      "D": "It is invalid whenever its conclusion can be false."
+    },
+    "answer": "C",
+    "why": "No valuation makes all the premises true, so none is a counterexample. (Pitt ch. 11)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q1; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-02",
+    "skill": "K02",
+    "section": "concepts-syntax",
+    "stem": "A and B are contingent SL sentences. A and B have the same truth value on every valuation. Which sentence must be a tautology?",
+    "choices": {
+      "A": "A∧B",
+      "B": "A ↔ ¬B",
+      "C": "A∨B",
+      "D": "A↔B"
+    },
+    "answer": "D",
+    "why": "They agree on every row, including rows where both are false. (Pitt chs. 8, 11)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q2; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-03",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "In ∀x(Rxy → ∃y Sxy), which variable occurrences are free?",
+    "choices": {
+      "A": "Only the y in Rxy.",
+      "B": "Both occurrences of y in the atomic formulas.",
+      "C": "Only the x in Sxy.",
+      "D": "None of the occurrences."
+    },
+    "answer": "A",
+    "why": "The inner existential begins after the arrow. The outer universal covers both occurrences of x. (H19, Pitt ch. 24)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q3; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-04",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "Which is a sentence of PL if R is a two-place predicate, F is a one-place predicate, and a is a name?",
+    "choices": {
+      "A": "∀x(Rx → Fx)",
+      "B": "∀x(Rxy → Fx)",
+      "C": "∀x(Rxa → Fxa)",
+      "D": "∀x(Rxa → Fx)"
+    },
+    "answer": "D",
+    "why": "The first argument of R is bound and its second is a name. Both predicates have the right number of terms. (H19, Pitt ch. 24)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q4; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-05",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "Use the proof below for questions 5–7.\n1  (P ∨ Q) → (R ∧ S)   Premise\n2      P   Assumption (→I)\n3      P∨Q   ∨I 2\n4      ________   →E 1, 3\n5      S   ________\n6  ________   →I 2–5\nWhich formula belongs on line 4?",
+    "choices": {
+      "A": "R∧S",
+      "B": "P∨Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "A",
+    "why": "Conditional elimination gives the entire consequent of line 1. (Pitt ch. 15)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q5; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-06",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "Use the proof below for questions 5–7.\n1  (P ∨ Q) → (R ∧ S)   Premise\n2      P   Assumption (→I)\n3      P∨Q   ∨I 2\n4      ________   →E 1, 3\n5      S   ________\n6  ________   →I 2–5\nWhich justification belongs on line 5?",
+    "choices": {
+      "A": "∧I 4",
+      "B": "∧E 1",
+      "C": "∧E 4",
+      "D": "→E 1, 3"
+    },
+    "answer": "C",
+    "why": "Line 4 is the conjunction whose right conjunct is S. Applying →E to 1 and 3 gives the whole conjunction. (Pitt ch. 15)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q6; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-07",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "Use the proof below for questions 5–7.\n1  (P ∨ Q) → (R ∧ S)   Premise\n2      P   Assumption (→I)\n3      P∨Q   ∨I 2\n4      ________   →E 1, 3\n5      S   ________\n6  ________   →I 2–5\nWhich argument does the completed proof establish, using just its stated premise?",
+    "choices": {
+      "A": "(P ∨ Q) → (R ∧ S) ∴ P → S",
+      "B": "(P ∨ Q) → (R ∧ S) ∴ S",
+      "C": "P ∴ (R ∧ S) → (P ∨ Q)",
+      "D": "(P ∨ Q) → (R ∧ S) ∴ S → P"
+    },
+    "answer": "A",
+    "why": "Discharging the assumption P gives P → S. S by itself still depends on P. (Pitt chs. 14–15)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q7; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-08",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Domain: people / Ex: x is an editor. / Wx: x is a writer. / Rxy: x recommends y. / a: Ari\nOnly editors recommend Ari.",
+    "choices": {
+      "A": "∃x(Ex ∧ Rxa)",
+      "B": "∀x(Rxa → Ex)",
+      "C": "∀x(Rax → Ex)",
+      "D": "∀x(Ex → Rxa)"
+    },
+    "answer": "B",
+    "why": "Being an editor is a necessary condition for recommending Ari. (Pitt chs. 22–23)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q8; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-09",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Domain: people / Ex: x is an editor. / Wx: x is a writer. / Rxy: x recommends y. / a: Ari\nSome writer recommends an editor who does not recommend that writer.",
+    "choices": {
+      "A": "∃x∃y[(Wx ∧ Ey) → (Rxy ∧ ¬Ryx)]",
+      "B": "∃x∃y[Wx ∧ Ey ∧ Rxy ∧ ¬Ryx]",
+      "C": "∃x∃y[Wx ∧ Ey ∧ Rxy ∧ ¬Ryy]",
+      "D": "∃x∃y[Wx ∧ Ey ∧ Ryx ∧ ¬Rxy]"
+    },
+    "answer": "B",
+    "why": "One writer and one editor must witness all four conjuncts. The last relation goes from the editor back to the writer. (Pitt ch. 23)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q9; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-10",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Domain: people / Ex: x is an editor. / Wx: x is a writer. / Rxy: x recommends y. / a: Ari\nEvery writer is recommended by at least one editor.",
+    "choices": {
+      "A": "∀x[Ex → ∃y(Wy ∧ Rxy)]",
+      "B": "∀x[Wx → ∃y(Ey ∧ Ryx)]",
+      "C": "∃y[Ey ∧ ∀x(Wx → Ryx)]",
+      "D": "∀x[Wx → ∃y(Ey ∧ Rxy)]"
+    },
+    "answer": "B",
+    "why": "The editor can vary with the writer. In Ryx the editor is the one recommending. (H21, Pitt ch. 23)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q10; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-11",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Domain: people / Ex: x is an editor. / Wx: x is a writer. / Rxy: x recommends y. / a: Ari\nWhich English sentence translates ¬∀x(Ex → Rxa)?",
+    "choices": {
+      "A": "Ari does not recommend every editor.",
+      "B": "No editor recommends Ari.",
+      "C": "Some editor does not recommend Ari.",
+      "D": "Someone who recommends Ari is not an editor."
+    },
+    "answer": "C",
+    "why": "The counterexample to the universal is an editor who fails to recommend Ari. (Pitt chs. 22–23)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q11; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-12",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Domain: people / Ex: x is an editor. / Wx: x is a writer. / Rxy: x recommends y. / a: Ari\nAnyone who recommends a writer also recommends an editor.",
+    "choices": {
+      "A": "∀x[∃y(Wy ∧ Ryx) → ∃z(Ez ∧ Rxz)]",
+      "B": "∃z[Ez ∧ ∀x(∃y(Wy ∧ Rxy) → Rxz)]",
+      "C": "∀x[∃y(Wy ∧ Rxy) → ∃z(Ez ∧ Rxz)]",
+      "D": "∀x∃y[(Wy ∧ Rxy) → (Ey ∧ Rxy)]"
+    },
+    "answer": "C",
+    "why": "The writer and editor can be different, and the editor can depend on the recommender. (Pitt ch. 23)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q12; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-13",
+    "skill": "K12",
+    "section": "extensions-equivalence",
+    "stem": "Two names a and b pick out the same person. Which pair must agree in truth value in that interpretation?",
+    "choices": {
+      "A": "Fa and Ga",
+      "B": "Rab and ∃x ¬Rxb",
+      "C": "Rab and ∀x Rax",
+      "D": "Rab and Raa"
+    },
+    "answer": "D",
+    "why": "Substituting a for b preserves the ordered pair denoted by the two terms. (H20, Pitt ch. 25)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q13; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-14",
+    "skill": "K12",
+    "section": "extensions-equivalence",
+    "stem": "No member of the domain is F. Which sentence must be true, whatever the extension of G?",
+    "choices": {
+      "A": "∀x(Fx → Gx)",
+      "B": "∀x(Gx → Fx)",
+      "C": "∃x(Fx ∧ Gx)",
+      "D": "∃x Gx"
+    },
+    "answer": "A",
+    "why": "No object can be F and fail to be G. (H21, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q14; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "entails": [
+            [
+              "¬∃x Fx"
+            ],
+            "∀x(Fx → Gx)"
+          ]
+        },
+        "B": {
+          "entails": [
+            [
+              "¬∃x Fx"
+            ],
+            "∀x(Gx → Fx)"
+          ]
+        },
+        "C": {
+          "entails": [
+            [
+              "¬∃x Fx"
+            ],
+            "∃x(Fx ∧ Gx)"
+          ]
+        },
+        "D": {
+          "entails": [
+            [
+              "¬∃x Fx"
+            ],
+            "∃x Gx"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-15",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ¬∀x∃y Rxy?",
+    "choices": {
+      "A": "∃x∀y ¬Rxy",
+      "B": "∃x∃y ¬Rxy",
+      "C": "∀x∃y ¬Rxy",
+      "D": "∀y∃x ¬Rxy"
+    },
+    "answer": "A",
+    "why": "Move ¬ inward: ¬∀x∃y Rxy becomes ∃x¬∃y Rxy, then ∃x∀y ¬Rxy. One missing pair alone would not do: that x might still bear R to another object. (H20–H21, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q15; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∀x∃y Rxy",
+            "∃x∀y ¬Rxy"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∀x∃y Rxy",
+            "∃x∃y ¬Rxy"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∀x∃y Rxy",
+            "∀x∃y ¬Rxy"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∀x∃y Rxy",
+            "∀y∃x ¬Rxy"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-16",
+    "skill": "K14",
+    "section": "extensions-equivalence",
+    "stem": "One interpretation makes A and B both true. Another makes A true and B false. What do these two findings establish?",
+    "choices": {
+      "A": "Neither A nor B entails the other.",
+      "B": "A is a tautology, and B is contingent.",
+      "C": "A and B are jointly satisfiable, and A does not entail B.",
+      "D": "A entails B, and B does not entail A."
+    },
+    "answer": "C",
+    "why": "The first interpretation shows joint satisfiability. The second refutes A entailing B. Neither settles the reverse direction. (Pitt chs. 27–28)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q16; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final"
+  },
+  {
+    "id": "MF-17",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain : 1, 2, and 3 / F : 1 and 3 / G : 2 and 3 / R : ⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 2⟩ / a : 1 / b : 2\nWhich sentence is true in the interpretation above?",
+    "choices": {
+      "A": "Rab ∧ Rba",
+      "B": "Rba ∧ ¬Rab",
+      "C": "¬Rab ∧ ¬Rba",
+      "D": "Rab ∧ ¬Rba"
+    },
+    "answer": "D",
+    "why": "The pair ⟨1,2⟩ occurs, and ⟨2,1⟩ does not. (H20, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q17; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              3
+            ],
+            "G": [
+              2,
+              3
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 2
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "Rab ∧ Rba"
+        },
+        "B": {
+          "true": "Rba ∧ ¬Rab"
+        },
+        "C": {
+          "true": "¬Rab ∧ ¬Rba"
+        },
+        "D": {
+          "true": "Rab ∧ ¬Rba"
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-18",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain : 1, 2, and 3 / F : 1 and 3 / G : 2 and 3 / R : ⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 2⟩ / a : 1 / b : 2\nIn order, what are the truth values of ∀x(Fx → Gx) and ∃x(Fx ∧ Gx)?",
+    "choices": {
+      "A": "True, true",
+      "B": "False, false",
+      "C": "True, false",
+      "D": "False, true"
+    },
+    "answer": "D",
+    "why": "Object 1 is F but not G. Object 3 belongs to both extensions. (H20–H21, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q18; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              3
+            ],
+            "G": [
+              2,
+              3
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 2
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "∀x(Fx → Gx)"
+            },
+            {
+              "true": "∃x(Fx ∧ Gx)"
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "false": "∀x(Fx → Gx)"
+            },
+            {
+              "false": "∃x(Fx ∧ Gx)"
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "∀x(Fx → Gx)"
+            },
+            {
+              "false": "∃x(Fx ∧ Gx)"
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "false": "∀x(Fx → Gx)"
+            },
+            {
+              "true": "∃x(Fx ∧ Gx)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-19",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain : 1, 2, and 3 / F : 1 and 3 / G : 2 and 3 / R : ⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 2⟩ / a : 1 / b : 2\nWhich claim about R is true?",
+    "choices": {
+      "A": "Some object relates to every object, but not every object relates to something.",
+      "B": "Every object is the second member of at least one R pair.",
+      "C": "Every object relates to some object, but none relates to every object.",
+      "D": "Some object relates to itself."
+    },
+    "answer": "C",
+    "why": "Each of 1, 2 and 3 starts a pair, none starts pairs to all three, and no pair ends in 1. (H21, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q19; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              3
+            ],
+            "G": [
+              2,
+              3
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 2
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "∃x∀y Rxy ∧ ¬∀x∃y Rxy"
+        },
+        "B": {
+          "true": "∀x∃y Ryx"
+        },
+        "C": {
+          "true": "∀x∃y Rxy ∧ ¬∃x∀y Rxy"
+        },
+        "D": {
+          "true": "∃x Rxx"
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-20",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain : 1, 2, and 3 / F : 1 and 3 / G : 2 and 3 / R : ⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 2⟩ / a : 1 / b : 2\nWhich single change would make ∀x∃y Ryx true?",
+    "choices": {
+      "A": "Add ⟨3,3⟩ to R.",
+      "B": "Add ⟨2,2⟩ to R.",
+      "C": "Add ⟨1,3⟩ to R.",
+      "D": "Add ⟨2,1⟩ to R."
+    },
+    "answer": "D",
+    "why": "For ∀x∃y Ryx, each object must occur second in at least one pair. The only missing second member is 1. Adding ⟨2,1⟩ supplies it. (H20–H21, Pitt ch. 26)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q20; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "true": "∀x∃y Ryx",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2,
+                3
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "B": {
+          "true": "∀x∃y Ryx",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2,
+                3
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "C": {
+          "true": "∀x∃y Ryx",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2,
+                3
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "D": {
+          "true": "∀x∃y Ryx",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2,
+                3
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-21",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "A blank after a predicate means that it is true of no objects or ordered pairs.\nWhich interpretation is a counterexample to ∀x(Fx → Gx), ∃x Gx ∴ ∃x Fx? The domain is 1 and 2.",
+    "choices": {
+      "A": "F: 1 / G: 2",
+      "B": "F: (blank) / G: 2",
+      "C": "F: (blank) / G: (blank)",
+      "D": "F: 1 / G: 1"
+    },
+    "answer": "B",
+    "why": "F is true of nothing and G is true of 2. So ∀x(Fx → Gx) and ∃x Gx are both true, while ∃x Fx is false. (Pitt ch. 28)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q21; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt; table choices flattened to one line, (blank) = true of nothing",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "∀x(Fx → Gx)",
+              "∃x Gx"
+            ],
+            "∃x Fx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "F": [
+                1
+              ],
+              "G": [
+                2
+              ]
+            },
+            "names": {}
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "∀x(Fx → Gx)",
+              "∃x Gx"
+            ],
+            "∃x Fx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "F": [],
+              "G": [
+                2
+              ]
+            },
+            "names": {}
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "∀x(Fx → Gx)",
+              "∃x Gx"
+            ],
+            "∃x Fx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "F": [],
+              "G": []
+            },
+            "names": {}
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "∀x(Fx → Gx)",
+              "∃x Gx"
+            ],
+            "∃x Fx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "F": [
+                1
+              ],
+              "G": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-22",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "A blank after a predicate means that it is true of no objects or ordered pairs.\nThe domain is 1 and 2. Which interpretation makes ∀x∃y Rxy true and ∃y∀x Rxy false?",
+    "choices": {
+      "A": "R : ⟨1, 1⟩, ⟨1, 2⟩",
+      "B": "R : ⟨1, 2⟩, ⟨2, 1⟩",
+      "C": "R : (blank)",
+      "D": "R : ⟨1, 1⟩, ⟨2, 1⟩"
+    },
+    "answer": "B",
+    "why": "With ⟨1,2⟩ and ⟨2,1⟩, each object relates to something, so ∀x∃y Rxy is true. But no single y is related to by both 1 and 2, so ∃y∀x Rxy is false. (H20–H21, Pitt chs. 26, 28)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q22; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt; table choices flattened to one line, (blank) = true of nothing",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "∀x∃y Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "false": "∃y∀x Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "∀x∃y Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "false": "∃y∀x Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "∀x∃y Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": []
+                },
+                "names": {}
+              }
+            },
+            {
+              "false": "∃y∀x Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": []
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "∀x∃y Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "false": "∃y∀x Rxy",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "R": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-23",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which set of sentences is jointly satisfiable?",
+    "choices": {
+      "A": "∀x(Fx → ¬Gx), ∃x(Fx ∧ Gx)",
+      "B": "∀x(Fx → Gx), ∀x(Fx → ¬Gx), ∃x Gx",
+      "C": "∀x(Fx → Gx), ∃x(Fx ∧ ¬Gx)",
+      "D": "∀x(Fx ∨ Gx), ∃x(¬Fx ∧ ¬Gx)"
+    },
+    "answer": "B",
+    "why": "Domain 1, F blank, G: 1 makes all three true: nothing is F, so both universals hold, and 1 is G. (H21, Pitt ch. 28)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q23; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "sat": [
+            "∀x(Fx → ¬Gx)",
+            "∃x(Fx ∧ Gx)"
+          ]
+        },
+        "B": {
+          "sat": [
+            "∀x(Fx → Gx)",
+            "∀x(Fx → ¬Gx)",
+            "∃x Gx"
+          ]
+        },
+        "C": {
+          "sat": [
+            "∀x(Fx → Gx)",
+            "∃x(Fx ∧ ¬Gx)"
+          ]
+        },
+        "D": {
+          "sat": [
+            "∀x(Fx ∨ Gx)",
+            "∃x(¬Fx ∧ ¬Gx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MF-24",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which row makes Pm ∧ ¬∀x Px true on interpretation I and false on interpretation J? Both interpretations have domain 1 and 2, and m refers to 1 in both.",
+    "choices": {
+      "A": "I: P : 1 · J: P : 1 and 2",
+      "B": "I: P : 2 · J: P : 1",
+      "C": "I: P : 1 · J: P : 1",
+      "D": "I: P : 1 and 2 · J: P : 2"
+    },
+    "answer": "A",
+    "why": "On I, Pm is true and 2 makes ∀x Px false, so the conjunction is true. On J, P is true of 1 and 2, so ∀x Px is true and the conjunction is false. (Pitt ch. 28)",
+    "source": "canvas/text/Exams/17640045_Mock_Final.txt Q24; answer and reasoning from canvas/text/Exams/17640044_Mock_Final_Key.txt; table choices flattened to one line, (blank) = true of nothing",
+    "origin": "mock-final",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            },
+            {
+              "false": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    2
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            },
+            {
+              "false": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            },
+            {
+              "false": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            },
+            {
+              "false": "Pm ∧ ¬∀x Px",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    2
+                  ]
+                },
+                "names": {
+                  "m": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-1",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nSome funders trust J.D., and some don't.",
+    "choices": {
+      "A": "∃x(Fx ∧ Tjx) ∧ ∃y(Fy ∧ ¬Tjy)",
+      "B": "∃x(Fx ∧ Txj) ∧ ¬∃y(Fy ∧ Tyj)",
+      "C": "∃x[Fx ∧ (Txj ∧ ¬Txj)]",
+      "D": "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)"
+    },
+    "answer": "D",
+    "why": "Instructor key. Two separate existentials: one funder who trusts J.D. and one who does not. One x cannot do both.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Fx ∧ Tjx) ∧ ∃y(Fy ∧ ¬Tjy)",
+            "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Fx ∧ Txj) ∧ ¬∃y(Fy ∧ Tyj)",
+            "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x[Fx ∧ (Txj ∧ ¬Txj)]",
+            "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)",
+            "∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-2a",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nJ.D. trusts only senators or funders.",
+    "choices": {
+      "A": "∀x[Tjx → (Sx ∧ Fx)]",
+      "B": "∀x[(Sx ∨ Fx) → Tjx]",
+      "C": "∀x[Tjx → (Sx ∨ Fx)]",
+      "D": "∃x[Tjx ∧ (Sx ∨ Fx)]"
+    },
+    "answer": "C",
+    "why": "Instructor key. \"Only\" marks a necessary condition: if J.D. trusts x, x is a senator or a funder.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; original had two correct answers (a and d); rewritten as single-answer with (d) replaced by a new distractor",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[Tjx → (Sx ∧ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Sx ∨ Fx) → Tjx]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[Tjx → (Sx ∨ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x[Tjx ∧ (Sx ∨ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-2b",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nJ.D. trusts only senators or funders.",
+    "choices": {
+      "A": "∀x[(Sx ∨ Fx) → Tjx]",
+      "B": "¬∃x[Tjx ∧ (Sx ∨ Fx)]",
+      "C": "∀x[Tjx → (Sx ∧ Fx)]",
+      "D": "¬∃x[Tjx ∧ ¬(Sx ∨ Fx)]"
+    },
+    "answer": "D",
+    "why": "Instructor key: ¬(P ∧ ¬Q) is equivalent to P → Q, so this says the same as ∀x[Tjx → (Sx ∨ Fx)].",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; original had two correct answers (a and d); rewritten as single-answer with (a) replaced by a new distractor",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[(Sx ∨ Fx) → Tjx]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x[Tjx ∧ (Sx ∨ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[Tjx → (Sx ∧ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∃x[Tjx ∧ ¬(Sx ∨ Fx)]",
+            "∀x[Tjx → (Sx ∨ Fx)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-3",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nWhich sentence translates ∀x[(Sx ∧ Rxj) → Tmx]?",
+    "choices": {
+      "A": "Every senator Marco trusts threatens J.D.",
+      "B": "Marco trusts every senator J.D. threatens.",
+      "C": "Every senator who threatens J.D. trusts Marco.",
+      "D": "Marco trusts every senator who threatens J.D."
+    },
+    "answer": "D",
+    "why": "Instructor key. Rxj: x threatens J.D. Tmx: Marco trusts x.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PS5-1-4",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nEvery senator who funds the campaign trusts exactly one of J.D. and Marco.",
+    "choices": {
+      "A": "∀x[(Sx ∧ Fx) → Txj] ∨ ∀x[(Sx ∧ Fx) → Txm]",
+      "B": "∀x[(Sx ∧ Fx) → (Txj ∨ Txm)]",
+      "C": "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]",
+      "D": "∀x[(Sx ∧ Fx) → ¬(Txj ∧ Txm)]"
+    },
+    "answer": "C",
+    "why": "Instructor key. \"Exactly one\" needs at least one (∨) and not both (¬∧).",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[(Sx ∧ Fx) → Txj] ∨ ∀x[(Sx ∧ Fx) → Txm]",
+            "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Sx ∧ Fx) → (Txj ∨ Txm)]",
+            "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]",
+            "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x[(Sx ∧ Fx) → ¬(Txj ∧ Txm)]",
+            "∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-5",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nEvery funder trusts Marco unless J.D. threatens them.",
+    "choices": {
+      "A": "∀x[(Fx ∧ Rjx) → ¬Txm]",
+      "B": "∀x[(Fx ∧ ¬Rxj) → Txm]",
+      "C": "∀x[(Fx ∧ ¬Rjx) → Txm]",
+      "D": "∀x[(Fx ∧ ¬Rjx) → Tmx]"
+    },
+    "answer": "C",
+    "why": "Instructor key. \"P unless Q\" is ¬Q → P: if J.D. does not threaten the funder, the funder trusts Marco.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-5; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[(Fx ∧ Rjx) → ¬Txm]",
+            "∀x[(Fx ∧ ¬Rjx) → Txm]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Fx ∧ ¬Rxj) → Txm]",
+            "∀x[(Fx ∧ ¬Rjx) → Txm]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[(Fx ∧ ¬Rjx) → Txm]",
+            "∀x[(Fx ∧ ¬Rjx) → Txm]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x[(Fx ∧ ¬Rjx) → Tmx]",
+            "∀x[(Fx ∧ ¬Rjx) → Txm]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-6",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nIf any funders trust J.D., at least one of them also trusts Marco.",
+    "choices": {
+      "A": "∀x[(Fx ∧ Txj) → Txm]",
+      "B": "∃x(Fx ∧ Txj) → ∃y(Fy ∧ Tym)",
+      "C": "∃x[(Fx ∧ Txj) ∧ Txm]",
+      "D": "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]"
+    },
+    "answer": "D",
+    "why": "Instructor key. If there is a funder who trusts J.D., then some such funder also trusts Marco.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-6; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[(Fx ∧ Txj) → Txm]",
+            "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Fx ∧ Txj) → ∃y(Fy ∧ Tym)",
+            "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x[(Fx ∧ Txj) ∧ Txm]",
+            "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]",
+            "∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-1-7",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Key: domain = people involved in the campaign; Sx: x is a senator; Fx: x is a funder; Rxy: x threatens y; Txy: x trusts y; j: J.D.; m: Marco.\nWhich sentence translates ¬∀x[(Fx ∧ Txm) → Txj]?",
+    "choices": {
+      "A": "Some funder whom Marco trusts isn't trusted by J.D.",
+      "B": "Some funder trusts J.D. but doesn't trust Marco.",
+      "C": "No funder who trusts Marco trusts J.D.",
+      "D": "Some funder trusts Marco but doesn't trust J.D."
+    },
+    "answer": "D",
+    "why": "Instructor key. ¬∀x(A → B) is ∃x(A ∧ ¬B): a funder who trusts Marco and not J.D.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 1-7; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PS5-2-1",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people in the story; Dx: x is in debt; Oxy: x has offered money to y; Axy: x would accept money from y; Wxy: x would work for y; Rxy: x respects y; h: Walter; e: Elliott; g: Gus; j: Jesse; m: Mike.\nElliott has offered Walter money, but Walter won't take it from him.",
+    "choices": {
+      "A": "Ohe ∧ ¬Ahe",
+      "B": "Oeh ∧ ¬Ahe",
+      "C": "Oeh ∧ ¬Aeh",
+      "D": "Oeh → ¬Ahe"
+    },
+    "answer": "B",
+    "why": "Instructor key: Oeh ∧ ¬Ahe. \"But\" is ∧. Ahe: Walter would accept money from Elliott.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "Ohe ∧ ¬Ahe",
+            "Oeh ∧ ¬Ahe"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "Oeh ∧ ¬Ahe",
+            "Oeh ∧ ¬Ahe"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "Oeh ∧ ¬Aeh",
+            "Oeh ∧ ¬Ahe"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "Oeh → ¬Ahe",
+            "Oeh ∧ ¬Ahe"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-3",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people in the story; Dx: x is in debt; Oxy: x has offered money to y; Axy: x would accept money from y; Wxy: x would work for y; Rxy: x respects y; h: Walter; e: Elliott; g: Gus; j: Jesse; m: Mike.\nThere is someone Walter respects whose money he won't take.",
+    "choices": {
+      "A": "∃x(Rxh ∧ ¬Ahx)",
+      "B": "∃x(Rhx ∧ ¬Ahx)",
+      "C": "∃x(Rhx → ¬Ahx)",
+      "D": "∃x(Rhx ∧ ¬Axh)"
+    },
+    "answer": "B",
+    "why": "Instructor key: ∃x(Rhx ∧ ¬Ahx). An existential takes ∧, and Walter is the one respecting and refusing.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Rxh ∧ ¬Ahx)",
+            "∃x(Rhx ∧ ¬Ahx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Rhx ∧ ¬Ahx)",
+            "∃x(Rhx ∧ ¬Ahx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Rhx → ¬Ahx)",
+            "∃x(Rhx ∧ ¬Ahx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Rhx ∧ ¬Axh)",
+            "∃x(Rhx ∧ ¬Ahx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-4",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people in the story; Dx: x is in debt; Oxy: x has offered money to y; Axy: x would accept money from y; Wxy: x would work for y; Rxy: x respects y; h: Walter; e: Elliott; g: Gus; j: Jesse; m: Mike.\nGus has offered money only to people who are willing to work for him.",
+    "choices": {
+      "A": "∀x(Wxg → Ogx)",
+      "B": "∀x(Ogx → Wxg)",
+      "C": "∃x(Ogx ∧ Wxg)",
+      "D": "∀x(Ogx → Wgx)"
+    },
+    "answer": "B",
+    "why": "Instructor key: ∀x(Ogx → Wxg). \"Only\" puts working for Gus after the arrow. The key marks ∀x(Wxg → Ogx) wrong.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x(Wxg → Ogx)",
+            "∀x(Ogx → Wxg)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x(Ogx → Wxg)",
+            "∀x(Ogx → Wxg)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Ogx ∧ Wxg)",
+            "∀x(Ogx → Wxg)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x(Ogx → Wgx)",
+            "∀x(Ogx → Wxg)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-7",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people in the story; Dx: x is in debt; Oxy: x has offered money to y; Axy: x would accept money from y; Wxy: x would work for y; Rxy: x respects y; h: Walter; e: Elliott; g: Gus; j: Jesse; m: Mike.\nEveryone Mike respects has offered money to someone in debt.",
+    "choices": {
+      "A": "∀x[Rmx → ∃y(Dy ∧ Oxy)]",
+      "B": "∀x[Rmx → ∃y(Dy → Oxy)]",
+      "C": "∀x[Rxm → ∃y(Dy ∧ Oxy)]",
+      "D": "∃y[Dy ∧ ∀x(Rmx → Oxy)]"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∀x[Rmx → ∃y(Dy ∧ Oxy)]. The person in debt can differ for each x, so ∃y sits inside the ∀x.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-7; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[Rmx → ∃y(Dy ∧ Oxy)]",
+            "∀x[Rmx → ∃y(Dy ∧ Oxy)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[Rmx → ∃y(Dy → Oxy)]",
+            "∀x[Rmx → ∃y(Dy ∧ Oxy)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[Rxm → ∃y(Dy ∧ Oxy)]",
+            "∀x[Rmx → ∃y(Dy ∧ Oxy)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃y[Dy ∧ ∀x(Rmx → Oxy)]",
+            "∀x[Rmx → ∃y(Dy ∧ Oxy)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-11",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people in the conflict; Sx: x is a Scout; Cx: x is a captive; Kxy: x took y captive; Vxy: x spoke up for y; Txy: x trusts y; e: Eren; h: Historia; a: Armin; j: Jean; m: Mikasa.\nArmin spoke up for someone Jean had taken captive.",
+    "choices": {
+      "A": "∃x(Vax ∧ Kjx)",
+      "B": "∃x(Vax ∧ Kxj)",
+      "C": "∃x(Vxa ∧ Kjx)",
+      "D": "∀x(Kjx → Vax)"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∃x(Vax ∧ Kjx). Kjx: Jean took x captive. Vax: Armin spoke up for x.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-11; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Vax ∧ Kjx)",
+            "∃x(Vax ∧ Kjx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Vax ∧ Kxj)",
+            "∃x(Vax ∧ Kjx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Vxa ∧ Kjx)",
+            "∃x(Vax ∧ Kjx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x(Kjx → Vax)",
+            "∃x(Vax ∧ Kjx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-13",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people in the conflict; Sx: x is a Scout; Cx: x is a captive; Kxy: x took y captive; Vxy: x spoke up for y; Txy: x trusts y; e: Eren; h: Historia; a: Armin; j: Jean; m: Mikasa.\nArmin spoke up for a captive he did not trust.",
+    "choices": {
+      "A": "∃x(Cx ∧ Vax ∧ ¬Tax)",
+      "B": "∀x[(Cx ∧ Vax) → ¬Tax]",
+      "C": "∃x(Cx → (Vax ∧ ¬Tax))",
+      "D": "∃x(Cx ∧ Vxa ∧ ¬Txa)"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∃x(Cx ∧ Vax ∧ ¬Tax). One captive x: Armin spoke up for x and does not trust x.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-13; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Cx ∧ Vax ∧ ¬Tax)",
+            "∃x(Cx ∧ Vax ∧ ¬Tax)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Cx ∧ Vax) → ¬Tax]",
+            "∃x(Cx ∧ Vax ∧ ¬Tax)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Cx → (Vax ∧ ¬Tax))",
+            "∃x(Cx ∧ Vax ∧ ¬Tax)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Cx ∧ Vxa ∧ ¬Txa)",
+            "∃x(Cx ∧ Vax ∧ ¬Tax)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-14",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people in the conflict; Sx: x is a Scout; Cx: x is a captive; Kxy: x took y captive; Vxy: x spoke up for y; Txy: x trusts y; e: Eren; h: Historia; a: Armin; j: Jean; m: Mikasa.\nA Scout spoke up for someone who had once taken that Scout captive.",
+    "choices": {
+      "A": "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))",
+      "B": "∀x(Sx → ∃y(Vxy ∧ Kyx))",
+      "C": "∃x∃y(Sx ∧ Vyx ∧ Kyx)",
+      "D": "∃x(Sx ∧ ∃y(Vxy ∧ Kxy))"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∃x(Sx ∧ ∃y(Vxy ∧ Kyx)). Kyx: y took the Scout x captive. The Scout x is the one speaking up.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-14; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))",
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x(Sx → ∃y(Vxy ∧ Kyx))",
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x∃y(Sx ∧ Vyx ∧ Kyx)",
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kxy))",
+            "∃x(Sx ∧ ∃y(Vxy ∧ Kyx))"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-15",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people in the conflict; Sx: x is a Scout; Cx: x is a captive; Kxy: x took y captive; Vxy: x spoke up for y; Txy: x trusts y; e: Eren; h: Historia; a: Armin; j: Jean; m: Mikasa.\nEveryone Eren trusts has spoken up for a captive.",
+    "choices": {
+      "A": "∀x[Tex → ∃y(Cy ∧ Vxy)]",
+      "B": "∀x∃y[Tex ∧ Cy ∧ Vxy]",
+      "C": "∀x[Txe → ∃y(Cy ∧ Vxy)]",
+      "D": "∃y[Cy ∧ ∀x(Tex → Vxy)]"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∀x[Tex → ∃y(Cy ∧ Vxy)]. Tex: Eren trusts x. The captive may differ for each x.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-15; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[Tex → ∃y(Cy ∧ Vxy)]",
+            "∀x[Tex → ∃y(Cy ∧ Vxy)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x∃y[Tex ∧ Cy ∧ Vxy]",
+            "∀x[Tex → ∃y(Cy ∧ Vxy)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[Txe → ∃y(Cy ∧ Vxy)]",
+            "∀x[Tex → ∃y(Cy ∧ Vxy)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃y[Cy ∧ ∀x(Tex → Vxy)]",
+            "∀x[Tex → ∃y(Cy ∧ Vxy)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-2-16",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people in the conflict; Sx: x is a Scout; Cx: x is a captive; Kxy: x took y captive; Vxy: x spoke up for y; Txy: x trusts y; e: Eren; h: Historia; a: Armin; j: Jean; m: Mikasa.\nAnyone who has spoken up for a captive trusts someone who has done the same.",
+    "choices": {
+      "A": "∀x[∃y(Cy ∧ Vxy) → ∃z(Tzx ∧ ∃w(Cw ∧ Vzw))]",
+      "B": "∀x[∃y(Cy ∧ Vxy) → ∃z(Txz ∧ Vzy)]",
+      "C": "∃x[∃y(Cy ∧ Vxy) ∧ ∃z(Txz ∧ ∃w(Cw ∧ Vzw))]",
+      "D": "∀x[∃y(Cy ∧ Vxy) → ∃z(Txz ∧ ∃w(Cw ∧ Vzw))]"
+    },
+    "answer": "D",
+    "why": "Instructor key (same shape, with a fresh variable for the second captive). z must have spoken up for some captive of its own; the y from the antecedent is out of scope there.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 2-16; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course"
+  },
+  {
+    "id": "PS5-3-1b",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\nTranslate \"Every lawyer trusts at least one lawyer\" when the domain is people at the hearing.",
+    "choices": {
+      "A": "∀x(Lx → ∃y(Ly ∧ Txy))",
+      "B": "∀x(Lx → ∃y(Ly → Txy))",
+      "C": "∃y(Ly ∧ ∀x(Lx → Txy))",
+      "D": "∀x∃y Txy"
+    },
+    "answer": "A",
+    "why": "Instructor key: ∀x(Lx → ∃y(Ly ∧ Txy)). ∀x∃y Txy is the key's answer only when the domain is lawyers.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-1; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x(Lx → ∃y(Ly ∧ Txy))",
+            "∀x(Lx → ∃y(Ly ∧ Txy))"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x(Lx → ∃y(Ly → Txy))",
+            "∀x(Lx → ∃y(Ly ∧ Txy))"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃y(Ly ∧ ∀x(Lx → Txy))",
+            "∀x(Lx → ∃y(Ly ∧ Txy))"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x∃y Txy",
+            "∀x(Lx → ∃y(Ly ∧ Txy))"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-3-2",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Nora and Blake are the only lawyers. Nora questioned Chen and no one else. Blake questioned Diaz and no one else. Chen and Diaz are two different witnesses. In order, what are the truth values of ∀x(Lx → ∃y(Wy ∧ Qxy)) (\"each lawyer questioned at least one witness\") and ∃y(Wy ∧ ∀x(Lx → Qxy)) (\"there is a witness whom every lawyer questioned\")?",
+    "choices": {
+      "A": "False, false",
+      "B": "False, true",
+      "C": "True, false",
+      "D": "True, true"
+    },
+    "answer": "C",
+    "why": "Instructor key: T then F. Each lawyer questioned a witness, but no one witness was questioned by both lawyers.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-2; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; key's formulas rewritten in the standard ∀x(Lx → …) shape; turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "ext": {
+            "L": [
+              1,
+              2
+            ],
+            "W": [
+              3,
+              4
+            ],
+            "Q": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          "names": {}
+        }
+      },
+      "options": {
+        "A": {
+          "all": [
+            {
+              "false": "∀x(Lx → ∃y(Wy ∧ Qxy))"
+            },
+            {
+              "false": "∃y(Wy ∧ ∀x(Lx → Qxy))"
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "false": "∀x(Lx → ∃y(Wy ∧ Qxy))"
+            },
+            {
+              "true": "∃y(Wy ∧ ∀x(Lx → Qxy))"
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "∀x(Lx → ∃y(Wy ∧ Qxy))"
+            },
+            {
+              "false": "∃y(Wy ∧ ∀x(Lx → Qxy))"
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "∀x(Lx → ∃y(Wy ∧ Qxy))"
+            },
+            {
+              "true": "∃y(Wy ∧ ∀x(Lx → Qxy))"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-3-3",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\n¬∃x Lx ∧ Qxb is meant to say \"No lawyer questioned Blake.\" Which version adds one pair of parentheses correctly?",
+    "choices": {
+      "A": "¬∃x Lx ∧ (Qxb)",
+      "B": "(¬∃x Lx) ∧ Qxb",
+      "C": "¬(∃x Lx ∧ Qxb)",
+      "D": "¬∃x(Lx ∧ Qxb)"
+    },
+    "answer": "D",
+    "why": "Instructor key. Without the brackets the quantifier only reaches Lx, so the x in Qxb is free.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-3; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "closed": "¬∃x Lx ∧ (Qxb)"
+        },
+        "B": {
+          "closed": "(¬∃x Lx) ∧ Qxb"
+        },
+        "C": {
+          "closed": "¬(∃x Lx ∧ Qxb)"
+        },
+        "D": {
+          "closed": "¬∃x(Lx ∧ Qxb)"
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-3-4",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\nWhich English sentence translates ∀x[Lx → (Txn ∧ ∃x Qnx)]? (Rewrite the inner quantifier with y first.)",
+    "choices": {
+      "A": "Some lawyer trusts Nora, and Nora questioned that lawyer.",
+      "B": "Every lawyer trusts Nora and was questioned by her.",
+      "C": "For each lawyer, that lawyer trusts Nora and Nora questioned someone.",
+      "D": "Every lawyer trusts Nora, and Nora questioned every person that lawyer trusts."
+    },
+    "answer": "C",
+    "why": "Instructor key: the inner part is ∃y Qny. The inner ∃x rebinds x, so Qnx is not about the lawyer.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-4; answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; fourth choice added",
+    "origin": "course"
+  },
+  {
+    "id": "PS5-3-5",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\nAs a rule, a witness trusts any lawyer who questioned them.",
+    "choices": {
+      "A": "∀x[Wx → ∀y((Ly ∧ Qyx) → Tyx)]",
+      "B": "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]",
+      "C": "∀x[Wx → ∃y(Ly ∧ Qyx ∧ Txy)]",
+      "D": "∀x∀y[(Wx ∧ Ly) → (Qyx ∧ Txy)]"
+    },
+    "answer": "B",
+    "why": "Instructor key: ∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]. The witness x does the trusting: Txy. The key marks Tyx wrong.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-5 (iii); answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Tyx)]",
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]",
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[Wx → ∃y(Ly ∧ Qyx ∧ Txy)]",
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x∀y[(Wx ∧ Ly) → (Qyx ∧ Txy)]",
+            "∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS5-3-6a",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\nWhich variable occurrence is free in ∃y(Wy ∧ Txy)?",
+    "choices": {
+      "A": "The y in Txy.",
+      "B": "The x in Txy.",
+      "C": "The y in Wy.",
+      "D": "None; the formula is closed."
+    },
+    "answer": "B",
+    "why": "∃y binds both y's. Nothing binds x, so the formula is open (the problem's hint says so).",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-6 (hint: open sentence); turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PS5-3-6c",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people at a hearing; Lx: x is a lawyer; Wx: x is a witness; Qxy: x questioned y; Txy: x trusts y; n: Nora; b: Blake.\nA witness trusts Nora.",
+    "choices": {
+      "A": "∃y(Wy ∧ Tny)",
+      "B": "∃y(Wy → Tyn)",
+      "C": "∃y(Wy ∧ Tyn)",
+      "D": "∀y(Wy → Tyn)"
+    },
+    "answer": "C",
+    "why": "Instructor key: ∃y(Wy ∧ Tyn). The witness does the trusting, so Tyn; an existential takes ∧.",
+    "source": "canvas/text/linked-in-assignments-announcements/17488128_PS5_.txt 3-6 (iii); answer from instructor key canvas/her-submissions/Problem-Set-5__comment-attachment__PS5_key_.pdf; free response in the original, turned into MC with new distractors",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃y(Wy ∧ Tny)",
+            "∃y(Wy ∧ Tyn)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃y(Wy → Tyn)",
+            "∃y(Wy ∧ Tyn)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃y(Wy ∧ Tyn)",
+            "∃y(Wy ∧ Tyn)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀y(Wy → Tyn)",
+            "∃y(Wy ∧ Tyn)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-2",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that ∀x(Ax → Bx), ∀x(Ax → Cx) do not entail ∃y(By ∧ Cy)? A blank predicate is true of nothing.",
+    "choices": {
+      "A": "Domain: 1 / A: 1 / B: 1 / C: 1",
+      "B": "Domain: 1 / A: (blank) / B: (blank) / C: (blank)",
+      "C": "Domain: 1 / A: 1 / B: 1 / C: (blank)",
+      "D": "Domain: 1 / A: (blank) / B: 1 / C: 1"
+    },
+    "answer": "B",
+    "why": "Instructor key. Nothing is A, so both universals are true. Nothing is both B and C, so the conclusion is false.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.2; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "∀x(Ax → Bx)",
+              "∀x(Ax → Cx)"
+            ],
+            "∃y(By ∧ Cy)"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "A": [
+                1
+              ],
+              "B": [
+                1
+              ],
+              "C": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "∀x(Ax → Bx)",
+              "∀x(Ax → Cx)"
+            ],
+            "∃y(By ∧ Cy)"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "A": [],
+              "B": [],
+              "C": []
+            },
+            "names": {}
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "∀x(Ax → Bx)",
+              "∀x(Ax → Cx)"
+            ],
+            "∃y(By ∧ Cy)"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "A": [
+                1
+              ],
+              "B": [
+                1
+              ],
+              "C": []
+            },
+            "names": {}
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "∀x(Ax → Bx)",
+              "∀x(Ax → Cx)"
+            ],
+            "∃y(By ∧ Cy)"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "A": [],
+              "B": [
+                1
+              ],
+              "C": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-3",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that Wa, Wb, Wc do not entail ∀w Ww?",
+    "choices": {
+      "A": "Domain: 1 / W: 1 / a: 1 / b: 1 / c: 1",
+      "B": "Domain: 1, 2 / W: 1 / a: 1 / b: 1 / c: 1",
+      "C": "Domain: 1, 2 / W: 1 / a: 1 / b: 2 / c: 1",
+      "D": "Domain: 1, 2 / W: 1 and 2 / a: 1 / b: 1 / c: 1"
+    },
+    "answer": "B",
+    "why": "Instructor key. All three names pick out 1, which is W. Object 2 has no name and is not W.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.3; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "Wa",
+              "Wb",
+              "Wc"
+            ],
+            "∀w Ww"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "W": [
+                1
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "Wa",
+              "Wb",
+              "Wc"
+            ],
+            "∀w Ww"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "W": [
+                1
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "Wa",
+              "Wb",
+              "Wc"
+            ],
+            "∀w Ww"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "W": [
+                1
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2,
+              "c": 1
+            }
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "Wa",
+              "Wb",
+              "Wc"
+            ],
+            "∀w Ww"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "W": [
+                1,
+                2
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 1,
+              "c": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-4",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that Zab, ∃y Zya do not entail Zba?",
+    "choices": {
+      "A": "Domain: 1, 2 / Z: ⟨1,2⟩, ⟨2,1⟩ / a: 1 / b: 2",
+      "B": "Domain: 1, 2 / Z: ⟨2,1⟩, ⟨1,1⟩ / a: 1 / b: 2",
+      "C": "Domain: 1, 2 / Z: ⟨1,2⟩ / a: 1 / b: 2",
+      "D": "Domain: 1, 2 / Z: ⟨1,2⟩, ⟨1,1⟩ / a: 1 / b: 2"
+    },
+    "answer": "D",
+    "why": "Instructor key. ⟨1,2⟩ makes Zab true, ⟨1,1⟩ makes ∃y Zya true, and ⟨2,1⟩ is missing, so Zba is false.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.4; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "Zab",
+              "∃y Zya"
+            ],
+            "Zba"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "Z": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "Zab",
+              "∃y Zya"
+            ],
+            "Zba"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "Z": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "Zab",
+              "∃y Zya"
+            ],
+            "Zba"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "Z": [
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "Zab",
+              "∃y Zya"
+            ],
+            "Zba"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "Z": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-6",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that ∀x Uxa, ∀y Oay do not entail ∀x Oxx?",
+    "choices": {
+      "A": "Domain: 1, 2 / U: ⟨1,1⟩, ⟨2,1⟩ / O: ⟨1,1⟩, ⟨1,2⟩, ⟨2,2⟩ / a: 1",
+      "B": "Domain: 1, 2 / U: ⟨1,1⟩, ⟨2,1⟩ / O: ⟨1,1⟩, ⟨2,2⟩ / a: 1",
+      "C": "Domain: 1, 2 / U: ⟨1,1⟩ / O: ⟨1,1⟩, ⟨1,2⟩ / a: 1",
+      "D": "Domain: 1, 2 / U: ⟨1,1⟩, ⟨2,1⟩ / O: ⟨1,1⟩, ⟨1,2⟩ / a: 1"
+    },
+    "answer": "D",
+    "why": "Instructor key. Every object bears U to 1, and 1 bears O to everything, but ⟨2,2⟩ is not in O.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.6; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "∀x Uxa",
+              "∀y Oay"
+            ],
+            "∀x Oxx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "U": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "O": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1
+            }
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "∀x Uxa",
+              "∀y Oay"
+            ],
+            "∀x Oxx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "U": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "O": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1
+            }
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "∀x Uxa",
+              "∀y Oay"
+            ],
+            "∀x Oxx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "U": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "O": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1
+            }
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "∀x Uxa",
+              "∀y Oay"
+            ],
+            "∀x Oxx"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "U": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "O": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-7",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that ∃x(Jx ∧ Kx), ∃x¬Kx, ∃x¬Jx do not entail ∃z(¬Jz ∧ ¬Kz)?",
+    "choices": {
+      "A": "Domain: 1, 2, 3 / J: 1 / K: 1",
+      "B": "Domain: 1, 2, 3 / J: 1 and 2 / K: 1 and 3",
+      "C": "Domain: 1, 2, 3 / J: 1, 2 and 3 / K: 1",
+      "D": "Domain: 1, 2 / J: 1 / K: 1 and 2"
+    },
+    "answer": "B",
+    "why": "Instructor key. 1 is J and K, 2 is not K, 3 is not J, and every object is J or K.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.7; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "∃x(Jx ∧ Kx)",
+              "∃x¬Kx",
+              "∃x¬Jx"
+            ],
+            "∃z(¬Jz ∧ ¬Kz)"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "J": [
+                1
+              ],
+              "K": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "∃x(Jx ∧ Kx)",
+              "∃x¬Kx",
+              "∃x¬Jx"
+            ],
+            "∃z(¬Jz ∧ ¬Kz)"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "J": [
+                1,
+                2
+              ],
+              "K": [
+                1,
+                3
+              ]
+            },
+            "names": {}
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "∃x(Jx ∧ Kx)",
+              "∃x¬Kx",
+              "∃x¬Jx"
+            ],
+            "∃z(¬Jz ∧ ¬Kz)"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "J": [
+                1,
+                2,
+                3
+              ],
+              "K": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "∃x(Jx ∧ Kx)",
+              "∃x¬Kx",
+              "∃x¬Jx"
+            ],
+            "∃z(¬Jz ∧ ¬Kz)"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "J": [
+                1
+              ],
+              "K": [
+                1,
+                2
+              ]
+            },
+            "names": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-A-8",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "Which interpretation shows that Lab → ∀x Lxb, ∃x Lxb do not entail Lbb?",
+    "choices": {
+      "A": "Domain: 1, 2, 3 / L: ⟨1,2⟩ / a: 1 / b: 2",
+      "B": "Domain: 1, 2, 3 / L: ⟨3,2⟩ / a: 1 / b: 2",
+      "C": "Domain: 1, 2, 3 / L: ⟨3,1⟩ / a: 1 / b: 2",
+      "D": "Domain: 1, 2, 3 / L: ⟨3,2⟩, ⟨2,2⟩ / a: 1 / b: 2"
+    },
+    "answer": "B",
+    "why": "Instructor key. Lab is false, so the conditional is true. ⟨3,2⟩ makes ∃x Lxb true. ⟨2,2⟩ is missing, so Lbb is false.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part A.8; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "Lab → ∀x Lxb",
+              "∃x Lxb"
+            ],
+            "Lbb"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "L": [
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "Lab → ∀x Lxb",
+              "∃x Lxb"
+            ],
+            "Lbb"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "L": [
+                [
+                  3,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "Lab → ∀x Lxb",
+              "∃x Lxb"
+            ],
+            "Lbb"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "L": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "Lab → ∀x Lxb",
+              "∃x Lxb"
+            ],
+            "Lbb"
+          ],
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "L": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 1,
+              "b": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-B-2",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"If some Democrat has done something illegal, then Trump hasn't done something illegal\" translates as ∃x(Dx ∧ Ix) → ¬Id. Which interpretation makes it false (and so shows it is not a tautology)? A blank predicate is true of nothing.",
+    "choices": {
+      "A": "Domain: 1 / D: (blank) / I: 1 / d: 1",
+      "B": "Domain: 1, 2 / D: 1 / I: 1 / d: 2",
+      "C": "Domain: 1 / D: 1 / I: (blank) / d: 1",
+      "D": "Domain: 1 / D: 1 / I: 1 / d: 1"
+    },
+    "answer": "D",
+    "why": "Instructor key. 1 is a Democrat who did something illegal, and Trump is 1, so the antecedent is true and the consequent false.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part B.2; answer from canvas/text/root/17640050_PS6_Key.txt (its \"false\" interpretation); distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "false": "∃x(Dx ∧ Ix) → ¬Id",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "D": [],
+              "I": [
+                1
+              ]
+            },
+            "names": {
+              "d": 1
+            }
+          }
+        },
+        "B": {
+          "false": "∃x(Dx ∧ Ix) → ¬Id",
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "D": [
+                1
+              ],
+              "I": [
+                1
+              ]
+            },
+            "names": {
+              "d": 2
+            }
+          }
+        },
+        "C": {
+          "false": "∃x(Dx ∧ Ix) → ¬Id",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "D": [
+                1
+              ],
+              "I": []
+            },
+            "names": {
+              "d": 1
+            }
+          }
+        },
+        "D": {
+          "false": "∃x(Dx ∧ Ix) → ¬Id",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "D": [
+                1
+              ],
+              "I": [
+                1
+              ]
+            },
+            "names": {
+              "d": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-B-8",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"No conservative Republican has done something illegal\" translates as ∀x[(Cx ∧ Rx) → ¬Ix]. Which interpretation makes it false (and so shows it is not a tautology)? A blank predicate is true of nothing.",
+    "choices": {
+      "A": "Domain: 1 / C: 1 / R: (blank) / I: 1",
+      "B": "Domain: 1 / C: 1 / R: 1 / I: (blank)",
+      "C": "Domain: 1 / C: (blank) / R: (blank) / I: 1",
+      "D": "Domain: 1 / C: 1 / R: 1 / I: 1"
+    },
+    "answer": "D",
+    "why": "Instructor key. 1 is a conservative Republican who did something illegal.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part B.8; answer from canvas/text/root/17640050_PS6_Key.txt (its \"false\" interpretation); distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "false": "∀x[(Cx ∧ Rx) → ¬Ix]",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "C": [
+                1
+              ],
+              "R": [],
+              "I": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        },
+        "B": {
+          "false": "∀x[(Cx ∧ Rx) → ¬Ix]",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "C": [
+                1
+              ],
+              "R": [
+                1
+              ],
+              "I": []
+            },
+            "names": {}
+          }
+        },
+        "C": {
+          "false": "∀x[(Cx ∧ Rx) → ¬Ix]",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "C": [],
+              "R": [],
+              "I": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        },
+        "D": {
+          "false": "∀x[(Cx ∧ Rx) → ¬Ix]",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "C": [
+                1
+              ],
+              "R": [
+                1
+              ],
+              "I": [
+                1
+              ]
+            },
+            "names": {}
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-B-9",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"If Joe Biden has done something illegal, then no Republican has done something illegal\" translates as Ij → ∀x(Rx → ¬Ix). Which interpretation makes it false (and so shows it is not a tautology)? A blank predicate is true of nothing.",
+    "choices": {
+      "A": "Domain: 1 / I: (blank) / R: 1 / j: 1",
+      "B": "Domain: 1 / I: 1 / R: (blank) / j: 1",
+      "C": "Domain: 1, 2 / I: 2 / R: 2 / j: 1",
+      "D": "Domain: 1 / I: 1 / R: 1 / j: 1"
+    },
+    "answer": "D",
+    "why": "Instructor key. Biden (1) did something illegal and is also a Republican who did, so the consequent fails.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part B.9; answer from canvas/text/root/17640050_PS6_Key.txt (its \"false\" interpretation); distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "false": "Ij → ∀x(Rx → ¬Ix)",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "I": [],
+              "R": [
+                1
+              ]
+            },
+            "names": {
+              "j": 1
+            }
+          }
+        },
+        "B": {
+          "false": "Ij → ∀x(Rx → ¬Ix)",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "I": [
+                1
+              ],
+              "R": []
+            },
+            "names": {
+              "j": 1
+            }
+          }
+        },
+        "C": {
+          "false": "Ij → ∀x(Rx → ¬Ix)",
+          "in": {
+            "domain": [
+              1,
+              2
+            ],
+            "ext": {
+              "I": [
+                2
+              ],
+              "R": [
+                2
+              ]
+            },
+            "names": {
+              "j": 1
+            }
+          }
+        },
+        "D": {
+          "false": "Ij → ∀x(Rx → ¬Ix)",
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "I": [
+                1
+              ],
+              "R": [
+                1
+              ]
+            },
+            "names": {
+              "j": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-B-0",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "To show that ∀x(Dx → Ix) is neither a tautology nor a contradiction, what do you need?",
+    "choices": {
+      "A": "A proof of it and a proof of its negation.",
+      "B": "Two interpretations: one that makes it true and one that makes it false.",
+      "C": "One interpretation that makes it true.",
+      "D": "One interpretation that makes it false."
+    },
+    "answer": "B",
+    "why": "Instructor key's worked solution gives a true interpretation and a false one. One interpretation settles only one half.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part B instructions and worked solution B.1; canvas/text/root/17640050_PS6_Key.txt; turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PS6-C-2",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"Kanye is a philosopher. No philosopher is friends with Kanye. Some philosopher is friends with themselves.\" translates as Pk, ∀x(Px → ¬Fxk), ∃y(Py ∧ Fyy). Which interpretation makes all of them true?",
+    "choices": {
+      "A": "Domain: 1, 2 / P: 1 and 2 / F: ⟨2,2⟩ / k: 1",
+      "B": "Domain: 1, 2 / P: 1 and 2 / F: ⟨2,1⟩, ⟨2,2⟩ / k: 1",
+      "C": "Domain: 1, 2 / P: 1 and 2 / F: ⟨1,1⟩ / k: 1",
+      "D": "Domain: 1, 2 / P: 1 / F: ⟨2,2⟩ / k: 1"
+    },
+    "answer": "A",
+    "why": "Instructor key. Kanye is 1. No one bears F to 1, and philosopher 2 is friends with itself.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part C.2; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "Pk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∀x(Px → ¬Fxk)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∃y(Py ∧ Fyy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "Pk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∀x(Px → ¬Fxk)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∃y(Py ∧ Fyy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "Pk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∀x(Px → ¬Fxk)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∃y(Py ∧ Fyy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "Pk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∀x(Px → ¬Fxk)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            },
+            {
+              "true": "∃y(Py ∧ Fyy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "P": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      2,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-C-5",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"Some athlete is a philosopher. No philosophers are quirky. Some athlete is quirky.\" translates as ∃x(Ax ∧ Px), ∀y(Py → ¬Qy), ∃z(Az ∧ Qz). Which interpretation makes all of them true?",
+    "choices": {
+      "A": "Domain: 1, 2 / A: 1 and 2 / P: 1 / Q: 2",
+      "B": "Domain: 1 / A: 1 / P: 1 / Q: 1",
+      "C": "Domain: 1, 2 / A: 1 and 2 / P: 1 and 2 / Q: 2",
+      "D": "Domain: 1, 2 / A: 1 / P: 1 / Q: 2"
+    },
+    "answer": "A",
+    "why": "Instructor key. Athlete 1 is a philosopher and not quirky; athlete 2 is quirky and not a philosopher.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part C.5; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "∃x(Ax ∧ Px)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∀y(Py → ¬Qy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∃z(Az ∧ Qz)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "∃x(Ax ∧ Px)",
+              "in": {
+                "domain": [
+                  1
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    1
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∀y(Py → ¬Qy)",
+              "in": {
+                "domain": [
+                  1
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    1
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∃z(Az ∧ Qz)",
+              "in": {
+                "domain": [
+                  1
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    1
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "∃x(Ax ∧ Px)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∀y(Py → ¬Qy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∃z(Az ∧ Qz)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1,
+                    2
+                  ],
+                  "P": [
+                    1,
+                    2
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "∃x(Ax ∧ Px)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∀y(Py → ¬Qy)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            },
+            {
+              "true": "∃z(Az ∧ Qz)",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "A": [
+                    1
+                  ],
+                  "P": [
+                    1
+                  ],
+                  "Q": [
+                    2
+                  ]
+                },
+                "names": {}
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-C-6",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"All quirky people are friends with some quirky person. Kanye is quirky. Kanye is friends with Lewis.\" translates as ∀x[Qx → ∃y(Qy ∧ Fxy)], Qk, Fkl. Which interpretation makes all of them true? A blank predicate is true of nothing.",
+    "choices": {
+      "A": "Domain: 1, 2 / Q: 1 and 2 / F: ⟨1,2⟩ / k: 1 / l: 2",
+      "B": "Domain: 1, 2 / Q: 1 / F: ⟨1,2⟩ / k: 1 / l: 2",
+      "C": "Domain: 1, 2 / Q: (blank) / F: ⟨1,1⟩ / k: 1 / l: 1",
+      "D": "Domain: 1, 2 / Q: 1 / F: ⟨1,1⟩ / k: 1 / l: 1"
+    },
+    "answer": "D",
+    "why": "Instructor key. Kanye and Lewis are both 1. The only quirky object, 1, is friends with itself.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part C.6; answer from canvas/text/root/17640050_PS6_Key.txt; distractors added",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "true": "∀x[Qx → ∃y(Qy ∧ Fxy)]",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            },
+            {
+              "true": "Qk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            },
+            {
+              "true": "Fkl",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1,
+                    2
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "∀x[Qx → ∃y(Qy ∧ Fxy)]",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            },
+            {
+              "true": "Qk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            },
+            {
+              "true": "Fkl",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 2
+                }
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "true": "∀x[Qx → ∃y(Qy ∧ Fxy)]",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            },
+            {
+              "true": "Qk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            },
+            {
+              "true": "Fkl",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "∀x[Qx → ∃y(Qy ∧ Fxy)]",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            },
+            {
+              "true": "Qk",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            },
+            {
+              "true": "Fkl",
+              "in": {
+                "domain": [
+                  1,
+                  2
+                ],
+                "ext": {
+                  "Q": [
+                    1
+                  ],
+                  "F": [
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "names": {
+                  "k": 1,
+                  "l": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PS6-C-1",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "\"No philosopher is quirky. Every philosopher is quirky.\" translates as ∀x(Px → ¬Qx), ∀y(Py → Qy). Are they jointly satisfiable?",
+    "choices": {
+      "A": "Yes: an interpretation with no philosophers makes both true.",
+      "B": "No: one sentence is the negation of the other.",
+      "C": "No: every interpretation makes one of them false.",
+      "D": "Yes, but only on an interpretation with an empty domain."
+    },
+    "answer": "A",
+    "why": "Instructor key: domain 1, P blank, Q blank. Both universals are vacuously true. Domains are never empty.",
+    "source": "canvas/text/linked-in-assignments-announcements/17572709_PS6.txt Part C.1 (worked solution); canvas/text/root/17640050_PS6_Key.txt; turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "MT-1",
+    "skill": "K03",
+    "section": "sl-basics",
+    "stem": "Key: I: Yuri hates ice cream. C: Yuri hates cake. R: Becca hates ice cream. K: Becca hates cake.\nWhich sentence symbolizes \"If Yuri and Becca both hate ice cream, then they both hate cake\"?",
+    "choices": {
+      "A": "(I ∧ R) ∧ (C ∧ K)",
+      "B": "(C ∧ K) → (I ∧ R)",
+      "C": "(I ∧ R) → (C ∧ K)",
+      "D": "(I ∨ R) → (C ∧ K)"
+    },
+    "answer": "C",
+    "why": "\"If … then\" is →, and \"both\" is ∧ on each side. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q1; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "equiv": [
+            "(I ∧ R) ∧ (C ∧ K)",
+            "(I ∧ R) → (C ∧ K)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "(C ∧ K) → (I ∧ R)",
+            "(I ∧ R) → (C ∧ K)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "(I ∧ R) → (C ∧ K)",
+            "(I ∧ R) → (C ∧ K)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "(I ∨ R) → (C ∧ K)",
+            "(I ∧ R) → (C ∧ K)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-2",
+    "skill": "K03",
+    "section": "sl-basics",
+    "stem": "Key: I: Yuri hates ice cream. C: Yuri hates cake. R: Becca hates ice cream. K: Becca hates cake.\nWhich sentence symbolizes \"Yuri hates cake only if Becca does not hate cake\"?",
+    "choices": {
+      "A": "C → K",
+      "B": "¬K → C",
+      "C": "C ∧ ¬K",
+      "D": "C → ¬K"
+    },
+    "answer": "D",
+    "why": "\"A only if B\" is A → B. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q2; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "equiv": [
+            "C → K",
+            "C → ¬K"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬K → C",
+            "C → ¬K"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "C ∧ ¬K",
+            "C → ¬K"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "C → ¬K",
+            "C → ¬K"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-3",
+    "skill": "K03",
+    "section": "sl-basics",
+    "stem": "Key: I: Yuri hates ice cream. C: Yuri hates cake. R: Becca hates ice cream. K: Becca hates cake.\nWhich sentence symbolizes \"Becca hates ice cream, but Yuri does not hate ice cream\"?",
+    "choices": {
+      "A": "R ∧ ¬I",
+      "B": "R ∨ ¬I",
+      "C": "I ∧ ¬R",
+      "D": "R → ¬I"
+    },
+    "answer": "A",
+    "why": "\"But\" is ∧. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q3; choices reordered",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "equiv": [
+            "R ∧ ¬I",
+            "R ∧ ¬I"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "R ∨ ¬I",
+            "R ∧ ¬I"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "I ∧ ¬R",
+            "R ∧ ¬I"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "R → ¬I",
+            "R ∧ ¬I"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-4a",
+    "skill": "K05",
+    "section": "sl-basics",
+    "stem": "Which sentence is equivalent to ¬Q ∨ ¬(P ↔ Q)?",
+    "choices": {
+      "A": "¬(P ∧ Q)",
+      "B": "¬P ∧ ¬Q",
+      "C": "¬(P ∨ Q)",
+      "D": "P ↔ ¬Q"
+    },
+    "answer": "A",
+    "why": "Both columns read F, T, T, T on the rows TT, TF, FT, FF. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q4(a), reworded from true/false into MC",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬Q ∨ ¬(P ↔ Q)",
+            "¬(P ∧ Q)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬Q ∨ ¬(P ↔ Q)",
+            "¬P ∧ ¬Q"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬Q ∨ ¬(P ↔ Q)",
+            "¬(P ∨ Q)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬Q ∨ ¬(P ↔ Q)",
+            "P ↔ ¬Q"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-4b",
+    "skill": "K05",
+    "section": "sl-basics",
+    "stem": "Which describes ¬Q ∨ ¬(P ↔ Q)?",
+    "choices": {
+      "A": "A tautology",
+      "B": "A contradiction",
+      "C": "Equivalent to P ↔ Q",
+      "D": "Contingent"
+    },
+    "answer": "D",
+    "why": "It is false when P and Q are both true and true on the other rows. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q4(b); the original's \"Neither\" choice replaced",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "taut": "¬Q ∨ ¬(P ↔ Q)"
+        },
+        "B": {
+          "contra": "¬Q ∨ ¬(P ↔ Q)"
+        },
+        "C": {
+          "equiv": [
+            "¬Q ∨ ¬(P ↔ Q)",
+            "P ↔ Q"
+          ]
+        },
+        "D": {
+          "contingent": "¬Q ∨ ¬(P ↔ Q)"
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-5",
+    "skill": "K05",
+    "section": "sl-basics",
+    "stem": "Which sentence is true on the valuation that makes G true and H false?",
+    "choices": {
+      "A": "G → H",
+      "B": "G → ¬H",
+      "C": "¬(G → ¬H)",
+      "D": "¬G ∨ H"
+    },
+    "answer": "B",
+    "why": "¬H is true, so G → ¬H is T → T, which is true. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q5, rewritten from a two-choice item",
+    "origin": "course",
+    "check": {
+      "kind": "sl",
+      "interps": {
+        "I": {
+          "domain": [
+            1
+          ],
+          "ext": {
+            "G": true,
+            "H": false
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "G → H",
+          "in": "I"
+        },
+        "B": {
+          "true": "G → ¬H",
+          "in": "I"
+        },
+        "C": {
+          "true": "¬(G → ¬H)",
+          "in": "I"
+        },
+        "D": {
+          "true": "¬G ∨ H",
+          "in": "I"
+        }
+      }
+    }
+  },
+  {
+    "id": "MT-6",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "An argument is valid if and only if …",
+    "choices": {
+      "A": "some case either makes a premise false or the conclusion true.",
+      "B": "every case either makes a premise false or the conclusion true.",
+      "C": "some case makes the premises and conclusion true.",
+      "D": "every case makes premises and conclusion true."
+    },
+    "answer": "B",
+    "why": "Valid means no case makes all premises true and the conclusion false. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q6 (same as canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q1); choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "MT-7",
+    "skill": "K02",
+    "section": "sl-basics",
+    "stem": "A collection of sentences is jointly satisfiable in SL if and only if …",
+    "choices": {
+      "A": "there is a valuation on which all sentences are true.",
+      "B": "one of the sentences is true on every valuation.",
+      "C": "some valuation makes one of the sentences true and the others false.",
+      "D": "every sentence is true on every valuation."
+    },
+    "answer": "A",
+    "why": "One valuation must make them all true together. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q7; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "MT-8",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "All you know about an argument is that on one valuation its premises and conclusion are all false. What can you conclude about its validity?",
+    "choices": {
+      "A": "The argument is valid.",
+      "B": "Nothing: that valuation is not a counterexample, and other valuations are unknown.",
+      "C": "The argument is invalid.",
+      "D": "The argument is sound."
+    },
+    "answer": "B",
+    "why": "A counterexample needs true premises and a false conclusion. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q8; a fourth choice added",
+    "origin": "course"
+  },
+  {
+    "id": "MT-9a",
+    "skill": "K02",
+    "section": "sl-basics",
+    "stem": "Which is true of every argument in SL?",
+    "choices": {
+      "A": "If the premises are contradictions, the argument is valid.",
+      "B": "If the premises are contradictions, the argument is invalid.",
+      "C": "If the conclusion is a contradiction, the argument is invalid.",
+      "D": "If the conclusion is a tautology, the argument is invalid."
+    },
+    "answer": "A",
+    "why": "No valuation makes a contradiction true, so no valuation is a counterexample. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q9; original was select-all (b and d), rewritten as single-answer with a new distractor",
+    "origin": "course"
+  },
+  {
+    "id": "MT-9b",
+    "skill": "K02",
+    "section": "sl-basics",
+    "stem": "Which is true of every argument in SL?",
+    "choices": {
+      "A": "If the conclusion is a tautology, the argument is invalid.",
+      "B": "If the premises are contradictions, the argument is invalid.",
+      "C": "If the conclusion is a tautology, the argument is valid.",
+      "D": "If the premises are tautologies, the argument is valid."
+    },
+    "answer": "C",
+    "why": "No valuation makes a tautology false, so no valuation is a counterexample. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q9; original was select-all (b and d), rewritten as single-answer with a new distractor",
+    "origin": "course"
+  },
+  {
+    "id": "MT-10",
+    "skill": "K08",
+    "section": "concepts-syntax",
+    "stem": "Fill the blanks in order. An SL sentence true on every valuation is a ___. An English sentence true in every possible case is a ___. An SL sentence provable without any undischarged assumptions is a ___.",
+    "choices": {
+      "A": "tautology; theorem; necessary truth",
+      "B": "necessary truth; tautology; theorem",
+      "C": "theorem; necessary truth; tautology",
+      "D": "tautology; necessary truth; theorem"
+    },
+    "answer": "D",
+    "why": "Tautology is the truth-table notion, necessary truth the English one, theorem the proof one. (answer worked out, no key)",
+    "source": "canvas/text/Exams/17195858_Midterm_Practice.txt Q10; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-2",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "\"Miss Scarlett and Colonel Mustard were in the study at the time of the murder. Reverend Green had the candlestick in the ballroom, and we know that there is no blood on his hands. Since the gun had not been fired, Professor Plum did it in the kitchen with the lead pipe.\" Which sentence is the conclusion?",
+    "choices": {
+      "A": "Reverend Green had the candlestick in the ballroom, and we know that there is no blood on his hands.",
+      "B": "Professor Plum did it in the kitchen with the lead pipe.",
+      "C": "The gun had not been fired.",
+      "D": "Miss Scarlett and Colonel Mustard were in the study at the time of the murder."
+    },
+    "answer": "B",
+    "why": "\"Since\" marks a premise; the claim it supports is the conclusion. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q2; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-3",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "\"Calgary is in Canada. If Calgary is in Canada, it has warm winters. Therefore, Calgary has warm winters.\" Which is right?",
+    "choices": {
+      "A": "It is valid but not sound.",
+      "B": "It is sound.",
+      "C": "It is invalid, because one premise is false.",
+      "D": "It is invalid, because Calgary does not have warm winters."
+    },
+    "answer": "A",
+    "why": "The form is modus ponens, so it is valid. The second premise is false, so it is not sound. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q3, rewritten from true/false",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-4",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "All you know about an argument is that its premises are false and its conclusion is true. What can you conclude about whether it is valid?",
+    "choices": {
+      "A": "It is invalid.",
+      "B": "It is valid.",
+      "C": "Nothing: it could be valid or invalid.",
+      "D": "It is sound."
+    },
+    "answer": "C",
+    "why": "Validity is about every possible case, not the actual one. False premises also rule out soundness. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q4, choices reworded",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-5",
+    "skill": "K02",
+    "section": "sl-basics",
+    "stem": "A collection of sentences is jointly impossible if and only if …",
+    "choices": {
+      "A": "there is a case where some of the sentences are false.",
+      "B": "there is no case where the sentences are all true together.",
+      "C": "there is a case where the sentences are all true together.",
+      "D": "the sentences are false in every case."
+    },
+    "answer": "B",
+    "why": "Jointly impossible is the denial of jointly possible. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q5; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-6",
+    "skill": "K02",
+    "section": "sl-basics",
+    "stem": "A sentence is a necessary truth if and only if …",
+    "choices": {
+      "A": "no case makes it false.",
+      "B": "at least one case makes it false.",
+      "C": "at least one case makes it true.",
+      "D": "no case makes it true."
+    },
+    "answer": "A",
+    "why": "A necessary truth is true in every case. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q6; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-7",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "Which claim is true?",
+    "choices": {
+      "A": "Every valid argument has jointly possible premises.",
+      "B": "A valid argument can have jointly impossible premises.",
+      "C": "Every argument whose premises are necessary truths is valid.",
+      "D": "An invalid argument can have jointly impossible premises."
+    },
+    "answer": "B",
+    "why": "Jointly impossible premises leave no case with true premises and a false conclusion, so such an argument is valid. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q7–Q9 combined into one MC item",
+    "origin": "course"
+  },
+  {
+    "id": "PR-Q1-10",
+    "skill": "K01",
+    "section": "sl-basics",
+    "stem": "What is the form of: \"If Calgary is snowy, Edmonton isn't. Calgary is snowy. So, Edmonton and Calgary aren't both snowy.\"",
+    "choices": {
+      "A": "If A then not B. A. ∴ Both not B and not A.",
+      "B": "If A then not B. Not A. ∴ Neither B nor A.",
+      "C": "If A then not B. A. ∴ Not both B and A.",
+      "D": "Not: if A then B. A. ∴ Not both A and B."
+    },
+    "answer": "C",
+    "why": "A is Calgary is snowy, B is Edmonton is snowy. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt Q10; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-1",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "A line holds A → B, justified by →I. Can you write B on that same line using →E instead?",
+    "choices": {
+      "A": "No: →E needs A → B and A on accessible lines.",
+      "B": "Yes: →I and →E cite the same lines.",
+      "C": "Yes, because A → B and B say the same thing.",
+      "D": "Yes, if the subproof that gave A → B is still open."
+    },
+    "answer": "A",
+    "why": "→E cites the conditional and its antecedent. Nothing here gives A. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q1, rewritten from true/false",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-2",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "Line 1 is A → B and line 2 is A ∧ C. Which can be justified on line 3 by one application of a basic rule?",
+    "choices": {
+      "A": "C ∧ A",
+      "B": "A",
+      "C": "B",
+      "D": "B ∧ A"
+    },
+    "answer": "B",
+    "why": "∧E 2 gives A. B needs A first, so it takes two steps. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q2; select-all rewritten as single-answer (A → B dropped, C ∧ A added)",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-3",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "Contradiction elimination (⊥E) cites one accessible line. What must appear on that line?",
+    "choices": {
+      "A": "⊥",
+      "B": "P ∨ Q",
+      "C": "¬P",
+      "D": "P"
+    },
+    "answer": "A",
+    "why": "⊥E: from ⊥, infer any sentence. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q3; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-5",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "An accessible, completed subproof begins with ¬A and ends with ⊥. Which sentences can be justified on the next line by one basic rule citing that subproof?",
+    "choices": {
+      "A": "¬A and ¬¬A",
+      "B": "A only",
+      "C": "A (by ¬E) and ¬¬A (by ¬I)",
+      "D": "A ∧ ¬A only"
+    },
+    "answer": "C",
+    "why": "¬E discharges ¬A to give A. ¬I discharges ¬A to give ¬¬A. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q5; select-all rewritten as single-answer",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-6",
+    "skill": "K07",
+    "section": "nd-sl",
+    "stem": "Working backward from ¬A, what must you build to apply ¬I?",
+    "choices": {
+      "A": "Proofs of both A and ⊥",
+      "B": "A subproof beginning with A and ending with ⊥",
+      "C": "Two subproofs, one beginning with A and one with ⊥",
+      "D": "A subproof beginning with ⊥ and ending with A"
+    },
+    "answer": "B",
+    "why": "¬I: assume A, reach ⊥, conclude ¬A. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q6; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-7",
+    "skill": "K07",
+    "section": "nd-sl",
+    "stem": "To prove A by ¬E, you assume ¬A and aim for ⊥. To get ⊥ by ⊥I using that assumption, which sentence should you try to derive?",
+    "choices": {
+      "A": "¬A",
+      "B": "⊥",
+      "C": "A",
+      "D": "¬¬A"
+    },
+    "answer": "C",
+    "why": "⊥I needs a sentence and its negation: A and ¬A. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q7; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-8",
+    "skill": "K06",
+    "section": "nd-sl",
+    "stem": "A ⊢ B says there is a proof ending with B. What premise or premises does it specify?",
+    "choices": {
+      "A": "A and B",
+      "B": "None",
+      "C": "⊥",
+      "D": "A"
+    },
+    "answer": "D",
+    "why": "What is left of ⊢ are the premises. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q8; choices reordered",
+    "origin": "course"
+  },
+  {
+    "id": "PR-ND2-9",
+    "skill": "K08",
+    "section": "nd-sl",
+    "stem": "Suppose A ⊢ B. What else follows?",
+    "choices": {
+      "A": "B ⊢ A",
+      "B": "⊢ A",
+      "C": "⊢ A → B",
+      "D": "⊢ B"
+    },
+    "answer": "C",
+    "why": "Assume A, copy the proof of B, and close with →I. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17126801_ND2.txt Q9, rewritten from true/false",
+    "origin": "course"
+  },
+  {
+    "id": "PR-PL1-A2",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all American politicians; Dx: x is a Democrat; Rx: x is a Republican; Cx: x is conservative; Lx: x is liberal; Px: x is President; e: Elizabeth Warren; j: Joe Biden; d: Donald Trump; m: Mike Pence.\nElizabeth Warren is liberal if Biden is.",
+    "choices": {
+      "A": "Le ∧ Lj",
+      "B": "Le → Lj",
+      "C": "Lj → Le",
+      "D": "Le ↔ Lj"
+    },
+    "answer": "C",
+    "why": "\"A if B\" is B → A. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt A.2; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "Le ∧ Lj",
+            "Lj → Le"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "Le → Lj",
+            "Lj → Le"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "Lj → Le",
+            "Lj → Le"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "Le ↔ Lj",
+            "Lj → Le"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-A10",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all American politicians; Dx: x is a Democrat; Rx: x is a Republican; Cx: x is conservative; Lx: x is liberal; Px: x is President; e: Elizabeth Warren; j: Joe Biden; d: Donald Trump; m: Mike Pence.\nSome politicians are neither liberal nor conservative.",
+    "choices": {
+      "A": "∃x(¬Lx ∨ ¬Cx)",
+      "B": "¬∃x(Lx ∨ Cx)",
+      "C": "∃x¬(Lx ∧ Cx)",
+      "D": "∃x(¬Lx ∧ ¬Cx)"
+    },
+    "answer": "D",
+    "why": "\"Neither A nor B\" is ¬A ∧ ¬B, inside one existential. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt A.10; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(¬Lx ∨ ¬Cx)",
+            "∃x(¬Lx ∧ ¬Cx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x(Lx ∨ Cx)",
+            "∃x(¬Lx ∧ ¬Cx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x¬(Lx ∧ Cx)",
+            "∃x(¬Lx ∧ ¬Cx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(¬Lx ∧ ¬Cx)",
+            "∃x(¬Lx ∧ ¬Cx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-C3",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all foods; Jx: x is a jellybean; Bx: x is black; Rx: x is red.\nNo jellybean is black.",
+    "choices": {
+      "A": "¬∀x(Jx → Bx)",
+      "B": "∀x(Jx ∧ ¬Bx)",
+      "C": "∀x(Jx → ¬Bx)",
+      "D": "∃x(Jx ∧ ¬Bx)"
+    },
+    "answer": "C",
+    "why": "\"No J is B\": anything that is a jellybean is not black. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt C.3; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∀x(Jx → Bx)",
+            "∀x(Jx → ¬Bx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x(Jx ∧ ¬Bx)",
+            "∀x(Jx → ¬Bx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x(Jx → ¬Bx)",
+            "∀x(Jx → ¬Bx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Jx ∧ ¬Bx)",
+            "∀x(Jx → ¬Bx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-C5",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all foods; Jx: x is a jellybean; Bx: x is black; Rx: x is red.\nIf all jellybeans are black, then none are red.",
+    "choices": {
+      "A": "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)",
+      "B": "∀x[(Jx → Bx) → (Jx → ¬Rx)]",
+      "C": "∀x(Jx → Bx) → ¬∀x(Jx → Rx)",
+      "D": "∀x(Jx → Bx) ∧ ∀x(Jx → ¬Rx)"
+    },
+    "answer": "A",
+    "why": "The main connective is the English \"if … then\", joining two universals. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt C.5; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)",
+            "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Jx → Bx) → (Jx → ¬Rx)]",
+            "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x(Jx → Bx) → ¬∀x(Jx → Rx)",
+            "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x(Jx → Bx) ∧ ∀x(Jx → ¬Rx)",
+            "∀x(Jx → Bx) → ∀x(Jx → ¬Rx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-D8",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all people; Dx: x is at the door; Hx: x is honest; Lx: x is likable; Px: x is a politician; h: Harrington.\nA politician is likable only if they're not honest.",
+    "choices": {
+      "A": "∀x[Px → (¬Hx → Lx)]",
+      "B": "∃x(Px ∧ Lx ∧ ¬Hx)",
+      "C": "∀x[(Px ∧ ¬Hx) → Lx]",
+      "D": "∀x[Px → (Lx → ¬Hx)]"
+    },
+    "answer": "D",
+    "why": "Generic \"a politician\" is universal. \"A only if B\" is A → B. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt D.8; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x[Px → (¬Hx → Lx)]",
+            "∀x[Px → (Lx → ¬Hx)]"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Px ∧ Lx ∧ ¬Hx)",
+            "∀x[Px → (Lx → ¬Hx)]"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x[(Px ∧ ¬Hx) → Lx]",
+            "∀x[Px → (Lx → ¬Hx)]"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x[Px → (Lx → ¬Hx)]",
+            "∀x[Px → (Lx → ¬Hx)]"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-D9",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all people; Dx: x is at the door; Hx: x is honest; Lx: x is likable; Px: x is a politician; h: Harrington.\nHarrington's dishonest if anyone is.",
+    "choices": {
+      "A": "∀x¬Hx → ¬Hh",
+      "B": "∃x(¬Hx ∧ ¬Hh)",
+      "C": "∃x¬Hx → ¬Hh",
+      "D": "¬Hh → ∃x¬Hx"
+    },
+    "answer": "C",
+    "why": "\"If anyone is\" is an existential antecedent. ∀x(¬Hx → ¬Hh) would also be right. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt D.9; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x¬Hx → ¬Hh",
+            "∃x¬Hx → ¬Hh"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(¬Hx ∧ ¬Hh)",
+            "∃x¬Hx → ¬Hh"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x¬Hx → ¬Hh",
+            "∃x¬Hx → ¬Hh"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬Hh → ∃x¬Hx",
+            "∃x¬Hx → ¬Hh"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL1-E6",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all mammals; Lx: x is a lion; Fx: x is ferocious; Tx: x is a tiger; Ax: x is best avoided; b: Bruce Willis; d: Danny DeVito.\nSome, but not all, tigers are ferocious.",
+    "choices": {
+      "A": "∃x(Tx ∧ Fx) ∧ ¬∃x(Tx ∧ ¬Fx)",
+      "B": "∃x(Tx ∧ Fx) ∧ ∀x(Tx → ¬Fx)",
+      "C": "∃x(Tx ∧ Fx ∧ ¬Fx)",
+      "D": "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)"
+    },
+    "answer": "D",
+    "why": "\"Some\" is one existential; \"not all\" denies a universal, which needs a different tiger. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17399852_PL1.txt E.6; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x(Tx ∧ Fx) ∧ ¬∃x(Tx ∧ ¬Fx)",
+            "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃x(Tx ∧ Fx) ∧ ∀x(Tx → ¬Fx)",
+            "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Tx ∧ Fx ∧ ¬Fx)",
+            "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)",
+            "∃x(Tx ∧ Fx) ∧ ¬∀x(Tx → Fx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL2-B3",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = people; Kx: x knows the combination to the safe; Sx: x is a spy; Vx: x is a vegetarian; h: Hofthor; i: Ingmar.\nNo one knows the combination to the safe unless Ingmar does.",
+    "choices": {
+      "A": "∃x Kx → Ki",
+      "B": "¬∃x Kx ∧ Ki",
+      "C": "Ki → ∃x Kx",
+      "D": "∀x(Kx → ¬Ki)"
+    },
+    "answer": "A",
+    "why": "\"A unless B\" is ¬B → A: ¬Ki → ¬∃x Kx, which is equivalent to ∃x Kx → Ki. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470786_PL2_Translation.txt B.3; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∃x Kx → Ki",
+            "∃x Kx → Ki"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x Kx ∧ Ki",
+            "∃x Kx → Ki"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "Ki → ∃x Kx",
+            "∃x Kx → Ki"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x(Kx → ¬Ki)",
+            "∃x Kx → Ki"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL2-C8",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all animals; Ax: x is an alligator; Mx: x is a monkey; Rx: x is a reptile; Zx: x lives at the zoo.\nIf any animal is an alligator, then it is a reptile.",
+    "choices": {
+      "A": "∃x Ax → ∃x Rx",
+      "B": "∀x(Ax → Rx)",
+      "C": "∃x Ax → Rx",
+      "D": "∃x(Ax → Rx)"
+    },
+    "answer": "B",
+    "why": "\"It\" points back to the alligator, so the quantifier must cover both places: a universal. In ∃x Ax → Rx the last x is free. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470786_PL2_Translation.txt C.8; free response in the original, turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PR-PL2-E10",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Key: domain = all people; Ex: x is a real estate agent; Lx: x is a lawyer; Px: x is a professor; Nx: x lives next door; Rx: x is rich; Yx: x is a yuppie; f: Fred.\nIf any real estate agent is a yuppie, then all lawyers are.",
+    "choices": {
+      "A": "∀x(Ex ∧ Yx) → ∀x(Lx → Yx)",
+      "B": "∀x[(Ex ∧ Yx) → (Lx → Yx)]",
+      "C": "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)",
+      "D": "∃x(Ex ∧ Yx) → ∃x(Lx ∧ Yx)"
+    },
+    "answer": "C",
+    "why": "\"If any\" here is an existential antecedent, and \"all lawyers are\" is a universal consequent. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470786_PL2_Translation.txt E.10; free response in the original, turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x(Ex ∧ Yx) → ∀x(Lx → Yx)",
+            "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x[(Ex ∧ Yx) → (Lx → Yx)]",
+            "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)",
+            "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x(Ex ∧ Yx) → ∃x(Lx ∧ Yx)",
+            "∃x(Ex ∧ Yx) → ∀x(Lx → Yx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL2-A-Ferio",
+    "skill": "K09",
+    "section": "translation",
+    "stem": "Symbolize Ferio: \"No G are F. Some H is G. So: some H is not F.\"",
+    "choices": {
+      "A": "∀x(Gx → ¬Fx), ∃x(Hx → Gx) ∴ ∃x(Hx ∧ ¬Fx)",
+      "B": "∀x(Gx → ¬Fx), ∃x(Hx ∧ Gx) ∴ ∃x(Hx ∧ ¬Fx)",
+      "C": "∀x(Gx → ¬Fx), ∃x(Hx ∧ Gx) ∴ ¬∃x(Hx ∧ Fx)",
+      "D": "∀x(Gx ∧ ¬Fx), ∃x(Hx ∧ Gx) ∴ ∃x(Hx ∧ ¬Fx)"
+    },
+    "answer": "B",
+    "why": "\"No G are F\" is ∀x(Gx → ¬Fx). \"Some\" takes ∧. \"Some H is not F\" is not \"no H is F\". (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470786_PL2_Translation.txt Part A (Ferio); turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PR-PL3-a1",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "G is a one-place predicate; L and F are two-place. Which is a sentence of PL?",
+    "choices": {
+      "A": "∃x∀y Fxy",
+      "B": "(∀xy Fxy ∨ ∃z Gz)",
+      "C": "∀v Gv",
+      "D": "Labx"
+    },
+    "answer": "A",
+    "why": "∀xy is not a quantifier (one variable each). v is a name (a–v), not a variable (w–z). L takes two terms, not three. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt a.1–a.4; canvas/text/Handouts/17470789_H19.txt (names a–v, variables w–z); turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "wff": "∃x∀y Fxy",
+          "arity": {
+            "G": 1,
+            "L": 2,
+            "F": 2
+          }
+        },
+        "B": {
+          "wff": "(∀xy Fxy ∨ ∃z Gz)",
+          "arity": {
+            "G": 1,
+            "L": 2,
+            "F": 2
+          }
+        },
+        "C": {
+          "wff": "∀v Gv",
+          "arity": {
+            "G": 1,
+            "L": 2,
+            "F": 2
+          }
+        },
+        "D": {
+          "wff": "Labx",
+          "arity": {
+            "G": 1,
+            "L": 2,
+            "F": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL3-a2",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "G is a one-place predicate; L and F are two-place. Which is NOT a sentence of PL?",
+    "choices": {
+      "A": "∀x∃x∀x Fax",
+      "B": "(∀x∃y Lxy → ∃x∀y Lyx)",
+      "C": "∀v Gv",
+      "D": "∃x∀y Fxy"
+    },
+    "answer": "C",
+    "why": "A quantifier needs a variable, and v is a name. ∀x∃x∀x Fax is odd but legal: the innermost ∀x binds the x. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt a.2, a.4–a.6; canvas/text/Handouts/17470789_H19.txt §5; turned into MC",
+    "origin": "course",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "not": {
+            "wff": "∀x∃x∀x Fax",
+            "arity": {
+              "G": 1,
+              "L": 2,
+              "F": 2
+            }
+          }
+        },
+        "B": {
+          "not": {
+            "wff": "(∀x∃y Lxy → ∃x∀y Lyx)",
+            "arity": {
+              "G": 1,
+              "L": 2,
+              "F": 2
+            }
+          }
+        },
+        "C": {
+          "not": {
+            "wff": "∀v Gv",
+            "arity": {
+              "G": 1,
+              "L": 2,
+              "F": 2
+            }
+          }
+        },
+        "D": {
+          "not": {
+            "wff": "∃x∀y Fxy",
+            "arity": {
+              "G": 1,
+              "L": 2,
+              "F": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "PR-PL3-c1",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "What is the main operator of ∀x∃x Fxx → ∀y Gy?",
+    "choices": {
+      "A": "→",
+      "B": "∀x",
+      "C": "∃x",
+      "D": "∀y"
+    },
+    "answer": "A",
+    "why": "Each quantifier's scope ends at its atomic formula, so → is added last. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt c.1(a); turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PR-PL3-c1b",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "In ∀x∃x Fxx → ∀y Gy, which quantifier binds the two x's in Fxx?",
+    "choices": {
+      "A": "Both ∀x and ∃x",
+      "B": "∃x",
+      "C": "Neither; they are free",
+      "D": "∀x"
+    },
+    "answer": "B",
+    "why": "A quantifier binds only free occurrences. ∃x binds them first, so ∀x binds nothing. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt c.1(e)–(f); canvas/text/Handouts/17470789_H19.txt §5; turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "PR-PL3-c2",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "In ∀x(∀y Fxz → ¬∃z¬Gxz), which variable occurrence is free?",
+    "choices": {
+      "A": "The z in Fxz",
+      "B": "The z in Gxz",
+      "C": "The x in Fxz",
+      "D": "The x in Gxz"
+    },
+    "answer": "A",
+    "why": "∃z's scope is only ∃z¬Gxz, so the z in Fxz is outside it. ∀x covers both x's. (answer worked out, no key)",
+    "source": "canvas/text/Additional-Exercises/17470787_PL3_Syntax.txt c.2; turned into MC",
+    "origin": "course"
+  },
+  {
+    "id": "G-K10-01",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Key: domain = people; Lxy: x loves y.\nThere is someone whom everyone loves.",
+    "choices": {
+      "A": "∀y∃x Lxy",
+      "B": "∃y∀x Lxy",
+      "C": "∀x∃y Lxy",
+      "D": "∃x∀y Lxy"
+    },
+    "answer": "B",
+    "why": "One fixed y comes first; then every x loves that y. ∃x∀y Lxy says someone loves everyone.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 23 (quantifier order)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀y∃x Lxy",
+            "∃y∀x Lxy"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∃y∀x Lxy",
+            "∃y∀x Lxy"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x∃y Lxy",
+            "∃y∀x Lxy"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∃x∀y Lxy",
+            "∃y∀x Lxy"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K10-02",
+    "skill": "K10",
+    "section": "translation",
+    "stem": "Which is true of ∃y∀x Rxy and ∀x∃y Rxy?",
+    "choices": {
+      "A": "∀x∃y Rxy entails ∃y∀x Rxy, but not the other way round.",
+      "B": "Neither entails the other.",
+      "C": "∃y∀x Rxy entails ∀x∃y Rxy, but not the other way round.",
+      "D": "Each entails the other."
+    },
+    "answer": "C",
+    "why": "If one y is related to by everything, then everything is related to something. The reverse fails: on 1 and 2 with ⟨1,2⟩, ⟨2,1⟩ (mock final Q22).",
+    "source": "generated from canvas/text/Exams/17640044_Mock_Final_Key.txt Q22 and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 23",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "all": [
+            {
+              "entails": [
+                [
+                  "∀x∃y Rxy"
+                ],
+                "∃y∀x Rxy"
+              ]
+            },
+            {
+              "not": {
+                "entails": [
+                  [
+                    "∃y∀x Rxy"
+                  ],
+                  "∀x∃y Rxy"
+                ]
+              }
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "not": {
+                "entails": [
+                  [
+                    "∃y∀x Rxy"
+                  ],
+                  "∀x∃y Rxy"
+                ]
+              }
+            },
+            {
+              "not": {
+                "entails": [
+                  [
+                    "∀x∃y Rxy"
+                  ],
+                  "∃y∀x Rxy"
+                ]
+              }
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "entails": [
+                [
+                  "∃y∀x Rxy"
+                ],
+                "∀x∃y Rxy"
+              ]
+            },
+            {
+              "not": {
+                "entails": [
+                  [
+                    "∀x∃y Rxy"
+                  ],
+                  "∃y∀x Rxy"
+                ]
+              }
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "entails": [
+                [
+                  "∃y∀x Rxy"
+                ],
+                "∀x∃y Rxy"
+              ]
+            },
+            {
+              "entails": [
+                [
+                  "∀x∃y Rxy"
+                ],
+                "∃y∀x Rxy"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K11-01",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "Which of these is an open sentence (it has a free variable)?",
+    "choices": {
+      "A": "∃x(Fx ∧ Rxa)",
+      "B": "∀x(Fx → Rxy)",
+      "C": "∀x∃y Rxy",
+      "D": "∀y(Fy → ∃x Rxy)"
+    },
+    "answer": "B",
+    "why": "No quantifier binds the y in Rxy. A sentence with a free variable is open (Pitt ch. 24).",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 24 and canvas/text/Handouts/17470789_H19.txt",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "open": "∃x(Fx ∧ Rxa)"
+        },
+        "B": {
+          "open": "∀x(Fx → Rxy)"
+        },
+        "C": {
+          "open": "∀x∃y Rxy"
+        },
+        "D": {
+          "open": "∀y(Fy → ∃x Rxy)"
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K11-02",
+    "skill": "K11",
+    "section": "concepts-syntax",
+    "stem": "R is a two-place predicate and F is a one-place predicate. Which is NOT a sentence of PL?",
+    "choices": {
+      "A": "∀y∃x(Rxy → Fy)",
+      "B": "∃x(Fx ∧ Rxa)",
+      "C": "∀x Rxx",
+      "D": "∃x(Fxa ∧ Rxa)"
+    },
+    "answer": "D",
+    "why": "F takes one term, but Fxa gives it two (the same flaw as mock final Q4 choice C).",
+    "source": "generated from canvas/text/Handouts/17470789_H19.txt and canvas/text/Exams/17640044_Mock_Final_Key.txt Q4",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "not": {
+            "wff": "∀y∃x(Rxy → Fy)",
+            "arity": {
+              "F": 1,
+              "R": 2
+            }
+          }
+        },
+        "B": {
+          "not": {
+            "wff": "∃x(Fx ∧ Rxa)",
+            "arity": {
+              "F": 1,
+              "R": 2
+            }
+          }
+        },
+        "C": {
+          "not": {
+            "wff": "∀x Rxx",
+            "arity": {
+              "F": 1,
+              "R": 2
+            }
+          }
+        },
+        "D": {
+          "not": {
+            "wff": "∃x(Fxa ∧ Rxa)",
+            "arity": {
+              "F": 1,
+              "R": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-01",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 2 / G: 2 / R: ⟨1,1⟩, ⟨1,2⟩, ⟨2,3⟩ / a: 1 / b: 3\nWhich sentence is true on this interpretation?",
+    "choices": {
+      "A": "Rba",
+      "B": "∀x(Fx → Gx)",
+      "C": "∃x(Gx ∧ Rxa)",
+      "D": "∃x Rxx"
+    },
+    "answer": "D",
+    "why": "⟨1,1⟩ is in R. 1 is F but not G; ⟨3,1⟩ is missing; the only G, 2, does not bear R to 1.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              2
+            ],
+            "G": [
+              2
+            ],
+            "R": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 3
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "Rba",
+          "in": "I"
+        },
+        "B": {
+          "true": "∀x(Fx → Gx)",
+          "in": "I"
+        },
+        "C": {
+          "true": "∃x(Gx ∧ Rxa)",
+          "in": "I"
+        },
+        "D": {
+          "true": "∃x Rxx",
+          "in": "I"
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-02",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 2 / G: 2 / R: ⟨1,1⟩, ⟨1,2⟩, ⟨2,3⟩ / a: 1 / b: 3\nWhich sentence is FALSE on this interpretation?",
+    "choices": {
+      "A": "Fa ∧ ¬Fb",
+      "B": "∃x∀y(Fy → Rxy)",
+      "C": "∃x(Fx ∧ ¬Gx)",
+      "D": "∀x∃y Rxy"
+    },
+    "answer": "D",
+    "why": "3 starts no R pair, so ∃y R3y fails. Object 1 bears R to both F's, 1 is F and not G, and a (1) is F while b (3) is not.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              2
+            ],
+            "G": [
+              2
+            ],
+            "R": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 3
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "false": "Fa ∧ ¬Fb",
+          "in": "I"
+        },
+        "B": {
+          "false": "∃x∀y(Fy → Rxy)",
+          "in": "I"
+        },
+        "C": {
+          "false": "∃x(Fx ∧ ¬Gx)",
+          "in": "I"
+        },
+        "D": {
+          "false": "∀x∃y Rxy",
+          "in": "I"
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-03",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 2 / G: 2 / R: ⟨1,1⟩, ⟨1,2⟩, ⟨2,3⟩ / a: 1 / b: 3\nIn order, what are the truth values of ∀x(Gx → Fx) and ∃x(Fx ∧ Rxb)?",
+    "choices": {
+      "A": "False, true",
+      "B": "True, false",
+      "C": "False, false",
+      "D": "True, true"
+    },
+    "answer": "D",
+    "why": "The only G, 2, is F. b is 3, and 2 is F with ⟨2,3⟩ in R.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              2
+            ],
+            "G": [
+              2
+            ],
+            "R": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "names": {
+            "a": 1,
+            "b": 3
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "all": [
+            {
+              "false": "∀x(Gx → Fx)"
+            },
+            {
+              "true": "∃x(Fx ∧ Rxb)"
+            }
+          ]
+        },
+        "B": {
+          "all": [
+            {
+              "true": "∀x(Gx → Fx)"
+            },
+            {
+              "false": "∃x(Fx ∧ Rxb)"
+            }
+          ]
+        },
+        "C": {
+          "all": [
+            {
+              "false": "∀x(Gx → Fx)"
+            },
+            {
+              "false": "∃x(Fx ∧ Rxb)"
+            }
+          ]
+        },
+        "D": {
+          "all": [
+            {
+              "true": "∀x(Gx → Fx)"
+            },
+            {
+              "true": "∃x(Fx ∧ Rxb)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-04",
+    "skill": "K12",
+    "section": "extensions-equivalence",
+    "stem": "On an interpretation, the names a and b both refer to 2, and Fa is true. Which sentence must also be true?",
+    "choices": {
+      "A": "Ga",
+      "B": "Fb",
+      "C": "Rab",
+      "D": "∀x Fx"
+    },
+    "answer": "B",
+    "why": "Fa and Fb both say that 2 is in the extension of F. Nothing fixes G, R, or the other objects.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt and canvas/text/Exams/17640044_Mock_Final_Key.txt Q13",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K12-05",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2 / F: 1 / G: 1 and 2 / R: ⟨1,2⟩, ⟨2,2⟩ / a: 2\nWhich sentence is true on this interpretation?",
+    "choices": {
+      "A": "∃x(Fx ∧ Rxx)",
+      "B": "∀x(Gx → Fx)",
+      "C": "∀x Rxa",
+      "D": "Raa → Fa"
+    },
+    "answer": "C",
+    "why": "a is 2, and both ⟨1,2⟩ and ⟨2,2⟩ are in R. Raa is true but Fa is false; 1 is F but ⟨1,1⟩ is missing; 2 is G but not F.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2
+          ],
+          "ext": {
+            "F": [
+              1
+            ],
+            "G": [
+              1,
+              2
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 2
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "∃x(Fx ∧ Rxx)",
+          "in": "I"
+        },
+        "B": {
+          "true": "∀x(Gx → Fx)",
+          "in": "I"
+        },
+        "C": {
+          "true": "∀x Rxa",
+          "in": "I"
+        },
+        "D": {
+          "true": "Raa → Fa",
+          "in": "I"
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-06",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 3 / G: 2 / R: ⟨1,2⟩, ⟨2,2⟩ / a: 3\nWhich single change would make ∀x(Fx → ∃y Rxy) true?",
+    "choices": {
+      "A": "Remove 1 from F.",
+      "B": "Add ⟨3,1⟩ to R.",
+      "C": "Add 3 to G.",
+      "D": "Add ⟨2,3⟩ to R."
+    },
+    "answer": "B",
+    "why": "1 is F and starts ⟨1,2⟩, but 3 is F and starts no pair. ⟨3,1⟩ gives 3 a pair.",
+    "source": "generated from canvas/text/Exams/17640044_Mock_Final_Key.txt Q20 and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              3
+            ],
+            "G": [
+              2
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 3
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "∀x(Fx → ∃y Rxy)",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                3
+              ],
+              "G": [
+                2
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 3
+            }
+          }
+        },
+        "B": {
+          "true": "∀x(Fx → ∃y Rxy)",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "names": {
+              "a": 3
+            }
+          }
+        },
+        "C": {
+          "true": "∀x(Fx → ∃y Rxy)",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2,
+                3
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "names": {
+              "a": 3
+            }
+          }
+        },
+        "D": {
+          "true": "∀x(Fx → ∃y Rxy)",
+          "in": {
+            "domain": [
+              1,
+              2,
+              3
+            ],
+            "ext": {
+              "F": [
+                1,
+                3
+              ],
+              "G": [
+                2
+              ],
+              "R": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            },
+            "names": {
+              "a": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-07",
+    "skill": "K12",
+    "section": "truth-on-interpretation",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 3 / G: 2 / R: ⟨1,2⟩, ⟨2,2⟩ / a: 3\nWhich sentence is true on this interpretation?",
+    "choices": {
+      "A": "∃x Rxa",
+      "B": "Fa ∧ Ga",
+      "C": "∀x∃y Rxy",
+      "D": "∃y∀x(Gx → Rxy)"
+    },
+    "answer": "D",
+    "why": "Let y be 2: the only G, 2, has ⟨2,2⟩. 3 starts no pair; nothing bears R to a (3); a is F but not G.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "interps": {
+        "I": {
+          "domain": [
+            1,
+            2,
+            3
+          ],
+          "ext": {
+            "F": [
+              1,
+              3
+            ],
+            "G": [
+              2
+            ],
+            "R": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "names": {
+            "a": 3
+          }
+        }
+      },
+      "options": {
+        "A": {
+          "true": "∃x Rxa",
+          "in": "I"
+        },
+        "B": {
+          "true": "Fa ∧ Ga",
+          "in": "I"
+        },
+        "C": {
+          "true": "∀x∃y Rxy",
+          "in": "I"
+        },
+        "D": {
+          "true": "∃y∀x(Gx → Rxy)",
+          "in": "I"
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K12-08",
+    "skill": "K12",
+    "section": "extensions-equivalence",
+    "stem": "Domain: 1, 2, 3 / F: 1 and 2 / G: 2 / R: ⟨1,1⟩, ⟨1,2⟩, ⟨2,3⟩ / a: 1 / b: 3\nWhich objects make ∃y Rxy true when we let x refer to them?",
+    "choices": {
+      "A": "1, 2 and 3",
+      "B": "1 only",
+      "C": "1 and 2",
+      "D": "2 and 3"
+    },
+    "answer": "C",
+    "why": "1 starts ⟨1,1⟩ and ⟨1,2⟩, 2 starts ⟨2,3⟩, and 3 starts no pair.",
+    "source": "generated from canvas/text/Handouts/17475148_H20.txt, canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K13-01",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ¬∃x(Fx ∧ Gx)?",
+    "choices": {
+      "A": "∀x(Fx ∧ ¬Gx)",
+      "B": "∃x(Fx ∧ ¬Gx)",
+      "C": "∀x(Fx → ¬Gx)",
+      "D": "¬∀x(Fx → Gx)"
+    },
+    "answer": "C",
+    "why": "¬∃x A is ∀x¬A, and ¬(Fx ∧ Gx) is Fx → ¬Gx: no F is G.",
+    "source": "generated from canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 26, 32 (quantifier negation)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∃x(Fx ∧ Gx)",
+            "∀x(Fx ∧ ¬Gx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x(Fx ∧ Gx)",
+            "∃x(Fx ∧ ¬Gx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∃x(Fx ∧ Gx)",
+            "∀x(Fx → ¬Gx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∃x(Fx ∧ Gx)",
+            "¬∀x(Fx → Gx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-02",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ¬∀x(Fx → Gx)?",
+    "choices": {
+      "A": "∀x(Fx → ¬Gx)",
+      "B": "∃x(Fx ∧ ¬Gx)",
+      "C": "∃x(¬Fx ∧ ¬Gx)",
+      "D": "∃x(Fx → ¬Gx)"
+    },
+    "answer": "B",
+    "why": "¬∀x A is ∃x¬A, and ¬(Fx → Gx) is Fx ∧ ¬Gx: some F is not G.",
+    "source": "generated from canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 26, 32 (quantifier negation)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∀x(Fx → Gx)",
+            "∀x(Fx → ¬Gx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∀x(Fx → Gx)",
+            "∃x(Fx ∧ ¬Gx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∀x(Fx → Gx)",
+            "∃x(¬Fx ∧ ¬Gx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∀x(Fx → Gx)",
+            "∃x(Fx → ¬Gx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-03",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ¬∃x∀y Rxy?",
+    "choices": {
+      "A": "∃x∃y ¬Rxy",
+      "B": "∀x∀y ¬Rxy",
+      "C": "∀x∃y ¬Rxy",
+      "D": "∃y∀x ¬Rxy"
+    },
+    "answer": "C",
+    "why": "Push ¬ in one quantifier at a time, flipping each: ∀x¬∀y Rxy, then ∀x∃y ¬Rxy. Order stays the same.",
+    "source": "generated from canvas/text/Exams/17640044_Mock_Final_Key.txt Q15 and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∃x∀y Rxy",
+            "∃x∃y ¬Rxy"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x∀y Rxy",
+            "∀x∀y ¬Rxy"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∃x∀y Rxy",
+            "∀x∃y ¬Rxy"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∃x∀y Rxy",
+            "∃y∀x ¬Rxy"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-04",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ∀x¬Fx?",
+    "choices": {
+      "A": "¬∃x Fx",
+      "B": "¬∀x¬Fx",
+      "C": "¬∀x Fx",
+      "D": "∃x¬Fx"
+    },
+    "answer": "A",
+    "why": "Everything fails to be F exactly when nothing is F.",
+    "source": "generated from canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 26, 32 (quantifier negation)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x¬Fx",
+            "¬∃x Fx"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x¬Fx",
+            "¬∀x¬Fx"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x¬Fx",
+            "¬∀x Fx"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x¬Fx",
+            "∃x¬Fx"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-05",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is NOT equivalent to ∃x(Fx ∧ ¬Gx)?",
+    "choices": {
+      "A": "∃x¬(Fx → Gx)",
+      "B": "¬∀x(Fx → Gx)",
+      "C": "¬∀x(¬Fx ∨ Gx)",
+      "D": "∃x(Fx → ¬Gx)"
+    },
+    "answer": "D",
+    "why": "∃x(Fx → ¬Gx) is true whenever something is not F, even if every F is G. The other three all say some F is not G.",
+    "source": "generated from canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 26, 32 (quantifier negation)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "not": {
+            "equiv": [
+              "∃x(Fx ∧ ¬Gx)",
+              "∃x¬(Fx → Gx)"
+            ]
+          }
+        },
+        "B": {
+          "not": {
+            "equiv": [
+              "∃x(Fx ∧ ¬Gx)",
+              "¬∀x(Fx → Gx)"
+            ]
+          }
+        },
+        "C": {
+          "not": {
+            "equiv": [
+              "∃x(Fx ∧ ¬Gx)",
+              "¬∀x(¬Fx ∨ Gx)"
+            ]
+          }
+        },
+        "D": {
+          "not": {
+            "equiv": [
+              "∃x(Fx ∧ ¬Gx)",
+              "∃x(Fx → ¬Gx)"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-06",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ∀x∀y Rxy?",
+    "choices": {
+      "A": "∃y∀x Rxy",
+      "B": "∀x Rxx",
+      "C": "∀x∃y Rxy",
+      "D": "∀y∀x Rxy"
+    },
+    "answer": "D",
+    "why": "Two quantifiers of the same kind can swap. Each choice except the first says less.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 23 and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "∀x∀y Rxy",
+            "∃y∀x Rxy"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "∀x∀y Rxy",
+            "∀x Rxx"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "∀x∀y Rxy",
+            "∀x∃y Rxy"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "∀x∀y Rxy",
+            "∀y∀x Rxy"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-07",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Key: Rxy: x recommends y; a: Ari.\nWhich sentence is equivalent to ¬∀x Rxa (\"not everyone recommends Ari\")?",
+    "choices": {
+      "A": "¬∃x Rxa",
+      "B": "∃x¬Rax",
+      "C": "∃x¬Rxa",
+      "D": "∀x¬Rxa"
+    },
+    "answer": "C",
+    "why": "¬∀ becomes ∃¬: someone does not recommend Ari. Rax would flip who recommends whom.",
+    "source": "generated from canvas/text/Exams/17640045_Mock_Final.txt key and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 26",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∀x Rxa",
+            "¬∃x Rxa"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∀x Rxa",
+            "∃x¬Rax"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∀x Rxa",
+            "∃x¬Rxa"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∀x Rxa",
+            "∀x¬Rxa"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K13-08",
+    "skill": "K13",
+    "section": "extensions-equivalence",
+    "stem": "Which sentence is equivalent to ¬∃x∃y(Rxy ∧ Ryx)?",
+    "choices": {
+      "A": "∀x∀y(Rxy → ¬Ryx)",
+      "B": "∀x∀y(Rxy → Ryx)",
+      "C": "∀x∃y(Rxy ∧ ¬Ryx)",
+      "D": "∃x∃y(¬Rxy ∧ ¬Ryx)"
+    },
+    "answer": "A",
+    "why": "∀x∀y¬(Rxy ∧ Ryx), and ¬(A ∧ B) is A → ¬B: no pair goes both ways.",
+    "source": "generated from canvas/text/Handouts/17535966_H21.txt and canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 26, 32 (quantifier negation)",
+    "origin": "generated",
+    "check": {
+      "kind": "pl",
+      "options": {
+        "A": {
+          "equiv": [
+            "¬∃x∃y(Rxy ∧ Ryx)",
+            "∀x∀y(Rxy → ¬Ryx)"
+          ]
+        },
+        "B": {
+          "equiv": [
+            "¬∃x∃y(Rxy ∧ Ryx)",
+            "∀x∀y(Rxy → Ryx)"
+          ]
+        },
+        "C": {
+          "equiv": [
+            "¬∃x∃y(Rxy ∧ Ryx)",
+            "∀x∃y(Rxy ∧ ¬Ryx)"
+          ]
+        },
+        "D": {
+          "equiv": [
+            "¬∃x∃y(Rxy ∧ Ryx)",
+            "∃x∃y(¬Rxy ∧ ¬Ryx)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K14-01",
+    "skill": "K14",
+    "section": "using-interpretations",
+    "stem": "What can one interpretation, all by itself, show?",
+    "choices": {
+      "A": "That a sentence is not a tautology, if the sentence is false on it.",
+      "B": "That a sentence is a tautology, if the sentence is true on it.",
+      "C": "That two sentences are equivalent, if they have the same truth value on it.",
+      "D": "That an argument is valid, if its premises and conclusion are all true on it."
+    },
+    "answer": "A",
+    "why": "One interpretation is one case. It can refute an \"every interpretation\" claim, never establish one.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 27–29 and canvas/text/Exams/17640044_Mock_Final_Key.txt Q16",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K04-01",
+    "skill": "K04",
+    "section": "sl-basics",
+    "stem": "What is the main connective of ¬(P ∧ Q) → (R ∨ ¬S)?",
+    "choices": {
+      "A": "¬",
+      "B": "∨",
+      "C": "→",
+      "D": "∧"
+    },
+    "answer": "C",
+    "why": "The → joins the two bracketed halves, so it is added last.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 6",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K04-02",
+    "skill": "K04",
+    "section": "sl-basics",
+    "stem": "In ¬P ∨ Q, what is the scope of the ¬?",
+    "choices": {
+      "A": "¬P ∨ Q",
+      "B": "Q",
+      "C": "¬P",
+      "D": "P ∨ Q"
+    },
+    "answer": "C",
+    "why": "The scope of an operator is the subsentence for which it is the main operator. ¬ applies only to P.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 6 and canvas/text/Handouts/17470789_H19.txt §4(c)",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K04-03",
+    "skill": "K04",
+    "section": "sl-basics",
+    "stem": "Which sentence mentions a word rather than using it?",
+    "choices": {
+      "A": "'Emory' has five letters.",
+      "B": "Students at Emory take PHIL 110.",
+      "C": "Emory is a university.",
+      "D": "Emory is in Georgia."
+    },
+    "answer": "A",
+    "why": "Quotation marks name the word itself. The others use the word to talk about the school.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 7 (Use and mention)",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K05-01",
+    "skill": "K05",
+    "section": "sl-basics",
+    "stem": "Which valuation shows that P → Q, Q ∴ P is invalid?",
+    "choices": {
+      "A": "P false, Q true",
+      "B": "P true, Q false",
+      "C": "P false, Q false",
+      "D": "P true, Q true"
+    },
+    "answer": "A",
+    "why": "With P false and Q true, both premises are true and the conclusion is false.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 12 (partial truth tables)",
+    "origin": "generated",
+    "check": {
+      "kind": "sl",
+      "options": {
+        "A": {
+          "counter": [
+            [
+              "P → Q",
+              "Q"
+            ],
+            "P"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "P": false,
+              "Q": true
+            }
+          }
+        },
+        "B": {
+          "counter": [
+            [
+              "P → Q",
+              "Q"
+            ],
+            "P"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "P": true,
+              "Q": false
+            }
+          }
+        },
+        "C": {
+          "counter": [
+            [
+              "P → Q",
+              "Q"
+            ],
+            "P"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "P": false,
+              "Q": false
+            }
+          }
+        },
+        "D": {
+          "counter": [
+            [
+              "P → Q",
+              "Q"
+            ],
+            "P"
+          ],
+          "in": {
+            "domain": [
+              1
+            ],
+            "ext": {
+              "P": true,
+              "Q": true
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "G-K07-01",
+    "skill": "K07",
+    "section": "nd-sl",
+    "stem": "Which derived rule takes you from A → B and ¬B to ¬A in one step?",
+    "choices": {
+      "A": "Disjunctive syllogism (DS)",
+      "B": "Modus tollens (MT)",
+      "C": "De Morgan (DeM)",
+      "D": "Conditional elimination (→E)"
+    },
+    "answer": "B",
+    "why": "MT: A → B, ¬B ⊢ ¬A. →E needs A, not ¬B.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 17.3",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K08-01",
+    "skill": "K08",
+    "section": "concepts-syntax",
+    "stem": "The proof system for SL is sound. What does that guarantee?",
+    "choices": {
+      "A": "Every valid argument has true premises.",
+      "B": "If A1, …, An ⊢ C, then A1, …, An ⊨ C.",
+      "C": "Every SL sentence is provable.",
+      "D": "If A1, …, An ⊨ C, then A1, …, An ⊢ C."
+    },
+    "answer": "B",
+    "why": "Soundness: whatever you can prove is valid. The reverse direction is completeness.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 20",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K15-01",
+    "skill": "K15",
+    "section": "nd-sl",
+    "stem": "Line 1 is ∀x(Fx → Gx). Which line can ∀E justify from it in one step?",
+    "choices": {
+      "A": "∃x(Fx → Gx)",
+      "B": "Fa → Gb",
+      "C": "Fa → Ga",
+      "D": "Fx → Gx"
+    },
+    "answer": "C",
+    "why": "∀E replaces every x with the same name. Fx → Gx has free variables, and ∃x needs ∃I.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 30–31",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K15-02",
+    "skill": "K15",
+    "section": "nd-sl",
+    "stem": "You use ∃E on ∃x Fx by starting a subproof that assumes Fc. What must be true of the name c?",
+    "choices": {
+      "A": "c does not occur in an assumption undischarged before the subproof, in ∃x Fx, or in the sentence you conclude.",
+      "B": "c must be the name a.",
+      "C": "c must already occur earlier in the proof.",
+      "D": "c may be any name at all."
+    },
+    "answer": "A",
+    "why": "Fc stands for an arbitrary witness, so c must be new to everything that matters.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt ch. 31 (∃E conditions)",
+    "origin": "generated"
+  },
+  {
+    "id": "G-K15-03",
+    "skill": "K15",
+    "section": "nd-sl",
+    "stem": "You have derived Fa and want ∀x Fx by ∀I. When is that allowed?",
+    "choices": {
+      "A": "Only inside a subproof that assumes Fa.",
+      "B": "Whenever Fa is on an accessible line.",
+      "C": "When a occurs in no undischarged assumption.",
+      "D": "Only if a also occurs in a premise."
+    },
+    "answer": "C",
+    "why": "a must be arbitrary: nothing you assumed may be about a.",
+    "source": "generated from canvas/text/root/16847634_ForAll_X_Pitt_edition.txt chs. 31–32 (∀I condition)",
+    "origin": "generated"
+  }
+]
