@@ -1,0 +1,704 @@
+Predicate Logic
+Translation
+∀x((Px ∨ Qx) → Rx)
+1
+PHIL 110 / S17
+Source: J. Dmitri GallowOutline
+Four Important Statement Forms
+2-Place Predicates
+Syntax for PL
+Vocabulary
+Grammar
+Free and Bound Variables
+Important Syntactic Features in PL
+2Four Important Statement FormsFour Important Statement Forms
+(A) All Fs (in the domain) are Gs ∀x(Fx → Gx)
+3Four Important Statement Forms
+(A) All Fs (in the domain) are Gs ∀x(Fx → Gx)
+(E) No Fs (in the domain) are Gs ∀x(Fx → ¬Gx)
+3Four Important Statement Forms
+(A) All Fs (in the domain) are Gs ∀x(Fx → Gx)
+(E) No Fs (in the domain) are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs (in the domain) are Gs ∃x(Fx ∧ Gx)
+3Four Important Statement Forms
+(A) All Fs (in the domain) are Gs ∀x(Fx → Gx)
+(E) No Fs (in the domain) are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs (in the domain) are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs (in the domain) are not Gs ∃x(Fx ∧ ¬Gx)
+3Domains
+• Remember: any quantified claim in PL (∀xAx or ∃xAx)
+is made relative to a domain.
+4Domains
+• Remember: any quantified claim in PL (∀xAx or ∃xAx)
+is made relative to a domain.
+◃ ‘∀xAx’ says Everything in the domain makes Ax true
+4Domains
+• Remember: any quantified claim in PL (∀xAx or ∃xAx)
+is made relative to a domain.
+◃ ‘∀xAx’ says Everything in the domain makes Ax true
+◃ ‘∃xAx’ says Something in the domain makes Ax true
+4Four Important Statement Forms
+(A) All Fs (in the domain) are Gs ∀x(Fx → Gx)
+(E) No Fs (in the domain) are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs (in the domain) are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs (in the domain) are not Gs ∃x(Fx ∧ ¬Gx)
+5Variants of ‘All Fs are Gs’
+◃ All Fs are Gs
+◃ Any Fis a G
+◃ Every Fis G
+6Variants of ‘No Fs are Gs’
+◃ No Fs are Gs
+◃ No Fis G
+◃ No Fis a G
+◃ There are no GFs
+7Variants of ‘Some Fs are Gs’
+◃ Some Fs are Gs
+◃ Some Fs are G
+◃ Some Fis G
+◃ Some Fis a G
+◃ There are GFs
+8Variants of ‘Some Fs are not Gs’
+◃ Some Fs are not Gs
+◃ Some Fs are not G
+◃ Some Fis not G
+◃ Some Fis a non-G
+◃ There are non-GFs
+9Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+(A) All Fs are Gs
+(E) No Fs are Gs
+(I) Some Fs are Gs
+(O) Some Fs are not Gs
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+◃ Then, use the translations:
+(A) All Fs are Gs
+(E) No Fs are Gs
+(I) Some Fs are Gs
+(O) Some Fs are not Gs
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+◃ Then, use the translations:
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs
+(I) Some Fs are Gs
+(O) Some Fs are not Gs
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+◃ Then, use the translations:
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs
+(O) Some Fs are not Gs
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+◃ Then, use the translations:
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs
+10Translation
+◃ In general: find a statement which means the same thing as
+the statement you want to translate, but which has one of
+the four forms:
+◃ Then, use the translations:
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+10An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ∀x(Fx → Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ¬∃x(Fx ∧ ¬Gx)
+(E) No Fs are Gs ∀x(Fx → ¬Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ¬∃x(Fx ∧ ¬Gx)
+(E) No Fs are Gs ¬∃x(Fx ∧ Gx)
+(I) Some Fs are Gs ∃x(Fx ∧ Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ¬∃x(Fx ∧ ¬Gx)
+(E) No Fs are Gs ¬∃x(Fx ∧ Gx)
+(I) Some Fs are Gs ¬∀x(Fx → ¬Gx)
+(O) Some Fs are not Gs ∃x(Fx ∧ ¬Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ¬∃x(Fx ∧ ¬Gx)
+(E) No Fs are Gs ¬∃x(Fx ∧ Gx)
+(I) Some Fs are Gs ¬∀x(Fx → ¬Gx)
+(O) Some Fs are not Gs ¬∀x(Fx → Gx)
+11An Aside
+• Some of you may find one or more of these alternative
+translations more natural—if so, you should feel free to use
+them instead.
+(A) All Fs are Gs ¬∃x(Fx ∧ ¬Gx)
+(E) No Fs are Gs ¬∃x(Fx ∧ Gx)
+(I) Some Fs are Gs ¬∀x(Fx → ¬Gx)
+(O) Some Fs are not Gs ¬∀x(Fx → Gx)
+◃ If you don’t find any of these more natural, don’t worry
+about it—just ignore this slide.
+11Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Everyone is funny :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Everyone is funny :
+∀xFx
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Someone is quirky :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Someone is quirky :
+∃yQy
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Everyone tall is shy :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Everyone tall is shy :
+∀z(Fz → Gz)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Everyone tall is shy :
+∀z(Tz → Sz)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No quirky people are funny :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No quirky people are funny :
+∀z(Fz → ¬Gz)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No quirky people are funny :
+∀z(Qz → ¬Fz)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Any shy quirky person is funny :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Any shy quirky person is funny :
+∀x[Fz → Gz]
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Any shy quirky person is funny :
+∀x[(Sx ∧ Qx) → Fx]
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are shy :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are shy :
+∃w(Fw ∧ Gw)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are shy :
+∃w(Tw ∧ Sw)
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No tall people are either funny or quirky :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No tall people are either funny or quirky :
+∀x[Fx → ¬Gx]
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+No tall people are either funny or quirky :
+∀x[Tx → ¬(Fx ∨ Qx)]
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are neither funny nor shy :
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are neither funny nor shy :
+∃z[Fz ∧ Gz]
+12Examples
+domain : all people
+F : is funny
+S : is shy
+T : is tall
+Q : is quirky
+Some tall people are neither funny nor shy :
+∃z[Tz ∧ ¬(Fz ∨ Sz)]
+12Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarian :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarian :
+∃x(Fx ∧ Gx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarian :
+∃x(Px ∧ Vx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some animals are vegetarian :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some animals are vegetarian :
+∃x(Fx ∧ Gx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some animals are vegetarian :
+∃xVx
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some ferocious animals are not carnivorous :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some ferocious animals are not carnivorous :
+∃x(Fx ∧ ¬Gx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some ferocious animals are not carnivorous :
+∃x(Fx ∧ ¬Cx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarians and some are not :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarians and some are not :
+∃x(Fx ∧ Gx) ∧ ∃y(Fy ∧ ¬Gy)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Some people are vegetarians and some are not :
+∃x(Px ∧ Vx) ∧ ∃y(Py ∧ ¬Vy)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If Albert is ferocious, then all people are ferocious :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If Albert is ferocious, then all people are ferocious :
+Fa → ∀x(Fx → Gx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If Albert is ferocious, then all people are ferocious :
+Fa → ∀x(Px → Fx)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Albert is ferocious if anyone is :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Albert is ferocious if anyone is :
+∃x(Fx ∧ Gx) → Fa
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+Albert is ferocious if anyone is :
+∃x(Px ∧ Fx) → Fa
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If everyone is vegetarian, then no one is carnivorous :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If everyone is vegetarian, then no one is carnivorous :
+∀x(Fx → Gx) → ∀y(Fy → ¬Gy)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+If everyone is vegetarian, then no one is carnivorous :
+∀x(Px → Vx) → ∀y(Py → ¬Cy)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+There are non-vegetarian people if and only if someone is
+ferocious :
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+There are non-vegetarian people if and only if someone is
+ferocious :
+∃x(Fx ∧ ¬Gx) ↔ ∃y(Fy ∧ Gy)
+13Examples
+domain : all animals
+P : is a person
+V : is vegetarian
+C : is carnivorous
+D : is ferocious
+a : Albert
+There are non-vegetarian people if and only if someone is
+ferocious :
+∃x(Px ∧ ¬Vx) ↔ ∃y(Py ∧ Fy)
+13Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+∀x[Fx → Gx] ∧ ∀y[Fy → ¬Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+∀x[(Bx ∧ Jx) → Gx] ∧ ∀y[Fy → ¬Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+∀x[(Bx ∧ Jx) → Dx] ∧ ∀y[Fy → ¬Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+∀x[(Bx ∧ Jx) → Dx] ∧ ∀y[(Ry ∧ Jy) → ¬Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+All black jellybeans are delicious, but no red jellybean is :
+∀x[(Bx ∧ Jx) → Dx] ∧ ∀y[(Ry ∧ Jy) → ¬Dy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+Black jellybeans are delicious :
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+Black jellybeans are delicious :
+∀x[Fx → Gx]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+Black jellybeans are delicious :
+∀x[(Bx ∧ Jx) → Gx]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+Black jellybeans are delicious :
+∀x[(Bx ∧ Jx) → Dx]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+∃x[Fx ∧ Gx] → ∀y[Fy → Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+∃x[(Rx ∧ Jx) ∧ Gx] → ∀y[Fy → Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+∃x[(Rx ∧ Jx) ∧ Dx] → ∀y[Fy → Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+∃x[(Rx ∧ Jx) ∧ Dx] → ∀y[(By ∧ Jy) → Gy]
+14Examples
+domain : all foods
+J : is a jellybean
+B : is black
+R : is red
+D : is delicious
+If some red jellybeans are delicious, then all black jellybeans are
+delicious :
+∃x[(Rx ∧ Jx) ∧ Dx] → ∀y[(By ∧ Jy) → Dy]
+14

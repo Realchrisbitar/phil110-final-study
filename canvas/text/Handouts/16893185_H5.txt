@@ -1,0 +1,98 @@
+1. We want to look at the form of an argument as a way of proving that the arguments is valid. Unfortunately, the English
+language is very messy and complicated. So thinking about the form of English sentences requires a lot of thought
+aboutthe meaning ofthose sentences. That’s important work—butit’s work for another class (a class in semanticsorthe
+philosophy of language). In this class, we’re going to take a different approach. We will introduce an artificial formal
+language, which we’ll call ‘SL’—for ‘sentence logic’. This formal language will be far less messy and less complicated than
+English, and it will allow us to think rigorously about the validity of some common argument forms.
+2. The Language SL is going to allow us to focus on the following statement forms:
+◃ It is not the case that A
+◃ Both Aand B
+◃ Either Aor B
+◃ If A, then B
+◃ Aif and only if B
+3. English statements without any of these forms will be called atomic statements. They will be translated into SL using
+statement letters—capital italic letters, A,B,C,. ..,Z.
+(a) In order to help us translate into SL, we will provide a symbolization key which tells us which English sentences
+each (relevant) statement letter is standing for. For instance:
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+◃ N.B.: the script ‘A’ and ‘B’ are very different from the statement letters ‘A’ and ‘B’. ‘A’ and ‘B’ are variables. They
+don’t represent any particular statements. ‘A’ and ‘B’ are not variables. They are used in SL to represent one and
+only one statement at a time. The symbolization key tells us which statements the statement letters represent.
+4. The logical forms above will be translated using the following symbols:
+English sentence SL sentence Name
+It is not the case that A ¬A negation
+Both Aand B (A∧ B) conjunction
+Either Aor B (A∨ B) disjunction
+If A, then B (A→ B) conditional
+Aif and only if B (A↔ B) biconditional
+5. In SL, a sentence of the form ‘¬A’ is a negation. ‘¬A’ means ‘It is not the case that A’.
+6. InSL,asentenceoftheform‘(A∧B)’isaconjunction. Inthissentence,both‘A’and‘B’arecalledconjuncts. ‘(A∧B)’
+means ‘Both Aand B’.
+(a) Using the symbolization key A : Abelard loves Heloise; and H : Heloise loves Abelard, we may translate ‘Abelard
+loves Heloise and Heloise doesn’t love Abelard’ as ‘(A ∧ ¬H)’.
+(b) SL doesn’t distinguish between the meaning of ‘and’ and ‘but’. This is one of the ways that SL is less messy than
+English. All of the following are translated into SL as conjunctions:
+20
+5. Translation into SL · phil 110 · 9/4/2026Aand B
+A, but B
+A; however, B
+A, though B
+Aas well as B
+         
+       
+
+→ (A∧ B)
+Not both Aand B
+}
+→ ¬(A∧ B)
+7. In SL, a sentence of the form ‘(A∨B)’ is a disjunction. In this sentence, both ‘A’ and ‘B’ are called disjuncts. ‘(A∨B)’
+means ‘Either Aor B’.
+(a) We must distinguish two different meanings ‘or’ might have.
+(b) If ‘or’ is exclusive, then ‘Either Aor B’ is false when both ‘A’ and ‘B’ are true.
+i. E.g., “Either you clean your room or you’re grounded”
+(c) If ‘or’ is inclusive, then ‘Either Aor B’ is true when both ‘A’ and ‘B’ are true.
+i. E.g., “Either Adam or Betsy could lift that”
+(d) In SL, ‘(A∨ B)’ translates the inclusive ‘or’. In fact, throughout this class, we will always understand ‘or’ as being
+inclusive.
+(e) A translation guide:
+Either Aor B
+Aunless B
+}
+→ (A∨ B)
+Neither Anor B
+}
+→ ¬(A∨ B)
+8. In SL, a sentence of the form ‘(A→ B)’ is a conditional. In this sentence, ‘A’ is called the antecedent, and ‘B’ is called
+the consequent. ‘(A→ B)’ means ‘If A, then B’.
+(a) A translation guide:
+If A, then B
+Aonly if B
+Bif A
+    
+  
+
+→ (A→ B)
+9. In SL, a sentence of the form ‘(A↔ B)’ is a biconditional. In this sentence, ‘A’ is called the left-hand-side, and ‘B’ is
+called the right-hand-side. ‘(A ↔ B)’ means ‘Aif and only if B’. (We’ll see later on that it means the same thing as
+‘((A→ B) ∧ (B→ A))’.
+(a) A translation guide:
+Aif and only if B
+Awhen and only when B
+}
+→ (A↔ B)
+10. A tip: to translate a sentence of English into SL, first find another sentence of English which is synonymous with the
+first,andwhichusesonlythecanonicallogicalformsintroducedabove: ‘itisnotthecasethat’,‘both...and...’,‘either...or...’,
+‘if..., then...’, and ‘...if and only if...’. Then, translate the sentence into SL using the translation guides provided above. For
+instance:
+◃ ‘I won’t go if John does’ 7→ ‘If John goes, then I won’t go’ 7→ ‘If John goes, then it is not the case that I go’ 7→ ‘(John
+goes → it is not the case that I go)’ 7→ ‘(John goes → ¬ I go)’ 7→ ‘( J → ¬I )’
+◃ (Here, I’ve used the statement letter ‘ J ’ for ‘John goes’ and ‘I ’ for ‘I go’.)
+2111. Beware! If we implement this procedure carelessly, we may end up mis-translating a sentence. For instance:
+◃ ‘I hate getting what I want and I hate not getting what I want’ 7→ ‘Both I hate getting what I want and it is not the
+case that I hate getting what I want’ 7→ ‘(I hate getting what I want ∧ it is not the case that I hate getting what I
+want)’ 7→ ‘(I hate getting what I want ∧¬ I hate getting what I want)’ 7→ ‘(H ∧ ¬H)’.
+(a) Butthesentencewestartedwithwastrue,whilethesentenceweendedupwithisanecessaryfalsehood. Something
+went wrong—one of the stages in the process didn’t mean the same thing as the sentence which came before it.
+22

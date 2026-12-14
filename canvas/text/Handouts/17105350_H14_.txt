@@ -1,0 +1,112 @@
+Natural Deduction for SL 3: Proof Strategies · phil 110 · 10/1/2026
+
+
+
+
+1. Constructing a natural deduction proof requires some measure of creativity. There is no algorithmic procedure I can
+   teach—no step-by-step instructions I can give—which will always lead you to construct a legal proof. However, I can
+   give you some tips to follow. If you practice with these tips—and I mean really practice, not just do the proofs on the
+   problem set—then you will learn how to prove things in the natural deduction system. The first, and most important
+   tip, is this:
+
+                            Tip #0: Try to form a ‘big picture’ strategy for completing the proof.
+
+
+2. Our rules are helpfully named. Each logical operator has an introduction rule and an associated elimination rule. My
+   first two tips are to use the main operators of the sentences you have available, and the sentences you’re trying to derive,
+   to guide your choice of strategy.
+
+             Tip #1: Try to use the introduction rule for the main operator of the sentence you want to write down.
+
+
+      ◃   For instance, if you want to prove ¬P from P → ¬P , it makes sense to try to use the introduction rule for negation.
+          So it makes sense to adopt the following ‘big picture’ strategy:
+
+                                                   P → ¬P
+                                                       P          Ass. (¬I )        Goal: ‘⊥’
+                                                       ..
+                                                        .
+                                                       ⊥
+                                                   ¬P             ¬I
+          (At the beginning, you may not see how to fill in the ellipses—but you don’t have to worry about that now; you’re
+          just forming a ‘big picture’ strategy.)
+
+             Tip #2: Try to use the elimination rule for the main operator of a sentence you have accessible.
+
+
+      ◃   For instance: if you are trying to prove Q from P ∨ Q and P → Q , then it makes sense to use the elimination rule
+          for ‘∨’ and adopt the following ‘big picture’ strategy:
+
+                                                   P ∨Q
+                                                   P →Q
+                                                        P        Ass. (∨E)         Goal: ‘Q ’
+                                                        ..
+                                                         .
+                                                        Q
+                                                        Q        Ass. (∨E)         Goal: ‘Q ’
+                                                        ..
+                                                         .
+                                                        Q
+                                                   Q             ∨E
+
+
+                                                                59
+Natural Deduction for SL 3: Proof Strategies · phil 110 · 10/1/2026
+
+
+3.   Notice that, when I was constructing the ‘big picture’ strategies above, I wrote in a ‘goal’ next to each new sub-proof.
+     That’s my third tip: as you go along and form new sub-proofs, you should also explicitly form new sub-goals for what
+     you want to accomplish within that subproof. This will help you structure your thinking about the proof.
+
+             Tip #3: As you form new sub-proofs, explicitly write down your new sub-goals within that sub-proof.
+
+
+4.   My next tip is to never forget the power of a contradiction. Once you have a contradiction, you can use the rule ‘⊥E’ to
+     get literally anything you want.
+
+             Tip #4: Keep in mind: once you have a contradiction, ⊥, you can get anything you want.
+
+
+5. Next tip: think about the meaning of the sentences you’re writing down. If your strategy requires you to derive B from
+   A, think about whether or not A entails B.
+
+             Tip #5: When you’re forming a ‘big picture’ strategy, think about whether the things that strategy
+             requires you to derive are actually entailed by your assumptions. If they are not, abandon that strategy.
+
+
+      ◃   For instance, suppose you’re trying to prove ¬A ∨ ¬B from ¬(A ∧ B). And suppose you adopt the following ‘big
+          picture’ strategy:
+
+                                                    ¬(A ∧ B)
+                                                       A             Ass. (¬I )    Goal: ‘⊥’
+                                                       ..
+                                                        .
+                                                       ⊥
+                                                    ¬A               ¬I
+                                                    ¬A ∨ ¬B          ∨I
+          Stop and think about that for a second—the proof system won’t allow you to prove anything that isn’t entailed by
+          your assumptions. But this strategy requires us to prove ¬A from ¬(A ∧ B). But ¬(A ∧ B) just tells us that it’s not
+          the case that both A and B are true. So for all the assumption tells us, it could be that A is true and B is false. So
+          ¬A isn’t entailed by ¬(A ∧ B). So we won’t be able to prove it. So this strategy is doomed. We should abandon it.
+
+6. What do we do, then? How can we prove ¬A ∨ ¬B from ¬(A ∧ B)? The next tip says: if you’re stuck, and you can’t find
+   any other ‘big picture’ strategy: try negation elimination.
+
+             Tip #6: If you see no other ‘big picture’ strategies, then try a negation elimination strategy, where you
+             assume the negation of the thing you want to prove, and attempt to derive a contradiction.
+
+
+      ◃   If anything works, negation elimination will.
+
+7. One final tip: you will often end up stuck, unsure about how to proceed. In those circumstances, the absolute worst thing
+   to do is to stare at a blank page, expecting that something will jump out at you. If you’ve no ideas, just do something—
+   anything. Make a bold assumption, see what follows from it. Oftentimes, it’s only after embarking on a chain of reasoning
+   that you can begin to see where it’s taking you. So if you’re not sure how to get started: don’t worry about it, and just
+   get started.
+
+                Tip #7: If you don’t know how to proceed, and you don’t have any ideas, just do something.
+
+
+
+                                                                60
+

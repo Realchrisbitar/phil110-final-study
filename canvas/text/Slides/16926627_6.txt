@@ -1,0 +1,1117 @@
+Sentential Logic
+Syntax
+
+
+
+phil 110
+September 8th, 2026
+           (¬P ∧ Q)   ¬(P ∧ Q)
+
+           ¬P   Q     (P ∧ Q)
+
+            P          P   Q
+
+
+                                 1
+Outline
+
+
+
+
+  The Language SL
+     Syntax for SL
+     Semantics for SL
+
+
+
+
+                        2
+Outline
+
+
+
+
+  The Language SL
+     Syntax for SL
+     Semantics for SL
+
+
+
+
+                        3
+The Plan
+
+
+
+    • Construct an artificial language, ‘SL’, within which we can
+      be incredibly precise about which arguments are
+      deductively valid and which are deductively invalid.
+
+
+
+
+                                                                    4
+The Plan
+
+
+
+    • Construct an artificial language, ‘SL’, within which we can
+      be incredibly precise about which arguments are
+      deductively valid and which are deductively invalid.
+    • Provide a method for translating statements of English into
+      SL and statements of SL into English
+
+
+
+
+                                                                    4
+The Plan
+
+
+
+    • Construct an artificial language, ‘SL’, within which we can
+      be incredibly precise about which arguments are
+      deductively valid and which are deductively invalid.
+    • Provide a method for translating statements of English into
+      SL and statements of SL into English
+    • The advantage: we can theorize about relations of
+      deductive validity without having to worry about the
+      ambiguity of English
+
+
+
+                                                                    4
+Languages in General
+
+    • To specify a language, we need to provide:
+
+
+
+
+                                                   5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+
+
+
+
+                                                   5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+              • e.g., rules for saying which strings of words are
+                grammatical and which aren’t
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+              • e.g., rules for saying which strings of words are
+                grammatical and which aren’t
+                ‘Bubbie makes pickles’ X
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+              • e.g., rules for saying which strings of words are
+                grammatical and which aren’t
+                ‘Bubbie makes pickles’ X
+                ‘Up bouncy ball door John variously catapult’ ×
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+              • e.g., rules for saying which strings of words are
+                grammatical and which aren’t
+                ‘Bubbie makes pickles’ X
+                ‘Up bouncy ball door John variously catapult’ ×
+         • a way to interpret the meaning of every grammatical
+           expression of the language
+
+
+
+
+                                                                                 5
+Languages in General
+
+    • To specify a language, we need to provide:
+         • a vocabulary for the language
+              • e.g., a list of the words of English and their parts of speech
+         • a grammar for the language
+              • e.g., rules for saying which strings of words are
+                grammatical and which aren’t
+                ‘Bubbie makes pickles’ X
+                ‘Up bouncy ball door John variously catapult’ ×
+         • a way to interpret the meaning of every grammatical
+           expression of the language
+              • e.g., a dictionary entry for every word of English and rules
+                for constructing the meaning of sentences out of the
+                meanings of words
+
+                                                                                 5
+Languages in General
+
+
+
+
+                        {
+                            1. Vocabulary
+               syntax −−−
+                            2. Grammar
+               semantics −−3. Meaning
+
+
+
+
+                                            6
+Outline
+
+
+
+
+  The Language SL
+     Syntax for SL
+     Semantics for SL
+
+
+
+
+                        7
+The Vocabulary of SL
+
+    • The vocabulary of SL includes the following symbols:
+
+
+
+
+                                                             8
+The Vocabulary of SL
+
+    • The vocabulary of SL includes the following symbols:
+        1. An infinite number of statement letters:
+
+                A, B, C, ..., Y, Z, A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ...
+
+
+
+
+                                                                               8
+The Vocabulary of SL
+
+    • The vocabulary of SL includes the following symbols:
+        1. An infinite number of statement letters:
+
+                A, B, C, ..., Y, Z, A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ...
+
+        2. logical operators:
+                                     ¬, ∧, ∨, →, ↔
+
+
+
+
+                                                                               8
+The Vocabulary of SL
+
+    • The vocabulary of SL includes the following symbols:
+        1. An infinite number of statement letters:
+
+                A, B, C, ..., Y, Z, A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ...
+
+        2. logical operators:
+                                     ¬, ∧, ∨, →, ↔
+
+        3. parenthases
+                                           (, )
+
+
+
+
+                                                                               8
+The Vocabulary of SL
+
+    • The vocabulary of SL includes the following symbols:
+        1. An infinite number of statement letters:
+
+                A, B, C, ..., Y, Z, A1, B1, C1, ..., Y1, Z1, A2, B2, C2, ...
+
+        2. logical operators:
+                                     ¬, ∧, ∨, →, ↔
+
+        3. parenthases
+                                           (, )
+
+
+
+    • Nothing else is included in the vocabulary of SL.
+
+                                                                               8
+The Grammar of SL
+
+
+
+    • Any sequence of the symbols in the vocabulary of SL is an
+      expression of SL.
+
+
+
+
+                                                                  9
+The Grammar of SL
+
+
+
+    • Any sequence of the symbols in the vocabulary of SL is an
+      expression of SL.
+
+                    ((()A23 ∧ ∧ →→ Z
+                    P → (Q) ⊃ ∧())
+                    (P → (Q → (R → (S → T))))
+                    A ∧ B ∧ (C¬D)))
+
+
+
+
+                                                                  9
+The Grammar of SL
+
+
+
+    • Any sequence of the symbols in the vocabulary of SL is an
+      expression of SL.
+
+                    ((()A23 ∧ ∧ →→ Z
+                    P → (Q) ⊃ ∧())
+                    (P → (Q → (R → (S → T))))
+                    A ∧ B ∧ (C¬D)))
+
+
+
+
+                                                                  9
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+
+
+
+
+                                                             10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+
+
+
+
+                                                             10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+
+
+
+
+                                                             10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+       ∧) If ‘ A’ and ‘B’ are sentences, then ‘( A ∧ B)’ is a sentence.
+
+
+
+
+                                                                          10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+       ∧) If ‘ A’ and ‘B’ are sentences, then ‘( A ∧ B)’ is a sentence.
+       ∨) If ‘ A’ and ‘B’ are sentences, then ‘( A ∨ B)’ is a sentence.
+
+
+
+
+                                                                          10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+       ∧) If ‘ A’ and ‘B’ are sentences, then ‘( A ∧ B)’ is a sentence.
+       ∨) If ‘ A’ and ‘B’ are sentences, then ‘( A ∨ B)’ is a sentence.
+      →) If ‘ A’ and ‘B’ are sentences, then ‘( A → B)’ is a sentence.
+
+
+
+
+                                                                          10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+       ∧) If ‘ A’ and ‘B’ are sentences, then ‘( A ∧ B)’ is a sentence.
+       ∨) If ‘ A’ and ‘B’ are sentences, then ‘( A ∨ B)’ is a sentence.
+      →) If ‘ A’ and ‘B’ are sentences, then ‘( A → B)’ is a sentence.
+      ↔) If ‘ A’ and ‘B’ are sentences, then ‘( A ↔ B)’ is a sentence.
+
+
+
+
+                                                                          10
+The Grammar of SL
+
+
+
+    • We define a sentence of SL with the following rules.
+      SL) Any statement letter, by itself, is a sentence.
+       ¬) If ‘ A’ is a sentence, then ‘¬A’ is a sentence.
+       ∧) If ‘ A’ and ‘B’ are sentences, then ‘( A ∧ B)’ is a sentence.
+       ∨) If ‘ A’ and ‘B’ are sentences, then ‘( A ∨ B)’ is a sentence.
+      →) If ‘ A’ and ‘B’ are sentences, then ‘( A → B)’ is a sentence.
+      ↔) If ‘ A’ and ‘B’ are sentences, then ‘( A ↔ B)’ is a sentence.
+       −) Nothing else is a sentence.
+
+
+
+
+                                                                          10
+Meta-variables
+
+
+
+
+    ◃ ‘A’ and ‘B’ do not appear in the vocabulary of SL.
+
+
+
+
+                                                           11
+Meta-variables
+
+
+
+
+    ◃ ‘A’ and ‘B’ do not appear in the vocabulary of SL.
+    ◃ They are metavariables—variables whose potential values
+      are sentences of SL.
+
+
+
+
+                                                                11
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+
+
+
+
+                                                     12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+        a) ‘P’ is a sentence                         [from (SL)]
+
+
+
+
+                                                                   12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+       a) ‘P’ is a sentence                          [from (SL)]
+       b) ‘Q’ is a sentence                          [from (SL)]
+
+
+
+
+                                                                   12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+       a) ‘P’ is a sentence                            [from (SL)]
+       b) ‘Q’ is a sentence                            [from (SL)]
+       c) So, ‘(P ∨ Q)’ is a sentence   [from (a) and (b) and (∨)]
+
+
+
+
+                                                                     12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+       a) ‘P’ is a sentence                             [from (SL)]
+       b) ‘Q’ is a sentence                             [from (SL)]
+       c) So, ‘(P ∨ Q)’ is a sentence    [from (a) and (b) and (∨)]
+       d) So, ‘¬(P ∨ Q)’ is a sentence           [from (c) and (¬)]
+
+
+
+
+                                                                      12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+       a) ‘P’ is a sentence                             [from (SL)]
+       b) ‘Q’ is a sentence                             [from (SL)]
+       c) So, ‘(P ∨ Q)’ is a sentence    [from (a) and (b) and (∨)]
+       d) So, ‘¬(P ∨ Q)’ is a sentence           [from (c) and (¬)]
+       e) ‘R’ is a sentence                             [from (SL)]
+
+
+
+
+                                                                      12
+The Grammar of SL
+
+
+
+
+    • To show that ‘(¬(P ∨ Q) → R)’ is a sentence:
+       a) ‘P’ is a sentence                               [from (SL)]
+       b) ‘Q’ is a sentence                               [from (SL)]
+       c) So, ‘(P ∨ Q)’ is a sentence      [from (a) and (b) and (∨)]
+       d) So, ‘¬(P ∨ Q)’ is a sentence             [from (c) and (¬)]
+       e) ‘R’ is a sentence                               [from (SL)]
+       f) So, ‘(¬(P ∨ Q) → R)’ is a sentence [from (d), (e), and (→)]
+
+
+
+
+                                                                        12
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)?
+
+
+
+
+                     13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+
+
+
+
+                    13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))?
+
+
+
+
+                             13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+
+
+
+
+                            13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))?
+
+
+
+
+                             13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))
+
+
+
+
+                            13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))
+    ◃ ((X ∧ Y ∧ Z) → W)?
+
+
+
+
+                            13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))
+    ◃ ((X ∧ Y ∧ Z) → W)
+
+
+
+
+                            13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))
+    ◃ ((X ∧ Y ∧ Z) → W)
+    ◃ (P ∧ (Q ∨ R))?
+
+
+
+
+                            13
+Sentences?
+
+
+
+
+    ◃ (¬A) → (¬B)
+    ◃ ((A → B) → (B → A))
+    ◃ ((A → B) → (B → A))
+    ◃ ((X ∧ Y ∧ Z) → W)
+    ◃ (P ∧ (Q ∨ R))
+
+
+
+
+                            13
+Conventions
+
+
+
+    • We will allow ourselves to omit the outermost parenthases,
+      writing ‘¬(P ∨ Q) → R’ instead of ‘(¬(P ∨ Q) → R)’
+
+
+
+
+                                                                   14
+Conventions
+
+
+
+    • We will allow ourselves to omit the outermost parenthases,
+      writing ‘¬(P ∨ Q) → R’ instead of ‘(¬(P ∨ Q) → R)’
+        ◃ Note: we don’t drop them in ‘¬(P ∧ Q)’.
+
+
+
+
+                                                                   14
+Conventions
+
+
+
+    • We will allow ourselves to omit the outermost parenthases,
+      writing ‘¬(P ∨ Q) → R’ instead of ‘(¬(P ∨ Q) → R)’
+         ◃ Note: we don’t drop them in ‘¬(P ∧ Q)’.
+    • We will allow ourselves to use square brackets in addition
+      to parentheses, for clarity.
+
+
+
+
+                                                                   14
+Conventions
+
+
+
+    • We will allow ourselves to omit the outermost parenthases,
+      writing ‘¬(P ∨ Q) → R’ instead of ‘(¬(P ∨ Q) → R)’
+         ◃ Note: we don’t drop them in ‘¬(P ∧ Q)’.
+    • We will allow ourselves to use square brackets in addition
+      to parentheses, for clarity.
+    ◃ ((A ∨ B) ∧ (A ↔ S)) → ((R ∧ T) → ¬Q)
+
+
+
+
+                                                                   14
+Conventions
+
+
+
+    • We will allow ourselves to omit the outermost parenthases,
+      writing ‘¬(P ∨ Q) → R’ instead of ‘(¬(P ∨ Q) → R)’
+         ◃ Note: we don’t drop them in ‘¬(P ∧ Q)’.
+    • We will allow ourselves to use square brackets in addition
+      to parentheses, for clarity.
+    ◃ ((A ∨ B) ∧ (A ↔ S)) → ((R ∧ T) → ¬Q)
+    ◃ [(A ∨ B) ∧ (A ↔ S)] → [(R ∧ T) → ¬Q]
+
+
+
+                                                                   14
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+
+
+
+
+                                                                     15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+
+
+
+
+                                                                     15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+        a) ‘P’ is a sentence                           [from (SL)]
+
+
+
+
+                                                                     15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) So, ‘¬P’ is a sentence                [from (a) and (¬)]
+
+
+
+
+                                                                      15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) So, ‘¬P’ is a sentence                [from (a) and (¬)]
+        c) ‘Q’ is a sentence                            [from (SL)]
+
+
+
+
+                                                                      15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) So, ‘¬P’ is a sentence               [from (a) and (¬)]
+        c) ‘Q’ is a sentence                            [from (SL)]
+        d) So, ‘(¬P ∧ Q)’ is a sentence     [from (b), (c), and (∧)]
+
+
+
+
+                                                                       15
+Main Operators
+
+
+
+    • A sentence’s main operator is just the operator associated
+      with the last rule which would have to be applied if we were
+      building the formula up by applying the rules for sentences.
+    • E.g., what is the main operator of ‘¬P ∧ Q’?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) So, ‘¬P’ is a sentence               [from (a) and (¬)]
+        c) ‘Q’ is a sentence                            [from (SL)]
+        d) So, ‘(¬P ∧ Q)’ is a sentence     [from (b), (c), and (∧)]
+    • So, the main operator is ‘∧’
+
+
+                                                                       15
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+
+
+
+
+                                                                    16
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+        a) ‘P’ is a sentence                           [from (SL)]
+
+
+
+
+                                                                     16
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+        a) ‘P’ is a sentence                           [from (SL)]
+        b) ‘Q’ is a sentence                           [from (SL)]
+
+
+
+
+                                                                     16
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) ‘Q’ is a sentence                            [from (SL)]
+        c) So, ‘(P ∧ Q)’ is a sentence      [from (a), (b), and (∧)]
+
+
+
+
+                                                                       16
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) ‘Q’ is a sentence                            [from (SL)]
+        c) So, ‘(P ∧ Q)’ is a sentence      [from (a), (b), and (∧)]
+        d) So, ‘¬(P ∧ Q)’ is a sentence         [from (c) and (¬)]
+
+
+
+
+                                                                       16
+Main Operators
+
+
+
+
+    • What if we had applied the rule (∧) first, and then applied
+      the rule (¬)?
+        a) ‘P’ is a sentence                            [from (SL)]
+        b) ‘Q’ is a sentence                            [from (SL)]
+        c) So, ‘(P ∧ Q)’ is a sentence      [from (a), (b), and (∧)]
+        d) So, ‘¬(P ∧ Q)’ is a sentence         [from (c) and (¬)]
+    • ‘¬(P ∧ Q)’ is not the same sentence as ‘(¬P ∧ Q)’
+
+
+
+
+                                                                       16
+Subsentences
+
+
+
+
+    • ‘B’ is a subsentence of ‘ A’ if and only if, in the course of
+      building up ‘ A’ by applying the rules for sentences, ‘B’
+      appears on a line before ‘A’.
+
+
+
+
+                                                                      17
+Subsentences
+
+
+
+
+    • ‘B’ is a subsentence of ‘ A’ if and only if, in the course of
+      building up ‘ A’ by applying the rules for sentences, ‘B’
+      appears on a line before ‘A’.
+         • ‘¬P’ is a subsentence of ‘¬P ∧ Q’
+
+
+
+
+                                                                      17
+Subsentences
+
+
+
+
+    • ‘B’ is a subsentence of ‘ A’ if and only if, in the course of
+      building up ‘ A’ by applying the rules for sentences, ‘B’
+      appears on a line before ‘A’.
+         • ‘¬P’ is a subsentence of ‘¬P ∧ Q’
+         • ‘¬P’ is not a subsentence of ‘¬(P ∧ Q)’
+
+
+
+
+                                                                      17
+Syntactic Structure
+
+                (¬(P ∨ Q) → R)
+
+                          (→)
+
+
+               ¬(P ∨ Q)          R
+
+                    (¬)         (SL)
+
+                (P ∨ Q)
+
+                    (∨)
+
+
+                P         Q
+                                       18
+              (SL)    (SL)
+Syntactic Structure
+
+
+
+
+               (¬(P ∨ Q) → R)
+
+               ¬(P ∨ Q)   R
+
+                (P ∨ Q)
+
+                 P Q
+
+
+
+
+                                19
+Syntactic Structure
+
+
+
+
+        (¬P ∧ Q)      ¬(P ∧ Q)
+
+         ¬P   Q       (P ∧ Q)
+
+         P             P Q
+
+
+
+
+                                 20
+Scope
+
+
+    • The scope of a logical operator (in a sentence) is the
+      sub-sentence for which that operator is the main operator.
+
+
+
+
+                                                                   21
+Scope
+
+
+    • The scope of a logical operator (in a sentence) is the
+      sub-sentence for which that operator is the main operator.
+    ◃ The scope of ‘¬’ in
+
+                            ¬(P ∧ Q) → (R ↔ S)
+
+
+
+
+                                                                   21
+Scope
+
+
+    • The scope of a logical operator (in a sentence) is the
+      sub-sentence for which that operator is the main operator.
+    ◃ The scope of ‘¬’ in
+
+                            ¬(P ∧ Q) → (R ↔ S)
+
+
+
+
+                                                                   21
+Scope
+
+
+    • The scope of a logical operator (in a sentence) is the
+      sub-sentence for which that operator is the main operator.
+    ◃ The scope of ‘¬’ in
+
+                            ¬(P ∧ Q) → (R ↔ S)
+
+    ◃ The scope of ‘∧’ in
+
+                        ¬[(A ↔ B) ∧ (S ∨ ¬T)]
+
+
+
+
+                                                                   21
+Scope
+
+
+    • The scope of a logical operator (in a sentence) is the
+      sub-sentence for which that operator is the main operator.
+    ◃ The scope of ‘¬’ in
+
+                            ¬(P ∧ Q) → (R ↔ S)
+
+    ◃ The scope of ‘∧’ in
+
+                        ¬[(A ↔ B) ∧ (S ∨ ¬T)]
+
+
+
+
+                                                                   21
+

@@ -1,0 +1,81 @@
+     arguments and validity · phil 110 · 8/28/2026
+
+     Arguments
+1. An argument is a collection of reasons for believing some claim
+2. We typically use arguments to attempt to persuade one another
+     (a)   The claim we’re trying to presuade each other to believe—the thing that the argument is arguing for—is called the
+           conclusion of the argument
+     (b)   The reasons which are presented in the conclusion’s favor are called the premises of the argument.
+3.   For our purposes in this class, we’ll adopt a slightly more general and more formal definition of an argument.
+
+                            An argument is a collection of statements, at most one of which is designated
+                            as the conclusion, the others of which are designated as the premises
+
+
+     (a)   On this definition, the following will count as an argument, even though the premises don’t intuitively give you
+           any reason to accept its conclusion:
+                               Bacon isn’t meat
+                               Samuel Huntington is spry
+                               Summer will never come
+                          ∴ Elmer Fudd isn’t fictional
+     (b)   A statement is a sentence which is capable of being true or false.
+     (c)   A test: given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then ‘ A’ is a statement. If ‘It is true that A’ does
+           not make sense, then ‘ A’ is not a statement.
+                Statements: ‘I ate my car keys’, ‘Nobody knows the trouble I’ve seen’, ‘Chocolate is tasty’
+                Non-statements: ‘Try jiggling the handle’, ‘Who ate the car keys?’, ‘Ouch!’
+
+
+     Validity
+4.   One important way for an argument to be good: the truth of all of its premises guarantees the truth of its conclusion. If
+     the premises are all true, then the conclusion must be true as well.
+
+                                 An argument is valid if and only if it is impossible for its premises
+                                 to all be true while its conclusion is simultaneously false.
+
+                                 An argument is invalid if and only if it is possible for its premises
+                                 to all be true while its conclusion is simultaneously false.
+
+
+     (a)   A valid arguments can have false premises
+     (b)   A valid arguments can have a false conclusion
+     (c)   When it comes to validity, it doesn’t matter whether the premises and conclusion are actually true or false. The
+           only thing that matters is whether it’s possible for the premises to all be true while the conclusion is false.
+     (d)   If the premises of a valid argument are all true, then we say that the argument is sound.
+                                An argument is sound if and only if it is valid and it has all true premises.
+
+
+
+                                                                     7
+                                     (a) Valid                                            (b) Invalid
+
+    Figure 1: All the points in the circle P1 are possibilities in which the premise P1 is true. All points outside of the circle
+    P1 are possibilities in which the premise P1 is false. All the points in the circle P2 are possibilities in which P2 is true.
+    All points outside P2 are possibilities in which P2 is false. All points in C are possibilities in which the conclusion C is
+    true; all those outside of C are possibilities in which C is false. For the argument P1, P2, ∴ C to be valid is for there to be
+    no possibilities in the grey region—no possibilities in which P1 and P2 are both true, while C is false. For the argument
+    to be invalid is for there to be a possibility like this.
+
+
+    (e)   Consider an argument from the premises P1 and P2 to the conclusion C: P1, P2, ∴ C. In the Venn diagram in
+          figure 1, the circle labeled P1 contains all the possibilities in which P1 is true. The circle labeled P2 contains all the
+          possibilities in which P2 is true. The circle labeled C contains all the possibilities in which C is true. Then, what it
+          is for the argument to be valid is for the area in grey to be empty—it is for there to be no possibilities in which P1
+          and P2 are both true, but C is false. For it to be invalid is for there to be some possibility like this.
+    (f)   So, if the argument P1, P2, ∴, C is invalid, then you should be able to point to a possibility in which P1 and P2 are
+          true but C is false. This is a way to demonstrate that an argument is invalid.
+
+5. Special cases of validity:
+    (a)   If it is impossible for an argument’s premises to all be true, then it is automatically impossible for all of the argu-
+          ment’s premises to be true while its conclusion is false—no matter what its conclusion is.
+    (b)   So, if it’s impossible for an argument’s premises to all be true, then it will automatically be valid—no matter what
+          its conclusion is.
+    (c)   Also, if it is impossible for an argument’s conclusion to be false, then it is automatically impossible for all of the
+          argument’s premises to be true while its conclusion is false—no matter what its premises are.
+    (d)   So, if it’s impossible for an argument’s conclusion to be false, then it will automatically be valid—no matter what
+          its premises are.
+
+
+
+
+                                                                   8
+

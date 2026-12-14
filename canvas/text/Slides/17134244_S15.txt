@@ -1,0 +1,1462 @@
+Derived Rules
+Natural Deduction for SL 4
+
+
+phil 110 · 10/2/2026
+
+            1          A              Ass. (LEM)
+
+            2          A∧A            ∧I 1
+
+            3          ¬A             Ass. (LEM)
+
+            4          ¬A ∨ A         ∨I 3
+
+            5    (A ∧ A) ∨ (¬A ∨ A)   LEM 1–2, 3–4
+
+                                                     1
+Outline
+
+
+
+
+  Derived Rules
+
+
+
+
+                  2
+Derived Rules
+
+
+
+
+    • The plan: use the basic rules to establish additional rules
+
+
+
+
+                                                                    3
+Reiteration
+
+
+
+
+                  Reiteration (R)
+                    A
+              ◃     A
+
+
+
+
+                                    4
+Reiteration
+
+
+
+
+              m   A
+
+
+
+
+                      5
+Reiteration
+
+
+
+
+              m   A
+              k   A∧ A   ∧I m
+
+
+
+
+                                5
+Reiteration
+
+
+
+
+               m    A
+                k   A∧ A   ∧I m
+
+              k+1   A      ∧E k
+
+
+
+
+                                  5
+Disjunctive Syllogism
+
+                 Disjunctive Syllogism (DS)
+                         A∨ B
+                         ¬A
+
+                   ◃     B
+
+
+                         A∨ B
+                         ¬B
+
+                   ◃     A
+
+
+                                              6
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+
+
+
+                        7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k       A     Ass. (∨E)
+
+
+
+
+                                    7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k       A     Ass. (∨E)
+
+        k+1       ⊥     ⊥I n, k
+
+
+
+
+                                    7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k       A     Ass. (∨E)
+
+        k+1       ⊥     ⊥I n, k
+
+        k+2       B     ⊥E k+1
+
+
+
+
+                                    7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k       A     Ass. (∨E)
+
+        k+1       ⊥     ⊥I n, k
+
+        k+2       B     ⊥E k+1
+
+        k+3       B     Ass. (∨E)
+
+
+
+
+                                    7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k       A     Ass. (∨E)
+
+        k+1       ⊥     ⊥I n, k
+
+        k+2       B     ⊥E k+1
+
+        k+3       B     Ass. (∨E)
+
+        k+4       B     R k+3
+
+
+
+                                    7
+Disjunctive Syllogism
+
+         m      A∨ B
+          n     ¬A
+
+          k         A   Ass. (∨E)
+
+        k+1         ⊥   ⊥I n, k
+
+        k+2         B   ⊥E k+1
+
+        k+3         B   Ass. (∨E)
+
+        k+4         B   R k+3
+
+        k+5     B       ∨E m, k–k+2, k+3–k+4
+
+                                               7
+Double Negation Elimination
+
+
+
+
+            Double Negation Elimination (DNE)
+                   ¬¬ A
+
+             ◃     A
+
+
+
+
+                                                8
+Double Negation Elimination
+
+
+
+
+              m     ¬¬A
+
+
+
+
+                              9
+Double Negation Elimination
+
+
+
+
+              m     ¬¬A
+
+               k      ¬A      Ass. (¬E)
+
+
+
+
+                                          9
+Double Negation Elimination
+
+
+
+
+              m     ¬¬A
+
+               k      ¬A      Ass. (¬E)
+
+             k+1      ⊥       ⊥I m, k
+
+
+
+
+                                          9
+Double Negation Elimination
+
+
+
+
+              m     ¬¬A
+
+               k        ¬A    Ass. (¬E)
+
+             k+1        ⊥     ⊥I m, k
+
+             k+2    A         ¬E k–k+1
+
+
+
+
+                                          9
+Modus Tollens
+
+
+
+
+                    Modus Tollens (MT)
+                    A→ B
+                    ¬B
+
+                ◃   ¬A
+
+
+
+
+                                         10
+Modus Tollens
+
+
+
+                m   A→ B
+                n   ¬B
+
+
+
+
+                           11
+Modus Tollens
+
+
+
+                m   A→ B
+                n   ¬B
+
+                k    A     Ass. (¬I)
+
+
+
+
+                                       11
+Modus Tollens
+
+
+
+                m   A→ B
+                n   ¬B
+
+                k    A     Ass. (¬I)
+
+            k+1      B     → E m, k
+
+
+
+
+                                       11
+Modus Tollens
+
+
+
+                m   A→ B
+                n   ¬B
+
+                k    A     Ass. (¬I)
+
+            k+1      B     → E m, k
+
+            k+2      ⊥     ⊥I n, k+1
+
+
+
+
+                                       11
+Modus Tollens
+
+
+
+                m   A→ B
+                n   ¬B
+
+                k    A     Ass. (¬I)
+
+            k+1      B     → E m, k
+
+            k+2      ⊥     ⊥I n, k+1
+
+            k+3     ¬A     ¬I k–k+2
+
+
+
+                                       11
+Law of Excluded Middle
+
+              Law of Excluded Middle (LEM)
+                         A
+                        ..
+                         .
+
+                        B
+                        ¬A
+                        ..
+                         .
+
+                        B
+               ◃    B
+
+                                             12
+Law of Excluded Middle
+
+             1
+
+
+
+
+                         13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2      A          Ass. (¬I)
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2      A          Ass. (¬I)
+
+             3      A ∨ ¬A     ∨I 2
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2      A          Ass. (¬I)
+
+             3      A ∨ ¬A     ∨I 2
+
+             4      ⊥          ⊥I 1, 3
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2      A          Ass. (¬I)
+
+             3      A ∨ ¬A     ∨I 2
+
+             4      ⊥          ⊥I 1, 3
+
+             5    ¬A           ¬I 2–4
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2      A          Ass. (¬I)
+
+             3      A ∨ ¬A     ∨I 2
+
+             4      ⊥          ⊥I 1, 3
+
+             5    ¬A           ¬I 2–4
+
+             6    A ∨ ¬A       ∨I 5
+
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2        A        Ass. (¬I)
+
+             3        A ∨ ¬A   ∨I 2
+
+             4        ⊥        ⊥I 1, 3
+
+             5    ¬A           ¬I 2–4
+
+             6    A ∨ ¬A       ∨I 5
+
+             7    ⊥            ⊥I 1, 6
+
+
+
+                                           13
+Law of Excluded Middle
+
+             1    ¬(A ∨ ¬ A)   Ass. (¬E)
+
+             2        A        Ass. (¬I)
+
+             3        A ∨ ¬A   ∨I 2
+
+             4        ⊥        ⊥I 1, 3
+
+             5    ¬A           ¬I 2–4
+
+             6    A ∨ ¬A       ∨I 5
+
+             7    ⊥            ⊥I 1, 6
+
+             8   A ∨ ¬A        ¬E 1–7
+
+                                           13
+Law of Excluded Middle
+
+              Law of Excluded Middle (LEM)
+                         A
+                        ..
+                         .
+
+                        B
+                        ¬A
+                        ..
+                         .
+
+                        B
+               ◃    B
+
+                                             14
+DeMorgan’s Rules
+
+
+
+
+                   DeMorgan’s Rules (DeM)
+
+
+              ¬(A ∧ B)       ▹◃   ¬A ∨ ¬B
+              ¬(A ∨ B)       ▹◃   ¬A ∧ ¬B
+
+
+
+
+                                            15
+1   ¬(A ∧ B)
+
+
+
+
+               16
+1   ¬(A ∧ B)
+
+2     A        Ass. (LEM)
+
+
+
+
+                            16
+1   ¬(A ∧ B)
+
+2     A        Ass. (LEM)
+
+3         B    Ass. (¬I)
+
+
+
+
+                            16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+
+
+
+                              16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+5         ⊥      ⊥I 1, 4
+
+
+
+
+                              16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+5         ⊥      ⊥I 1, 4
+
+6    ¬B          ¬I 3–5
+
+
+
+
+                              16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+5         ⊥      ⊥I 1, 4
+
+6    ¬B          ¬I 3–5
+
+7    ¬A ∨ ¬B     ∨I 6
+
+
+
+
+                              16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+5         ⊥      ⊥I 1, 4
+
+6    ¬B          ¬I 3–5
+
+7    ¬A ∨ ¬B     ∨I 6
+
+8    ¬A          Ass. (LEM)
+
+
+
+
+                              16
+1   ¬(A ∧ B)
+
+2     A          Ass. (LEM)
+
+3         B      Ass. (¬I)
+
+4         A∧ B   ∧I 2, 3
+
+5         ⊥      ⊥I 1, 4
+
+6    ¬B          ¬I 3–5
+
+7    ¬A ∨ ¬B     ∨I 6
+
+8    ¬A          Ass. (LEM)
+
+9    ¬A ∨ ¬B     ∨I 7
+
+
+                              16
+ 1   ¬(A ∧ B)
+
+ 2     A          Ass. (LEM)
+
+ 3         B      Ass. (¬I)
+
+ 4         A∧ B   ∧I 2, 3
+
+ 5         ⊥      ⊥I 1, 4
+
+ 6    ¬B          ¬I 3–5
+
+ 7    ¬A ∨ ¬B     ∨I 6
+
+ 8    ¬A          Ass. (LEM)
+
+ 9    ¬A ∨ ¬B     ∨I 7
+
+10   ¬A ∨ ¬B      LEM 2–7, 8–9
+                                 16
+1   ¬A ∨ ¬B
+
+
+
+
+              17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+5        ¬A   Ass. (∨E)
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+5        ¬A   Ass. (∨E)
+
+6        ⊥    ⊥I 3, 5
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+5        ¬A   Ass. (∨E)
+
+6        ⊥    ⊥I 3, 5
+
+7        ¬B   Ass. (∨E)
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+5        ¬A   Ass. (∨E)
+
+6        ⊥    ⊥I 3, 5
+
+7        ¬B   Ass. (∨E)
+
+8        ⊥    ⊥I 4, 7
+
+
+
+
+                          17
+1   ¬A ∨ ¬B
+
+2    A∧ B     Ass. (¬I)
+
+3    A        ∧E 2
+
+4    B        ∧E 2
+
+5        ¬A   Ass. (∨E)
+
+6        ⊥    ⊥I 3, 5
+
+7        ¬B   Ass. (∨E)
+
+8        ⊥    ⊥I 4, 7
+
+9    ⊥        ∨E 1, 5–6, 7–8
+
+
+                               17
+1    ¬A ∨ ¬B
+
+2      A∧ B     Ass. (¬I)
+
+3      A        ∧E 2
+
+4      B        ∧E 2
+
+5          ¬A   Ass. (∨E)
+
+6          ⊥    ⊥I 3, 5
+
+7          ¬B   Ass. (∨E)
+
+8          ⊥    ⊥I 4, 7
+
+9     ⊥         ∨E 1, 5–6, 7–8
+
+10   ¬(A ∧ B)   ¬I 2–9
+                                 17
+1   ¬(A ∨ B)
+
+
+
+
+               18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+3     A∨ B     ∨I 2
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+3     A∨ B     ∨I 2
+
+4    ⊥         ⊥I 1, 3
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+3     A∨ B     ∨I 2
+
+4    ⊥         ⊥I 1, 3
+
+5    ¬A ∧ ¬B   ⊥E 4
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+3     A∨ B     ∨I 2
+
+4    ⊥         ⊥I 1, 3
+
+5    ¬A ∧ ¬B   ⊥E 4
+
+6    ¬A        Ass. (LEM)
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A        Ass. (LEM)
+
+3     A∨ B     ∨I 2
+
+4    ⊥         ⊥I 1, 3
+
+5    ¬A ∧ ¬B   ⊥E 4
+
+6    ¬A        Ass. (LEM)
+
+7         B    Ass. (¬I)
+
+
+
+
+                            18
+1   ¬(A ∨ B)
+
+2     A          Ass. (LEM)
+
+3     A∨ B       ∨I 2
+
+4    ⊥           ⊥I 1, 3
+
+5    ¬A ∧ ¬B     ⊥E 4
+
+6    ¬A          Ass. (LEM)
+
+7         B      Ass. (¬I)
+
+8         A∨ B   ∨I 7
+
+
+
+
+                              18
+1   ¬(A ∨ B)
+
+2     A          Ass. (LEM)
+
+3     A∨ B       ∨I 2
+
+4    ⊥           ⊥I 1, 3
+
+5    ¬A ∧ ¬B     ⊥E 4
+
+6    ¬A          Ass. (LEM)
+
+7         B      Ass. (¬I)
+
+8         A∨ B   ∨I 7
+
+9         ⊥      ⊥I 1, 8
+
+
+
+
+                              18
+ 1   ¬(A ∨ B)
+
+ 2     A          Ass. (LEM)
+
+ 3     A∨ B       ∨I 2
+
+ 4    ⊥           ⊥I 1, 3
+
+ 5    ¬A ∧ ¬B     ⊥E 4
+
+ 6    ¬A          Ass. (LEM)
+
+ 7         B      Ass. (¬I)
+
+ 8         A∨ B   ∨I 7
+
+ 9         ⊥      ⊥I 1, 8
+
+10    ¬B          ¬I 7–9
+
+
+
+
+                               18
+ 1   ¬(A ∨ B)
+
+ 2     A          Ass. (LEM)
+
+ 3     A∨ B       ∨I 2
+
+ 4    ⊥           ⊥I 1, 3
+
+ 5    ¬A ∧ ¬B     ⊥E 4
+
+ 6    ¬A          Ass. (LEM)
+
+ 7         B      Ass. (¬I)
+
+ 8         A∨ B   ∨I 7
+
+ 9         ⊥      ⊥I 1, 8
+
+10    ¬B          ¬I 7–9
+
+11    ¬A ∧ ¬B     ∧I 6, 0
+
+
+
+
+                               18
+ 1   ¬(A ∨ B)
+
+ 2     A          Ass. (LEM)
+
+ 3     A∨ B       ∨I 2
+
+ 4    ⊥           ⊥I 1, 3
+
+ 5    ¬A ∧ ¬B     ⊥E 4
+
+ 6    ¬A          Ass. (LEM)
+
+ 7         B      Ass. (¬I)
+
+ 8         A∨ B   ∨I 7
+
+ 9         ⊥      ⊥I 1, 8
+
+10    ¬B          ¬I 7–9
+
+11    ¬A ∧ ¬B     ∧I 6, 0
+
+12   ¬A ∧ ¬B      LEM 2–5, 6–11
+
+
+                                  18
+1   ¬A ∧ ¬B
+
+
+
+
+              19
+1   ¬A ∧ ¬B
+
+2   ¬A        ∧E 1
+
+
+
+
+                     19
+1   ¬A ∧ ¬B
+
+2   ¬A        ∧E 1
+
+3   ¬B        ∧E 1
+
+
+
+
+                     19
+1   ¬A ∧ ¬B
+
+2   ¬A        ∧E 1
+
+3   ¬B        ∧E 1
+
+4    A        Ass. (LEM)
+
+
+
+
+                           19
+1   ¬A ∧ ¬B
+
+2   ¬A        ∧E 1
+
+3   ¬B        ∧E 1
+
+4    A        Ass. (LEM)
+
+5    ⊥        ⊥I 2, 4
+
+
+
+
+                           19
+1   ¬A ∧ ¬B
+
+2   ¬A          ∧E 1
+
+3   ¬B          ∧E 1
+
+4    A          Ass. (LEM)
+
+5    ⊥          ⊥I 2, 4
+
+6    ¬(A ∨ B)   ⊥E 5
+
+
+
+
+                             19
+1   ¬A ∧ ¬B
+
+2   ¬A          ∧E 1
+
+3   ¬B          ∧E 1
+
+4    A          Ass. (LEM)
+
+5    ⊥          ⊥I 2, 4
+
+6    ¬(A ∨ B)   ⊥E 5
+
+7    ¬A         Ass. (LEM)
+
+
+
+
+                             19
+1   ¬A ∧ ¬B
+
+2   ¬A          ∧E 1
+
+3   ¬B          ∧E 1
+
+4    A          Ass. (LEM)
+
+5    ⊥          ⊥I 2, 4
+
+6    ¬(A ∨ B)   ⊥E 5
+
+7    ¬A         Ass. (LEM)
+
+8        A∨ B   Ass. (¬I)
+
+
+
+
+                             19
+1   ¬A ∧ ¬B
+
+2   ¬A          ∧E 1
+
+3   ¬B          ∧E 1
+
+4    A          Ass. (LEM)
+
+5    ⊥          ⊥I 2, 4
+
+6    ¬(A ∨ B)   ⊥E 5
+
+7    ¬A         Ass. (LEM)
+
+8        A∨ B   Ass. (¬I)
+
+9        A      DS 3, 8
+
+
+
+
+                             19
+1    ¬A ∧ ¬B
+
+2    ¬A          ∧E 1
+
+3    ¬B          ∧E 1
+
+4     A          Ass. (LEM)
+
+5     ⊥          ⊥I 2, 4
+
+6     ¬(A ∨ B)   ⊥E 5
+
+7     ¬A         Ass. (LEM)
+
+8         A∨ B   Ass. (¬I)
+
+9         A      DS 3, 8
+
+10        ⊥      ⊥I 7, 9
+
+
+
+
+                              19
+1    ¬A ∧ ¬B
+
+2    ¬A          ∧E 1
+
+3    ¬B          ∧E 1
+
+4     A          Ass. (LEM)
+
+5     ⊥          ⊥I 2, 4
+
+6     ¬(A ∨ B)   ⊥E 5
+
+7     ¬A         Ass. (LEM)
+
+8         A∨ B   Ass. (¬I)
+
+9         A      DS 3, 8
+
+10        ⊥      ⊥I 7, 9
+
+11    ¬(A ∨ B)   ¬I 8–10
+
+
+
+
+                              19
+1    ¬A ∧ ¬B
+
+2    ¬A           ∧E 1
+
+3    ¬B           ∧E 1
+
+4      A          Ass. (LEM)
+
+5     ⊥           ⊥I 2, 4
+
+6     ¬(A ∨ B)    ⊥E 5
+
+7     ¬A          Ass. (LEM)
+
+8          A∨ B   Ass. (¬I)
+
+9          A      DS 3, 8
+
+10         ⊥      ⊥I 7, 9
+
+11    ¬(A ∨ B)    ¬I 8–10
+
+12   ¬(A ∨ B)     LEM 4–6, 7–11
+
+
+                                  19
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+
+
+
+                                     20
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+          3      ¬Q ∨ ¬R             ∨I 2
+
+
+
+
+                                            20
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+          3      ¬Q ∨ ¬R             ∨I 2
+
+          4      ¬(Q ∧ R)            DeM 3
+
+
+
+
+                                             20
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+          3      ¬Q ∨ ¬R             ∨I 2
+
+          4      ¬(Q ∧ R)            DeM 3
+
+          5      P→Q                 DS 1, 4
+
+
+
+
+                                               20
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+          3      ¬Q ∨ ¬R             ∨I 2
+
+          4      ¬(Q ∧ R)            DeM 3
+
+          5      P→Q                 DS 1, 4
+
+          6      ¬P                  MT 2, 5
+
+
+
+                                               20
+A Sample Proof
+
+
+
+          1      (P → Q) ∨ (Q ∧ R)
+
+          2      ¬Q
+
+          3      ¬Q ∨ ¬R             ∨I 2
+
+          4      ¬(Q ∧ R)            DeM 3
+
+          5      P→Q                 DS 1, 4
+
+          6      ¬P                  MT 2, 5
+
+
+
+                                               20
+A Sample Proof
+
+            1    P→Q
+
+
+
+
+                       21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+            4     ¬¬P         ∧E 3
+
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+            4     ¬¬P         ∧E 3
+
+            5     P           DNE 4
+
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+            4     ¬¬P         ∧E 3
+
+            5     P           DNE 4
+
+            6     Q           → E 1, 5
+
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+            4     ¬¬P         ∧E 3
+
+            5     P           DNE 4
+
+            6     Q           → E 1, 5
+
+            7     ¬Q          ∧E 3
+
+
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2     ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3     ¬¬P ∧ ¬Q    DeM 2
+
+            4     ¬¬P         ∧E 3
+
+            5     P           DNE 4
+
+            6     Q           → E 1, 5
+
+            7     ¬Q          ∧E 3
+
+            8     ⊥           ⊥I 6, 7
+
+                                          21
+A Sample Proof
+
+            1    P→Q
+
+            2      ¬(¬P ∨ Q)   Ass. (¬E)
+
+            3      ¬¬P ∧ ¬Q    DeM 2
+
+            4      ¬¬P         ∧E 3
+
+            5      P           DNE 4
+
+            6      Q           → E 1, 5
+
+            7      ¬Q          ∧E 3
+
+            8      ⊥           ⊥I 6, 7
+
+            9    ¬P ∨ Q        ¬E 2–8      21
+

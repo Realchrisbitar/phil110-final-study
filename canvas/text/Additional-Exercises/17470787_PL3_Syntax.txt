@@ -1,0 +1,80 @@
+Additional Exercises 3 / Syntax / PHIL 110
+
+a. sentences. Which of the following are sentences of PL? (Throughout, G is a 1-place predicate and L and F are
+2-place predicates.)
+
+    1.           (∀xy F xy ∨ ∃z G z )
+    2.           ∀v Gv
+    3.           Labx
+   4.            ∃x ∀ y Fxy
+    5.           ∀x ∃x ∀x F ax
+   6.            (∀x ∃y Lxy → ∃x ∀y Lyx)
+
+b. syntax trees. Write out the syntax trees for the sentences of PL below.
+
+    1. ∀x (P x → Q x)
+
+
+
+
+    2. ∀x ¬(∃y ∀z Rxz y → ∃z F xz )
+
+
+
+
+    3. ∃x (∀y F y → F x)
+
+
+
+
+                                                                      123
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 123
+Additional Exercises 3 / Syntax / PHIL 110
+
+
+
+c. quantifier scope, free and bound variables. For each of the following sentences of PL, say what its main
+operator is. Then, for each quantifier appearing in the sentence, say what the scope of the quantifier is. Then, for each
+variable, say whether it is free or bound, and if it is bound, say which quantifier binds it.
+
+    1. ∀x ∃x F xx → ∀y G y
+
+         (a) main operator:
+         (b) scope of ‘∀x’:
+         (c) scope of ‘∃x’:
+         (d) scope of ‘∀y’:
+         (e) first x in ‘F xx’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+         (f) second x in ‘F xx’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+         (g) ‘y’ in ‘G y’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+    2. ∀x (∀y F xz → ¬ ∃z ¬G xz )
+         (a) main operator:
+         (b) scope of ‘∀x’:
+         (c) scope of ‘∀y’:
+         (d) scope of ‘∃z ’:
+         (e) x in ‘F xz ’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+         (f) z in ‘F xz ’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+         (g) x in ‘G xz ’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+         (h) z in ‘G xz ’:
+                 i. free or bound?
+                ii. if bound, bound by which quantifier?
+
+
+
+
+                                                                      124
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 124
+

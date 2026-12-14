@@ -1,0 +1,73 @@
+1. With truth-tables, we are able to prove whether an argument’s premises entail its conclusion or not. But this can be
+prohibitively difficult. Consider the argument of SL:
+(P ↔ Q) → R, R ↔ S, S ↔ T, T ↔ U, U ↔V, ¬V ∴ (P ∧ ¬Q) ∨ (¬P ∧Q)
+This argument’s premises entail its conclusion, but verifying this with truth-tables would require a truth table with
+27
+= 128 rows. In the next few classes, we’ll learn a method of constructing proofs which will allow us to establish
+more easily that some sentences of SL entail some other sentence of SL.
+2. Some preliminary orientation: a natural deduction proof will contain:
+◃ a certain number of lines, each one numbered.
+◃ at the top of the proof, some assumptions
+◃ on each line of the proof beneath the assumptions, a sentence of SL, along with a justification, explaining why we
+are allowed to write that sentence down on that line.
+Here’s a sample SL natural deduction proof with these elements clearly labeled:
+3. In order for a natural deduction proof to be legal,
+◃ the symbols appearing on each line must be sentences of SL (or a special symbol, ⊥, which we’ll meet later).
+◃ each line which is not an assumption must follow from the lines cited in the justification, according to the rule
+cited in the justification.
+◃ the lines cited in the justification must precede the lines on which the justification is written.
+− Only lines which are accessible may be cited; and only the preceding lines are accessible. (We’ll give a more
+careful definition of accessibility later on.)
+4. Notation: if there is a legal SL natural deduction proof which has the sentences A1,A2,. ..,AN as assumptions and has
+Cappearing on its final line,2 then I will write:
+A1,A2,. ..,AN |− C
+5. For each logical operator of SL, there will be one introduction rule for that operator, and one elimination rule for that
+operator. For instance, for conjunction, we will have:
+2I’ll get more careful about this in a later class.
+Natural Deduction for SL 1 · phil 110 · 9/25/2026Conjunction Introduction (∧I )
+A
+B
+◃ A∧ B
+Conjunction Elimination (∧E)
+A∧ B
+◃ A
+◃ B
+(a) Conjunction Introduction says: if you have accessible a line on which ‘A’ is written, and you have accessible a line
+on which ‘B’ is written, then you may write down ‘A∧ B’. (It doesn’t matter whether the line on which ‘A’ is
+written precedes the line on which ‘B’ is written or not.)
+◃ When you do so, you should write out, in the justification, the rule that you’re using, ‘∧I ’, and cite the line on
+which ‘A’ appears as well as the line on which ‘B’ appears.
+(b) Conjunction Elimination says: if you have accessible a line on which ‘A∧ B’ is written, then may write down ‘A’.
+Also: if you have accessible a line on which ‘A∧ B’ is written, then you may write down ‘B’.
+◃ When you do so, you should write out, in the justification, that rule that you’re using, ‘∧E’, and cite the line
+on which ‘A∧ B’ appears.
+(c) Note: theserulescannot beappliedtosub-sentences. Inorderfor∧E tobeapplied,youmustapplyittoasentence
+whose main operator is the conjunction.
+6.
+Disjunction Introduction (∨I )
+A
+◃ A∨ B
+◃ B∨ A
+Conditional Elimination (→ E)
+A→ B
+A
+◃ B
+Biconditional Elimination
+(↔ E)
+A↔ B
+A
+◃ B
+A↔ B
+B
+◃ A
+7. Here’s a legal proof using all five rules:
+1 A ∧ B
+2 (A ∨C) → (B ↔ D)
+3 A ∧E 1
+4 A ∨C ∨I 3
+5 B ↔ D → E 2, 4
+6 B ∧E 1
+7 D ↔ E 5, 6
+8 B ∧ D ∧I 6, 7
+For today, we’ll want to get familiar with the following rules, too (there will be more rules later):
+Natural Deduction for SL 1 · phil 110 · 9/25/2026

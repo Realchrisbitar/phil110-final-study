@@ -1,0 +1,109 @@
+    H19 / Predicate Logic Syntax / PHIL 110
+
+    Vocabulary
+1. The vocabulary of PL includes the following symbols:
+    (a)   For each N ⩾ 0, N -place predicates—which are capital letters, perhaps with subscripts.
+                                                         A, B, C, D, E, . . . , X,Y, Z, A1, B 1, . . .
+    (b)   names—which are lowercase letters between a and v , perhaps with subscripts.
+                                                            a, b, c, d, e, . . . , t, u, v, a1, b 1, . . .
+    (c)   variables—which are lowercase letters between w and z , perhaps with subscripts.
+                                                                    w, x, y, z, w 1, x 1, . . .
+    (d)   logical operators
+                                                                     ¬, ∨, ∧, →, ←
+                                                                                 →, ∃, ∀
+    (e)   parenthases
+                                                                               (, )
+    Nothing else is included in the vocabulary of PL.
+      ◃   Terminology: we’ll call both names and variables terms. So, both ‘a’ and ‘x’ are terms. (A term is just a lowercase
+          letter.)
+
+
+    Grammar
+2. Any sequence of symbols from the vocabulary of PL is an expression of PL. But not all expressions are grammatical
+   sentences. To define which expressions count as grammatical sentences, we begin by defining the notion of an atomic
+   sentence.
+                                                              Atomic Sentence
+                             If R is an N -place predicate and t1, t2, . . . , tN are N terms, then
+                             ‘Rt1 t2 . . . tN’ is an atomic sentence.
+
+    Now, we define which expressions count as grammatical sentences with the following rules:
+
+                                                                Rules for Sentences
+
+                              R) Every atomic sentence is a sentence
+                               ¬)    If ‘ A’ is a sentence, then ‘¬ A’ is a sentence
+
+                               ∨)    If ‘ A’ and ‘B’ are sentences, then ‘(A ∨ B)’ is a sentence
+                               ∧)    If ‘ A’ and ‘B’ are sentences, then ‘(A ∧ B)’ is a sentence
+                              →)     If ‘ A’ and ‘B’ are sentences, then ‘(A → B)’ is a sentence
+                              ←
+                              →)     If ‘ A’ and ‘B’ are sentences, then ‘(A ←
+                                                                             → B)’ is a sentence
+
+                               ∀)    If ‘ A’ is a sentence and ‘x’ is a variable, then ‘∀x A’ is a sentence
+                               ∃)    If ‘ A’ is a sentence and ‘x is a variable, then ‘∃x A’ is a sentence
+
+
+                                                                            121
+
+    J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 121
+     H19 / Predicate Logic Syntax / PHIL 110
+
+
+
+       ◃   Only things we we can show to be sentences using these rules are sentences. Nothing else is a sentence.
+
+     With these rules, we can show that a given expression is a sentence by building it up from atomic sentences.
+
+3.   Some conventions: we will allow ourselves to omit any parentheses which were added in the final step of building
+     the sentence up according to these rules. Thus, instead of ‘(∀x Rxa → ∃y ∃z G yz )’, we will just write ‘∀x Rxa →
+     ∃y ∃z G yz ’. And we will allow ourselves to use square brackets to improve readability.
+4.   With the rules for sentences, we can define some other important syntactic notions.
+
+     (a)   A non-atomic sentence’s main operator is the logical operator whose associated rule would be the last one appealed
+           to, were we building the sentence up according to the rules for sentences.
+     (b)   ‘B’ is a subsentence of ‘ A’ iff, in the course of building up ‘ A’ by applying the rules for sentences, you’d first have
+           to show that ‘ B’ was a sentence.
+             ◃   So, e.g., ‘∀’ is the main operator of ‘∀x F x’, and ‘∃’ is the main operator of ‘∃z (Q z ∧ P z a)’.
+             ◃   A sentence whose main operator is ‘∀’ is a universal sentence. And a sentence whose main operator is ‘∃’ is a
+                 existential sentence.
+     (c)   The scope of an operator (in a sentence) is the sub-sentence for which that operator is the main operator.
+
+                                                                scope of ‘∀w’              scope of ‘∀z ’
+                                                               z }| {    z       }|       {
+                                                       ∀x ∃y [ ∀w F wx ←
+                                                                       → ∀z (G xz → W z yx)]
+                                                          |              {z               }
+                                                                                scope of ‘∃y’
+                                                       |                         {z                         }
+                                                                           scope of ‘∀x’
+
+
+
+     Free and Bound Variables
+                              A variable, x, in a sentence of PL, is bound iff it occurs within the scope of a
+                              quantifier, ∀x or ∃x, whose associated variable is x.
+
+                              A variable, x, in a sentence of PL, is free iff it does not occur within the scope
+                              of a quantifier, ∀x or ∃x, whose associated variable is x.
+
+
+       ◃   For instance, in ‘∀x ∀y F y → ∃z G zx’, the ‘y’ in ‘F y’ is bound, the ‘z ’ in ‘G zx’ is bound, and the ‘x’ in ‘G z x’ is
+           free.
+
+5. In a sentence of the form ∀xA or ∃xA, the quantifier binds every free occurrence of x in A. If an occurrence of x in
+   A is already bound, then the quantifier does not bind it.
+       ◃   For instance, in ‘∃x ∀x F x’, the universal quantifier ‘∀x’ binds the ‘x’ in ‘F x’. The existential quantifier does not
+           bind the ‘x’ in ‘F x’.
+6. If all of the variables in a sentence are bound, then we’ll say that that sentence is closed.
+7. If some of the variables in a sentence are free, then we’ll say that that sentence is open.
+
+8.   When you’re translating English sentences into PL, you want to translate them as closed sentences.
+
+
+
+
+                                                                            122
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 122
+

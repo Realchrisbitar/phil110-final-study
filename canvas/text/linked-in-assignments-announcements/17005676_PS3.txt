@@ -1,0 +1,54 @@
+Problem Set 3
+phil 110 · chapters 8–11
+
+For Parts 1–3, write complete truth tables. Put sentence letters in alphabetical order and mark the main-
+operator column of each sentence.
+
+Part 1 Entailment
+Determine whether each entailment claim is true or false.
+1. P → Q , Q → P ⊨ P ↔ Q
+
+2.   A ∧ ¬A ⊨ Z
+
+3. Z    ⊨ ( A → B) ∨ (B → A)
+
+4. P ∨ Q ⊨ ¬ P → Q
+
+5. P → Q , R → Q ⊨ ( P ∧ R ) → Q
+
+Part 2 Satisfiability
+Determine whether each collection of SL sentences is satisfiable or unsatisfiable.
+6. P ↔ Q , ¬ P ∨ ¬ Q ,           P → Q
+
+7.   A ∨ B,      A → ¬ A, B → ¬B
+
+8.   A ∨ B, B ∨ C, C ∨ ¬ A
+
+
+
+
+                                                   PS3 · 1
+Part 3 Tautologies and Contradictions
+Determine whether each SL sentence is a tautology, a contradiction, or neither.
+9. [( P → Q ) → P ] → P
+
+10. P ↔ [ P → (Q ∧ ¬ Q )]
+
+11. ¬( P ∧ Q ) ↔ P
+
+Part 4 True or False
+State whether each claim is true or false and explain your answer in one or two sentences. Assume
+throughout that the SL sentences correctly symbolize the English sentences.
+12. If an SL sentence is a tautology, then the English sentence it symbolizes is a necessary truth.
+
+13. If an English argument is valid, then its premises must entail its conclusion in SL.
+
+14. If a collection of SL sentences is unsatisfiable, then the sentences are jointly impossible.
+
+15. If an SL sentence is neither a tautology nor a contradiction, then the sentence is contingent.
+
+
+
+
+                                                     PS3 · 2
+

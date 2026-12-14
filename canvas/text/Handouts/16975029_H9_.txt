@@ -1,0 +1,35 @@
+9. Truth-functional Operators · phil 110 · 9/17/2026
+9.1. The idea of truth-functionality
+     An operator is truth-functional iff the truth value of a sentence with that operator as its main operator is
+                    uniquely determined by the truth value(s) of its constituent subsentence(s).
+
+ • Every operator in SL is truth-functional. Once we know the truth values of the components and the sentence's
+   syntactic structure, we can determine the truth value of the whole sentence.
+ • Example: if P is true and Q is false, then ¬P ∧ Q is false, while ¬(P ∧ Q) is true.
+ • Not every English operator is truth-functional. Both “2 + 2 = 4” and “Shostakovich wrote fifteen string quartets”
+   are true, but only the first remains true when prefixed by “It is necessarily the case that…”.
+9.2. Symbolizing versus translating
+ • The operators of SL do nothing beyond mapping truth values. SL therefore ignores features such as sarcasm,
+   poetry, implicature, and emphasis.
+ • English sentences that differ in these respects can receive the same SL symbolization. The book's five sentences
+   about Dana can all be symbolized as L ∧ N.
+ • We speak of symbolizing English sentences rather than translating them, since a translation should preserve facets
+   of meaning that SL cannot represent.
+    “When we treat a SL sentence as symbolizing an English sentence, we are stipulating that the SL sentence
+                           is to take the same truth value as that English sentence.”
+
+9.3. Indicative versus subjunctive conditionals
+ • The material conditional A → B is false only when its antecedent is true and its consequent is false. The four
+   shape cases on pp. 47-48 supply all four combinations of truth values and motivate this table.
+ • Thus ‘→’ is the best truth-functional conditional available in SL.
+ • Subjunctive conditionals ask what would have happened in a situation contrary to fact. Two such conditionals can
+   share a false antecedent and false consequent while differing in truth value. Such considerations just cannot be
+   tackled using ‘→’ and SL.
+ • Many English conditionals therefore cannot be represented adequately by ‘→’. SL is intrinsically limited to
+   truth-functional structure.
+
+
+
+
+                                  Summary of forall x: The Pitt Edition, Chapter 9, pp. 45-48
+

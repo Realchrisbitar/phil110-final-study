@@ -1,0 +1,37 @@
+sl natural deduction challenge ·
+Your challenge, should you choose to accept it, is to provide natural deduction proofs for the following arguments. You
+should feel free to use the derived rules. For each natural deduction, if you complete it correctly, you will earn the
+indicated number of points—these points will be added to your midterm grade
+1. ¬P ∨Q ∴ P → Q
+2. P → Q ∴ ¬P ∨Q
+3. ¬( J → E) ∴ J
+4. Q ↔ (Q → ¬Q) ∴ A
+5. J ∴ K → ( J ↔ K)
+6. A ↔ B ∴ ¬A ↔ ¬B
+7. A ↔ (B ↔ C), B ∴ A ↔ C
+8. P → R ∴ (P → Q) ∨ (Q → R)
+9. D ↔ E ∴ (D ∧ E) ∨ (¬D ∧ ¬E)
+10. (D ∧ E) ∨ (¬D ∧ ¬E) ∴ D ↔ E
+11. F ↔ ¬G ∴ ¬(F ↔ G)
+12. ¬(F ↔ G) ∴ F ↔ ¬G
+13. ¬(F ↔ G) ∴ (F ∧ ¬G) ∨ (¬F ∧G)
+14. (P ∧Q) → (R ∨S) ∴ (Q → ¬P) ∨ (¬S → R)
+15. (Q ↔ R) ↔ (Q ↔ ¬R) ∴ A
+74
+PHIL 110
+.
+(1 pt.)
+(1 pt.)
+(1 pt.)
+(1 pt.)
+(1 pt.)
+(1 pt.)
+(3 pts.)
+(3 pts.)
+(3 pts.)
+(3 pts.)
+(3 pts.)
+(5 pts.)
+(7 pts.)
+(7 pts.)
+(10 pts.)

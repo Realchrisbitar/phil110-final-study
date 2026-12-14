@@ -1,0 +1,1229 @@
+Other Logical Notions
+
+
+PHIL 110
+September 1st, 2026
+
+
+
+
+                        1
+Outline
+
+
+
+
+  Joint Possibility and Joint Impossibility
+
+
+  Validity and Joint Impossibility
+
+
+  Necessary Truths, Necessary Falsehoods, and Contingencies
+
+
+
+
+                                                              2
+Validity and Invalidity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+  Invalidity
+  If an argument is invalid, then it is possible for its premises to all
+  be true while its conclusion is simultaneously false.
+
+
+
+
+                                                                           3
+Validity and Invalidity
+
+
+
+
+                          4
+Validity
+
+
+
+
+           4
+Invalidity
+
+
+
+
+             4
+Validity and Invalidity
+
+
+
+
+       People younger than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam is allowed to drink
+
+
+
+
+                                                        5
+Validity and Invalidity
+
+
+
+
+       People younger than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam is allowed to drink
+
+
+
+
+                                                        5
+Validity and Invalidity
+
+
+
+
+       People older than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam isn’t allowed to drink
+
+
+
+
+                                                      6
+Validity and Invalidity
+
+
+
+
+       People older than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam isn’t allowed to drink
+
+
+
+
+                                                      6
+Validity and Invalidity
+
+
+
+
+       Chocolate and caramel are both tasty
+       Protectionism is a good trade policy
+    ∴ Chocolate is tasty
+
+
+
+
+                                              7
+Validity and Invalidity
+
+
+
+
+       Chocolate and caramel are both tasty
+       Protectionism is a good trade policy
+    ∴ Chocolate is tasty
+
+
+
+
+                                              7
+Validity and Invalidity
+
+
+
+
+       Eating soap cures cancer
+    ∴ Either John Ossoff will win in 2028 or he won’t
+
+
+
+
+                                                        8
+Validity and Invalidity
+
+
+
+
+       Eating soap cures cancer
+    ∴ Either John Ossoff will win in 2028 or he won’t
+
+
+
+
+                                                        8
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     • If it’s impossible for the conclusion to be false, then the
+       argument must be valid.
+
+
+
+
+                                                                       9
+Validity and Invalidity
+
+
+
+
+       John Ossoff will win in 2028 and John Ossoff will not win in 2028
+    ∴ Eating soap cures cancer
+
+
+
+
+                                                                       10
+Validity and Invalidity
+
+
+
+
+       John Ossoff will win in 2028 and John Ossoff will not win in 2028
+    ∴ Eating soap cures cancer
+
+
+
+
+                                                                       10
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     • If it’s impossible for the premises to all be true, then the
+       argument must be valid.
+
+
+
+
+                                                                       11
+Validity and Invalidity
+
+
+
+
+       Either John Ossoff will win in 2028 or he won’t
+    ∴ John Ossoff will win in 2028
+
+
+
+
+                                                         12
+Validity and Invalidity
+
+
+
+
+       Either John Ossoff will win in 2028 or he won’t
+    ∴ John Ossoff will win in 2028
+
+
+
+
+                                                         12
+Outline
+
+
+
+
+  Joint Possibility and Joint Impossibility
+
+
+  Validity and Joint Impossibility
+
+
+  Necessary Truths, Necessary Falsehoods, and Contingencies
+
+
+
+
+                                                              13
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Whenever it rains, I go shopping
+
+
+
+
+                                            14
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Whenever it rains, I go shopping
+     • Last Tuesday, I didn’t go shopping
+
+
+
+
+                                            14
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Whenever it rains, I go shopping
+     • Last Tuesday, I didn’t go shopping
+     • It rained last Tuesday
+
+
+
+
+                                            14
+Joint Possibility and Joint Impossibility
+
+
+
+
+  Joint Possibility
+  Statements are jointly possible if and only if it is possible for
+  them to all be true together.
+  Joint Impossibility
+  Statements are jointly impossible if and only if it is impossible for
+  them to all be true together.
+
+
+
+
+                                                                          15
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • A test: try to imagine a scenario in which all of the
+       statements are true at once.
+
+
+
+
+                                                               16
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • A test: try to imagine a scenario in which all of the
+       statements are true at once.
+     • If you can: then they are jointly possible.
+
+
+
+
+                                                               16
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • A test: try to imagine a scenario in which all of the
+       statements are true at once.
+     • If you can: then they are jointly possible.
+     • If you cannot: then they are jointly impossible.
+
+
+
+
+                                                               16
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • A test: try to imagine a scenario in which all of the
+       statements are true at once.
+     • If you can: then they are jointly possible.
+     • If you cannot: then they are jointly impossible.
+     ◃ Although...maybe you just weren’t creative enough...how
+       can we be sure that there really isn’t a possibility like that?
+
+
+
+
+                                                                         16
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Everyone who takes the exam passes
+
+
+
+
+                                            17
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Everyone who takes the exam passes
+     • Bob doesn’t take the exam
+
+
+
+
+                                            17
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Everyone who takes the exam passes
+     • Bob doesn’t take the exam
+     • Bob passes
+
+
+
+
+                                            17
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • Everyone who takes the exam passes
+     • Bob doesn’t take the exam
+     • Bob passes
+
+
+
+
+                                            17
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+
+
+
+
+                                                              18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+
+
+
+
+                                                              18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+     • If I saw Sally at the party, then I talked to her
+
+
+
+
+                                                              18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+     • If I saw Sally at the party, then I talked to her
+     • Sally is never happy to see me
+
+
+
+
+                                                              18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+     • If I saw Sally at the party, then I talked to her
+     • Sally is never happy to see me
+     • I saw Sally at the party, but she wasn’t the first person I saw
+
+
+
+
+                                                                         18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+     • If I saw Sally at the party, then I talked to her
+     • Sally is never happy to see me
+     • I saw Sally at the party, but she wasn’t the first person I saw.
+
+
+
+
+                                                                          18
+Joint Possibility and Joint Impossibility
+
+
+
+
+     • I only talked to the first person I saw at the party
+     • The person I talked to didn’t seem happy to see me
+     • If I saw Sally at the party, then I talked to her
+     • Sally is never happy to see me
+     • I saw Sally at the party, but she wasn’t the first person I saw.
+
+
+
+
+                                                                          18
+Joint Possibility and Joint Impossibility
+
+
+
+
+                                            19
+Joint Possibility and Joint Impossibility
+
+
+
+
+                                            19
+Joint Possibility and Joint Impossibility
+
+
+
+
+                                            20
+Joint Possibility and Joint Impossibility
+
+
+
+
+                                            21
+Joint Possibility and Joint Impossibility
+
+
+
+
+                                            22
+Outline
+
+
+
+
+  Joint Possibility and Joint Impossibility
+
+
+  Validity and Joint Impossibility
+
+
+  Necessary Truths, Necessary Falsehoods, and Contingencies
+
+
+
+
+                                                              23
+Validity and Joint Impossibility
+
+
+
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘C’ is false.
+
+
+
+
+                                                                       24
+Validity and Joint Impossibility
+
+
+
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘C’ is false.
+
+
+
+
+                                                                       24
+Validity
+
+
+
+
+           25
+Validity
+
+
+
+
+           25
+Validity
+
+
+
+
+           25
+‘It is not the case that...’
+
+
+
+
+      • ‘A’ is false iff ‘It is not the case that A’ is true
+
+
+
+
+                                                               26
+‘It is not the case that...’
+
+
+
+
+      • ‘A’ is false iff ‘It is not the case that A’ is true
+      ◃ ‘I ate my keys’ is false iff ‘It is not the case that I ate my keys’
+        is true
+
+
+
+
+                                                                               26
+‘It is not the case that...’
+
+
+
+
+      • ‘A’ is false iff ‘It is not the case that A’ is true
+      ◃ ‘I ate my keys’ is false iff ‘It is not the case that I ate my keys’
+        is true
+      ◃ ‘It’s raining’ is false iff ‘It’s not raining’ is true
+
+
+
+
+                                                                               26
+‘It is not the case that...’
+
+
+
+
+      • ‘A’ is false iff ‘It is not the case that A’ is true
+      ◃ ‘I ate my keys’ is false iff ‘It is not the case that I ate my keys’
+        is true
+      ◃ ‘It’s raining’ is false iff ‘It’s not raining’ is true
+      ◃ ‘Ice cream sundaes are the best’ is false iff ‘Ice cream
+        sundaes are not the best’ is true
+
+
+
+
+                                                                               26
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘C’ is false.
+
+
+
+
+                                                                       27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘C’ is false.
+
+
+
+
+                                                                       27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘not-C’ is true.
+
+
+
+
+                                                                       27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’ and ‘P2’ to
+       both be true while ‘not-C’ is true.
+
+
+
+
+                                                                       27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’, ‘P2’, and
+       ‘not-C’ to all be true.
+
+
+
+
+                                                                      27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’, ‘P2’, and
+       ‘not-C’ to all be true.
+     ◃ P1, P2 ∴ C is valid iff ‘P1’, ‘P2’, and ‘not-C’ are jointly
+       impossible.
+
+
+
+
+                                                                      27
+Validity and Joint Impossibility
+
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+     ◃ P1, P2 ∴ C is valid iff it is impossible for ‘P1’, ‘P2’, and
+       ‘not-C’ to all be true.
+     ◃ P1, P2 ∴ C is valid iff ‘P1’, ‘P2’, and ‘not-C’ are jointly
+       impossible.
+     ◃ P1, P2 ∴ C is invalid iff ‘P1’, ‘P2’, and ‘not-C’are jointly
+       possible.
+
+                                                                      27
+Validity and Joint Impossibility
+
+
+
+
+                                   28
+Validity and Joint Impossibility
+
+
+
+
+                                   28
+Validity and Joint Impossibility
+
+
+
+
+                                   28
+Special Cases of Validity
+
+
+
+
+     • If not-C is impossible, then P1, P2, and not-C are jointly
+       impossible.
+
+
+
+
+                                                                    29
+Special Cases of Validity
+
+
+
+
+     • If not-C is impossible, then P1, P2, and not-C are jointly
+       impossible.
+     • If P1 and P2 are jointly impossible, then P1, P2, and not-C
+       are jointly impossible.
+
+
+
+
+                                                                     29
+Validity and Joint Impossibility
+
+
+
+
+                                P1
+                                P2
+                                P3
+                               ∴C
+
+  The argument is valid—if you accept P1, P2, and P3, you must
+  accept C—so accept C
+
+
+
+                                                                 30
+Validity and Joint Impossibility
+
+
+
+
+                        P1, P2, P3, not-C
+
+  These are jointly impossible—we must reject one of them—so
+  reject ‘not-C’
+
+
+
+
+                                                               30
+Outline
+
+
+
+
+  Joint Possibility and Joint Impossibility
+
+
+  Validity and Joint Impossibility
+
+
+  Necessary Truths, Necessary Falsehoods, and Contingencies
+
+
+
+
+                                                              31
+Necessary Truth
+
+
+
+
+    ◃ Either John Ossoff will win in 2028 or John Ossoff will not win in
+      2028
+
+
+
+
+                                                                       32
+Necessary Truth
+
+
+
+
+    ◃ Either John Ossoff will win in 2028 or John Ossoff will not win in
+      2028
+    ◃ If it snows here tomorrow, then it precipitates here
+      tomorrow
+
+
+
+
+                                                                       32
+Necessary Truth
+
+
+
+
+    ◃ Either John Ossoff will win in 2028 or John Ossoff will not win in
+      2028
+    ◃ If it snows here tomorrow, then it precipitates here
+      tomorrow
+    ◃ I’m not taller than myself
+
+
+
+
+                                                                       32
+Necessary Truth
+
+
+
+
+  Necessary Truth
+  A statement is a necessary truth iff it is impossible for that
+  statement to be false.
+
+
+
+
+                                                                   33
+Necessary Truth
+
+
+
+
+  Necessary Truth
+  A statement is a necessary truth iff it is impossible for that
+  statement to be false.
+  A statement is a necessary truth iff it is necessarily true
+
+
+
+
+                                                                   33
+Necessary Truth
+
+
+
+
+                  34
+Necessary Truth
+
+
+
+
+                  34
+Necessary Falsehood
+
+
+
+
+    ◃ John Ossoff will win in 2028 and he will not win in 2028
+
+
+
+
+                                                                 35
+Necessary Falsehood
+
+
+
+
+    ◃ John Ossoff will win in 2028 and he will not win in 2028
+    ◃ It will snow here tomorrow, but it won’t precipitate here
+      tomorrow
+
+
+
+
+                                                                  35
+Necessary Falsehood
+
+
+
+
+    ◃ John Ossoff will win in 2028 and he will not win in 2028
+    ◃ It will snow here tomorrow, but it won’t precipitate here
+      tomorrow
+    ◃ I am taller than myself.
+
+
+
+
+                                                                  35
+Necessary Falsehood
+
+
+
+
+  Necessary Falsehood
+  A statement is a necessary falsehood iff it is impossible for that
+  statement to be true.
+
+
+
+
+                                                                       36
+Necessary Falsehood
+
+
+
+
+  Necessary Falsehood
+  A statement is a necessary falsehood iff it is impossible for that
+  statement to be true.
+  A statement is a necessary falsehood iff it is necessarily false
+
+
+
+
+                                                                       36
+Necessary Falsehood
+
+
+
+
+                      37
+Necessary Falsehood
+
+
+
+
+                      37
+Contingencies
+
+
+
+
+    ◃ John Ossoff will win in 2028
+
+
+
+
+                                     38
+Contingencies
+
+
+
+
+    ◃ John Ossoff will win in 2028
+    ◃ It will snow here tomorrow
+
+
+
+
+                                     38
+Contingencies
+
+
+
+
+    ◃ John Ossoff will win in 2028
+    ◃ It will snow here tomorrow
+    ◃ I am taller than Travis
+
+
+
+
+                                     38
+Necessary Falsehood
+
+
+
+
+  Contingencies
+  A statement is a contingency iff it is possible for it to be true and
+  it is possible for it to be false.
+
+
+
+
+                                                                          39
+Necessary Falsehood
+
+
+
+
+  Contingencies
+  A statement is a contingency iff it is possible for it to be true and
+  it is possible for it to be false.
+  A statement is a contingency iff it is neither necessarily true nor
+  necessarily false
+
+
+
+
+                                                                          39
+Contingency
+
+
+
+
+              40
+Contingency
+
+
+
+
+              40
+Validity
+
+
+
+
+             Necessary Falsehood
+             Necessary Truth
+           ∴ Necessary Falsehood
+
+
+
+
+                                   41
+Validity
+
+
+
+
+             Necessary Falsehood
+             Necessary Truth
+           ∴ Necessary Falsehood
+
+
+  Valid
+
+
+
+
+                                   41
+Validity
+
+
+
+
+             Contingency
+             Necessary Truth
+           ∴ Necessary Falsehood
+
+
+
+
+                                   42
+Validity
+
+
+
+
+              Contingency
+              Necessary Truth
+            ∴ Necessary Falsehood
+
+
+  Invalid
+
+
+
+
+                                    42
+Validity
+
+
+
+
+             Contingency
+             Contingency
+           ∴ Contingency
+
+
+
+
+                           43
+Validity
+
+
+
+
+                                     Contingency
+                                     Contingency
+                                ∴ Contingency
+
+
+    Not enough information to determine validity
+    Although there can be a case in which two contingent premises are true while a contingent
+    conclusion is false, contingency alone does not show that P1, P2, and not-C are jointly possible.
+    Two contingent sentences can be jointly impossible (for example, 'It is raining' and 'It is not
+    raining'). So we still need to know whether P1, P2, and not-C are jointly possible.
+
+
+
+
+                                                                                                        43
+Validity
+
+
+
+
+             Contingency
+             Contingency
+           ∴ Necessary Falsehood
+
+
+
+
+                                   44
+Validity
+
+
+
+
+                        Contingency
+                        Contingency
+                     ∴ Necessary Falsehood
+
+
+  Not enough information to say whether it’s valid
+
+
+
+
+                                                     44
+Validity
+
+
+
+
+                                  Contingency
+                                  Contingency
+                              ∴ Necessary Truth
+
+
+    Valid
+    Because not-C is impossible, it cannot be jointly possible with P1 and P2, whatever those
+    premises are. Therefore there is no possible case in which both premises are true and the
+    conclusion is false.
+
+
+
+    See p.12 for Necessary Equivalence
+                                                                                                45
+

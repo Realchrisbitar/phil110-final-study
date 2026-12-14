@@ -1,0 +1,55 @@
+      8. Semantics for SL · phil 110 · 9/15/2026
+ 6. I will assume that what it is to understand the meaning of a sentence is just to understand what it takes for that sentence
+    to be true and what it takes for that sentence to be false.
+      (a)   So: to specify a semantics for SL, I will say when the sentences of SL are true and when they are false.
+ 7. Every statement letter stands for a sentence of English. If that sentence of English is true, then the statement letter is
+    true. If that sentence of English is false, then the statement letter is false.
+ 8.   If ‘ A’ is true, then ‘¬ A is false. If ‘ A’ is false, then ‘¬ A’ is true. We can summarize with this table (called a truth-table):
+
+                                                             The Meaning of ‘¬’
+
+                                                                  A ¬A
+                                                                  T F
+                                                                  F T
+
+
+ 9.   We can similarly give the meaning of the other operators by providing their characteristic truth-tables. They are:
+
+                           The Meaning of ‘∧’                                                 The Meaning of ‘∨’
+
+
+                            A     B    A∧ B                                                    A     B    A∨ B
+                            T    T      T                                                      T    T      T
+                            T    F      F                                                      T    F      T
+                            F    T      F                                                      F    T      T
+                            F    F      F                                                      F    F      F
+
+
+                           The Meaning of ‘→’                                                                →’
+                                                                                             The Meaning of ‘←
+
+
+                            A    B    A→ B                                                     A    B    A←
+                                                                                                          →B
+                            T    T     T                                                       T    T     T
+                            T    F     F                                                       T    F     F
+                            F    T     T                                                       F    T     F
+                            F    F     T                                                       F    F     T
+
+
+10.   We can work out the truth-value (true or false) of complicated sentences by working out the truth-values of their sub-
+      sentences. This allows us to determine the meaning of any arbitrary sentence of SL. For instance:
+
+                                                      P    Q        ¬      P    ∧     Q
+                                                      T    T        F      T    F     T
+                                                      T    F        F      T    F     F
+                                                      F    T        T      F    T     T
+                                                      F    F        T      F    F     F
+
+      To understand this truth-table, consider the first row: it tells us that, if both ‘P ’ and ‘Q ’ are true, then the sub-sentence
+      ‘¬P ’ is false, and the sentence ‘¬P ∧ Q ’ is false. The third row tells us that, if ‘P ’ is false and ‘Q ’ is true, then the
+      sub-sentence ‘¬P ’ is true, and the sentence ‘¬P ∧ Q ’ is true.
+
+
+                                                                      24
+

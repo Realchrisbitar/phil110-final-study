@@ -1,0 +1,86 @@
+3. Other Logical Notions · phil 110 · 9/1/2026
+
+Joint Possibility and Joint Impossibility
+1. Suppose I make the following claims:
+      (a) Whenever it rains, I go shopping
+      (b) Last Tuesday, I didn’t go shopping
+      (c) It rained last Tuesday
+      Then, you can know that I’ve said something false. Suppose everything I said was true. Then, it must have
+      rained last Tuesday. And, since whenever it rains, I go shopping, I went shopping last Tuesday. But I also say
+      that I didn’t go shopping last Tuesday. So I’ve said something false.
+2. These three claims are not jointly possible. It’s not possible for them to all be true together at once.
+
+         Statements are jointly possible if and only if it is possible for them to all be true.
+
+
+
+         Statements are jointly impossible if and only if it is impossible for them to all be true.
+
+
+      (a) To figure out whether a collection of statements is jointly possible or not, here’s a test: try to imagine a scenario
+          in which all of the statements are true at once. If you succeed, then you know that the statements are jointly
+          possible. If you fail after trying very hard, then you may guess that they are jointly impossible.
+
+Validity and Joint Impossibility
+3. We can also characterize the notion of validity in terms of joint possibility
+4. To understand how, first notice that a statement, ‘A’, is false if and only if ‘it is not the case that A’ is true.
+5. So, we may replace our definition of validity with the following:
+          An argument P₁, P₂ ∴ C is valid if and only if it is impossible for P₁ and P₂ to be true while not-C is
+          true.
+or:
+          An argument P₁, P₂ ∴ C is valid if and only if P₁, P₂, and not-C are jointly impossible.
+6. This means that, whenever we say that an argument is valid, we could just as well have said that the premises
+    together with the negation of the conclusion are jointly impossible.
+7. In these terms, we may re-express the special cases of validity:
+      (a) If not-C is impossible, then P₁, P₂, and not-C are jointly impossible.
+      (b) If P₁ and P₂ are jointly impossible, then P₁, P₂, and not-C are jointly impossible.
+
+
+
+
+                                                                9
+Necessary Truths, Necessary Falsehoods, and Contingencies
+8. Consider the following statements:
+    (a) Either John Ossoff will win in 2028 or John Ossoff will not win in 2028
+    (b) If it snows here tomorrow, then it precipitates here tomorrow
+    (c) I’m not taller than myself
+   When we try to imagine any of these statements being false, we come up short. They seem to be necessarily
+   true. Call a statement like this a ‘necessary truth’.
+
+       A statement is a necessary truth iff it is impossible for that statement to be false.
+
+
+9. Consider the following statements:
+    (a) John Ossoff will win in 2028 and he will not win in 2028
+    (b) It will snow here tomorrow, but it won’t precipitate here tomorrow
+    (c) I am taller than myself.
+   When we try to imagine any of these statements being true, we come up short. They seem to be necessarily
+   false. Call a statement like this a ‘necessary falsehood’.
+
+       A statement is a necessary falsehood iff it is impossible for that statement to be true.
+
+
+10. Consider the following statements:
+    (a) John Ossoff will win in 2028
+    (b) It will snow here tomorrow
+    (c) I am taller than Travis
+   We can imagine each of these statements being true, and we can imagine them being false. They are neither
+   necessarily true nor necessarily false. Call a statement like this a ‘contingency’.
+
+       A statement is a contingency iff it is possible for the statement to be true and possible for it to be
+       false.
+
+
+11. Necessary equivalence
+    (a) John went to the store after he washed the dishes.
+    (b) John washed the dishes before he went to the store.
+   Both statements are contingent: John might have done neither. Yet they must have the same truth-value. If
+   either is true, both are true; if either is false, both are false.
+
+       Two statements are necessarily equivalent iff they must have the same truth-value.
+
+
+
+
+                                                          10
+

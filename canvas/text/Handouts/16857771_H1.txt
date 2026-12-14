@@ -1,0 +1,85 @@
+     1. Course Introduction · phil 110 · 8/27/2026
+
+     What is Logic?
+1. Logic is the study of arguments
+2. An argument is any collection of reasons to think that some claim is true.
+     (a)   The claim being argued for is called the ‘conclusion’ of the argument.
+     (b)   The reasons to think that the conclusion is true are call the ‘premises’ of the argument.
+3.   A sample argument:
+           We must give up some privacy in the name of security. For if the homeland is not secure, terrorist attacks
+           order of magnitude larger than 9/11 will find their way to our shores. And no amount of privacy is worth
+           enduring an attack like this.
+
+     (a)   In order to make it clear what the conclusion is and what the premises are, we will write the claims in an argument
+           in a vertical stack, with the premises on the top and the conclusion at the bottom, prefaced with the symbol ‘∴’,
+           which means ‘therefore’.
+                                                            Premise
+                                                            Premise
+                                                       ∴    Conclusion
+     (b)   Some other arguments:
+
+                                                                           Every contingent being is caused
+           Bernie would beat Warren in a one-on-one race                   Nothing is caused by itself
+           Biden would beat Bernie in a one-on-one race                ∴   A necessary being exists
+      ∴    Biden would beat Warren in a one-on-one race
+                                                                           If moral theory is studies empirically, then exam-
+           Something can only harm you if you are aware of it              ples of conduct will be considered
+           No one is aware of their own death                              If examples of conduct are considered, then prin-
+      ∴    No one is harmed by their own death                             ciples for selecting examples will be used
+                                                                           If principles for selecting examples are used, then
+           It is possible for me to survive the death of my body           moral theory is not studied empirically
+      ∴    Me and my body are two different things                     ∴   Moral theory is not studied empirically
+
+4.   The goal of logic is to give a theory of when arguments are good, when they are bad, and in what ways they are good
+     and bad.
+     (a)   One important good-making feature of an argument is that its premises are true. However, this isn’t enough to
+           make an argument good. Consider the following, terrible argument:
+                                                Paris is the capital of France
+                                                Sunday is the day before Monday
+                                            ∴   Climate change is a Chinese hoax
+           The premises of this argument are all true—but that’s not enough to make this a good argument.
+     (b)   Another good-making feature of an argument is this: the conclusion necessarily follows from the premises. That
+           is: necessarily, if the premises are true, then the conclusion is true, too. An argument with this feature is called
+           valid. An argument which lacks this feature is called invalid.
+
+
+                                                                   5
+                 An argument is valid if and only if it impossible for its premises to be true while its conclusion is false.
+
+                 An argument is invalid if and only it is possible for its premises to be true while its conclusion is false.
+
+     (c)   If a valid argument additionally has all true premises, then we will say that it is sound
+
+                           An argument is sound if and only if it is both valid and all of its premises are true.
+
+            - So, if an argument is sound, then its conclusion is true. That’s a reason to care about soundness. And since
+              soundness decomposes into truth and validity, it’s a reason to care about validity.
+
+5. Unfortunately, logic alone cannot teach us which premises are true and which are false. However, it can teach us which
+   argument are valid. And this is something worth knowing—it’s not trivial.
+     (a)   Working out which arguments are valid and which are invalid is, in general, a difficult and subtle matter.
+     (b)   The study of logic will put you in a better position to think this question through.
+     (c)   It will also teach you a general theory which will allow you to think quickly and intuitively about which arguments
+           are valid and which are not.
+
+
+     What will we learn in this class?
+6. In this class, we will learn some logical theories which form the backbone of all other logical theories.
+7. We will begin with sentence logic. From there, we will move on to predicate logic.
+
+     (a)   If you learn these theories, you will be in a position to learn about modal logic, tense logic, conditional logics, set
+           theory, higher-order logic, and so on.
+     (b)   Familiarity with sentence logic and predicate logic is important to understand topics and debates in all areas of
+           philosophy. It has important applications in computer science and mathematics.
+     (c)   But learning sentence logic and predicate logic won’t only put you in a position to study these other topics. The
+           skills we acquire here will, moreover, be helpful with reasoning about arguments in a wide variety of contexts, about
+           a wide variety of subject matters—even if the arguments are too complex for either sentence logic or predicate logic
+           to handle.
+8.   These theories will allow us to show that two of our sample arguments are valid. It will also provide us with a formal
+     system in which we can rigorously prove that they are valid.
+
+
+
+
+                                                                    6
+

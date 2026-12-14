@@ -1,0 +1,744 @@
+1 A ∧ ¬A Ass. (¬I)
+2 A ∧E 1
+3 ¬A ∧E 1
+4 ⊥ ⊥I 2, 3
+5 ¬(A ∧ ¬A) ¬I 1–4
+1
+Proof Strategies
+Natural Deduction for SL 3
+phil 110 · 10/1/2026Contradiction Introduction
+Contradiction Introduction (⊥I)
+A
+¬A
+◃ ⊥
+2Negation Introduction
+Negation Introduction (¬I)
+A
+. . .
+⊥
+◃ ¬A
+3P |− ¬¬P
+1 P
+4P |− ¬¬P
+1 P
+2 ¬P Ass. (¬I)
+4P |− ¬¬P
+1 P
+2 ¬P Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4P |− ¬¬P
+1 P
+2 ¬P Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬P ¬I 2–3
+4P |− ¬¬P
+1 P
+2 ¬P Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬P ¬I 2–3
+4X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+3 ¬Y ∧ X Ass. (¬I)
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+3 ¬Y ∧ X Ass. (¬I)
+4 ¬Y ∧E 3
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+3 ¬Y ∧ X Ass. (¬I)
+4 ¬Y ∧E 3
+5 ⊥ ⊥I 2, 4
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+3 ¬Y ∧ X Ass. (¬I)
+4 ¬Y ∧E 3
+5 ⊥ ⊥I 2, 4
+6 ¬(¬Y ∧ X) ¬I 3–5
+5X ∧ Y |− ¬(¬Y ∧ X)
+1 X ∧ Y
+2 Y ∧E 1
+3 ¬Y ∧ X Ass. (¬I)
+4 ¬Y ∧E 3
+5 ⊥ ⊥I 2, 4
+6 ¬(¬Y ∧ X) ¬I 3–5
+5Negation Elimination
+Negation Elimination (¬E)
+¬A
+. . .
+⊥
+◃ A
+6¬¬A |− A
+1 ¬¬A
+7¬¬A |− A
+1 ¬¬A
+2 ¬A Ass. (¬E)
+7¬¬A |− A
+1 ¬¬A
+2 ¬A Ass. (¬E)
+3 ⊥ ⊥I 1, 2
+7¬¬A |− A
+1 ¬¬A
+2 ¬A Ass. (¬E)
+3 ⊥ ⊥I 1, 2
+4 A ¬E 2–3
+7¬¬A |− A
+1 ¬¬A
+2 ¬A Ass. (¬E)
+3 ⊥ ⊥I 1, 2
+4 A ¬E 2–3
+7|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+6 ¬G Ass. (¬E)
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+6 ¬G Ass. (¬E)
+7 ⊥ ⊥I 5, 6
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+6 ¬G Ass. (¬E)
+7 ⊥ ⊥I 5, 6
+8 G ¬E 6–7
+8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+6 ¬G Ass. (¬E)
+7 ⊥ ⊥I 5, 6
+8 G ¬E 6–7
+9 G ↔ ¬¬G ↔ I 1–4, 5–8 8|− G ↔ ¬¬G
+1 G Ass. (↔ I)
+2 ¬G Ass. (¬I)
+3 ⊥ ⊥I 1, 2
+4 ¬¬G ¬I 2, 3
+5 ¬¬G Ass. (↔ I)
+6 ¬G Ass. (¬E)
+7 ⊥ ⊥I 5, 6
+8 G ¬E 6–7
+9 G ↔ ¬¬G ↔ I 1–4, 5–8 8Contradiction Elimination
+Contradiction Elimination (⊥E)
+⊥
+◃ A
+9P → ¬P |− P → Q
+1 P → ¬P
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+3 ¬P → E 1, 2
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+5 Q ⊥E 4
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+5 Q ⊥E 4
+6 P → Q → I 2–5
+10P → ¬P |− P → Q
+1 P → ¬P
+2 P Ass. (→ I)
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+5 Q ⊥E 4
+6 P → Q → I 2–5
+10Conjunction Introduction
+Conjunction Introduction (∧I)
+A
+B
+◃ A∧ B
+11Conjunction Elimination
+Conjunction Elimination (∧E)
+A∧ B
+◃ A
+◃ B
+12Disjunction Introduction
+Disjunction Introduction (∨I)
+A
+◃ A∨ B
+◃ B∨ A
+13Disjunction Elimination
+Disjunction Elimination (∨E)
+A∨ B
+A
+. . .
+C
+B
+. . .
+C
+◃ C
+14Conditional Introduction
+Conditional Introduction (→ I)
+A
+. . .
+B
+◃ A→ B
+15Conditional Elimination
+Conditional Elimination (→ E)
+A→ B
+A
+◃ B
+16Biconditional Introduction
+Biconditional Introduction (↔ I)
+A
+. . .
+B
+B
+. . .
+A
+◃ A↔ B
+17Biconditional Elimination
+Biconditional Elimination (↔ E)
+A↔ B
+A
+◃ B
+A↔ B
+B
+◃ A
+18Negation Introduction
+Negation Introduction (¬I)
+A
+. . .
+⊥
+◃ ¬A
+19Negation Elimination
+Negation Elimination (¬E)
+¬A
+. . .
+⊥
+◃ A
+20Contradiction Introduction
+Contradiction Introduction (⊥I)
+A
+¬A
+◃ ⊥
+21Contradiction Elimination
+Contradiction Elimination (⊥E)
+⊥
+◃ A
+22Outline
+Proof Strategies
+23Proof Strategies
+• Constructing a legal natural deduction proof requires
+creativity.
+24Proof Strategies
+• Constructing a legal natural deduction proof requires
+creativity.
+• There’s no algorithm or step-by-step instructions I can give
+you.
+24Proof Strategies
+• Constructing a legal natural deduction proof requires
+creativity.
+• There’s no algorithm or step-by-step instructions I can give
+you.
+• But I have some tips.
+24Proof Strategies
+• Tip #0: come up with a ‘big picture’ strategy
+25Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+26Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+2 P Ass. (¬I) Goal: ⊥
+⊥
+¬P ¬I
+26Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+2 P Ass. (¬I) Goal: ⊥
+3 ¬P → E 1, 2
+⊥
+¬P ¬I
+26Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+2 P Ass. (¬I) Goal: ⊥
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+¬P ¬I
+26Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+2 P Ass. (¬I) Goal: ⊥
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+5 ¬P ¬I 2–5
+26Proof Strategies
+• Tip #1: Try to use the introduction rule for the main
+operator of the sentence you want to write down.
+1 P → ¬P Goal: ¬P
+2 P Ass. (¬I) Goal: ⊥
+3 ¬P → E 1, 2
+4 ⊥ ⊥I 2, 3
+5 ¬P ¬I 2–5
+26Proof Strategies
+• Tip #2: Try to use the elimination rule for the main
+operator of a sentence you have written down.
+27Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4
+5 Q Ass. (∨E) Goal: ‘Q’
+6
+7
+8 Q ∨E
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4 Q → E 2, 3
+5 Q Ass. (∨E) Goal: ‘Q’
+6
+7
+8 Q ∨E
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4 Q → E 2, 3
+5 Q Ass. (∨E) Goal: ‘Q’
+6 Q ∧ Q ∧I 5
+7
+8 Q ∨E
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4 Q → E 2, 3
+5 Q Ass. (∨E) Goal: ‘Q’
+6 Q ∧ Q ∧I 5
+7 Q ∧E 6
+8 Q ∨E
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4 Q → E 2, 3
+5 Q Ass. (∨E) Goal: ‘Q’
+6 Q ∧ Q ∧I 5
+7 Q ∧E 6
+8 Q ∨E 1, 3–4, 5–7
+28Proof Strategies
+1 P ∨ Q
+2 P → Q Want: Q
+3 P Ass. (∨E) Goal: ‘Q’
+4 Q → E 2, 3
+5 Q Ass. (∨E) Goal: ‘Q’
+6 Q ∧ Q ∧I 5
+7 Q ∧E 6
+8 Q ∨E 1, 3–4, 5–7
+28Proof Strategies
+• Tip #3: Form sub-goals.
+29Proof Strategies
+• Tip #3: Form sub-goals.
+◃ Use the sub-goals to structure your thinking about the
+problem, turning one hard problem into several easier
+problems.
+291 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+A
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+C ∧ D Ass. (∨E) Goal: A
+A ∨E
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+A ∨E
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+A ∨E
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+7 ⊥ ⊥I 2, 6
+A ∨E
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+7 ⊥ ⊥I 2, 6
+8 A ⊥E 7
+A ∨E
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+7 ⊥ ⊥I 2, 6
+8 A ⊥E 7
+9 A ∨E 1, 3–4, 5–8
+¬C → A → I
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+7 ⊥ ⊥I 2, 6
+8 A ⊥E 7
+9 A ∨E 1, 3–4, 5–8
+10 ¬C → A → I 2–9
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 ¬C Ass. (→ I) Goal: A
+3 A ∧ B Ass. (∨E) Goal: A
+4 A ∧E 3
+5 C ∧ D Ass. (∨E) Goal: A
+6 C ∧E 5
+7 ⊥ ⊥I 2, 6
+8 A ⊥E 7
+9 A ∨E 1, 3–4, 5–8
+10 ¬C → A → I 2–9
+301 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+¬C → A
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+¬C → A
+C ∧ D Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+¬C → A
+C ∧ D Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+¬C → A
+C ∧ D Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+¬C → A
+C ∧ D Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+¬C → A
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+A
+¬C → A → I
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+8 C ∧E 6
+A
+¬C → A → I
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+8 C ∧E 6
+9 ⊥ ⊥I 7, 8
+A
+¬C → A → I
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+8 C ∧E 6
+9 ⊥ ⊥I 7, 8
+10 A ⊥E 9
+¬C → A → I
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+8 C ∧E 6
+9 ⊥ ⊥I 7, 8
+10 A ⊥E 9
+11 ¬C → A → I 7–10
+¬C → A ∨E
+311 (A ∧ B) ∨ (C ∧ D) Goal: ¬C → A
+2 A ∧ B Ass. (∨E) Goal: ¬C → A
+3 ¬C Ass. (→ I) Goal: A
+4 A ∧E 2
+5 ¬C → A → I 3–4
+6 C ∧ D Ass. (∨E) Goal: ¬C → A
+7 ¬C Ass. (→ I) Goal: A
+8 C ∧E 6
+9 ⊥ ⊥I 7, 8
+10 A ⊥E 9
+11 ¬C → A → I 7–10
+12 ¬C → A ∨E 1, 2–5, 6–11
+31Proof Strategies
+• Tip #4: Keep in mind: once you have a contradiction, ⊥,
+you can get anything you want
+. . .
+n ⊥
+32Proof Strategies
+• Tip #4: Keep in mind: once you have a contradiction, ⊥,
+you can get anything you want
+. . .
+n ⊥
+n+1 A ⊥E, n
+32Proof Strategies
+• Tip #5: Think about meaning.
+33Proof Strategies
+• Tip #5: Think about meaning.
+◃ If a strategy requires you to derive Bfrom A, first consider
+whether Bfollows from A. If not, abandon that strategy.
+33¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+34¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+A Ass. (¬I) Goal: ⊥
+⊥
+34¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+A Ass. (¬I) Goal: ⊥
+⊥
+¬A ¬I
+34¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+A Ass. (¬I) Goal: ⊥
+⊥
+¬A ¬I
+¬A ∨ ¬B ∨I
+34Proof Strategies
+• Tip #6: If you see no other strategies, try negation
+elimination
+35Proof Strategies
+• Tip #6: If you see no other strategies, try negation
+elimination
+◃ If anything works, negation elimination will.
+35¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+36¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+⊥
+36¬(A ∧ B) |− ¬A ∨ ¬B
+1 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+⊥
+¬A ∨ ¬B ¬E
+36Proof Strategies
+• Tip #7: If you don’t have any ideas, just do something
+371 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (???)
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (???)
+5 A ∧ B ∧I 3, 4
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (???)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (???)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (¬I)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (¬I)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+10 ¬A ¬I 3–9
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (¬I)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+10 ¬A ¬I 3–9
+11 ¬A ∨ ¬B ∨I 10
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (¬I)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+10 ¬A ¬I 3–9
+11 ¬A ∨ ¬B ∨I 10
+12 ⊥ ⊥I 2, 11
+381 ¬(A ∧ B) Goal: ¬A ∨ ¬B
+2 ¬(¬A ∨ ¬B) Ass. (¬E) Goal: ⊥
+3 A Ass. (¬I)
+4 B Ass. (¬I)
+5 A ∧ B ∧I 3, 4
+6 ⊥ ⊥I 1, 5
+7 ¬B ¬I 4–6
+8 ¬A ∨ ¬B ∨I 7
+9 ⊥ ⊥I 2, 8
+10 ¬A ¬I 3–9
+11 ¬A ∨ ¬B ∨I 10
+12 ⊥ ⊥I 2, 11
+13 ¬A ∨ ¬B ¬E 2–12
+38

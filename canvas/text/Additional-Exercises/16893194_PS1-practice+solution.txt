@@ -1,0 +1,186 @@
+     problem set 1 · phil 0500 · due: 9/11/2019
+
+
+     Part 1: Validity
+
+     For each of the arguments below, if the argument is valid, then choose (a). If the argument is invalid, then say which of
+     the possibilities described in the other answer choices show that it is invalid (there may be more than one).
+
+
+
+
+                                              Trump won’t win if the economy is weak
+                                              The economy is not weak
+                                          ∴ Trump will win
+
+1.   (a)   The argument is valid.
+     (b)   The economy will be weak, because of Trump’s trade policies; so he won’t win.
+     (c)   Trump will win, even if the economy is weak; and the economy isn’t weak.
+     (d)   Trump won’t win, whether or not the economy is weak. And the economy isn’t weak.
+     (e)   Trump will win if the economy is weak, but if the economy isn’t weak, then he’ll lose. And the economy isn’t weak.
+
+
+
+                                  Either you and your sister stop arguing or I turn this car around
+                                  You and your sister don’t stop arguing
+                             ∴    I turn this car around
+
+2.   (a)   The argument is valid.
+     (b)   You and your sister stop arguing, and I turn this car around.
+     (c)   You and your sister don’t stop arguing, and I turn this car around.
+     (d)   You and your sister stop arguing, and I don’t turn this car around.
+     (e)   You and your sister don’t stop arguing, and I don’t turn this car around.
+
+
+
+                                              Nobody knows the trouble I’ve seen
+                                              Karen knows the trouble I’ve seen
+                                         ∴    Giraffes have long necks
+
+3.   (a)   The argument is valid.
+     (b)   Giraffes have long necks, Bill knows the trouble I’ve seen, and Karen does not know the trouble I’ve seen.
+     (c)   Giraffes do not have long necks, and everyone knows the trouble I’ve seen.
+     (d)   I don’t know the trouble I’ve seen, nor does Karen know the trouble I’ve seen. And giraffes have long legs and
+           short necks.
+     (e)   Giraffes know the trouble I’ve seen, but Karen doesn’t. Karen’s neck is long, but giraffe’s necks are short.
+
+
+
+                                                                  11
+                              Whenever it rains, Gerald goes to the movies
+                              If Gerald went to the movies on Monday, then he saw The Lion King
+                              It didn’t rain on Monday
+                          ∴   Gerald hasn’t seen The Lion King
+
+4.   (a)   The argument is valid.
+     (b)   Gerald only goes to the movies when it doesn’t rain. It didn’t rain on Monday, and he went to the movies on
+           Monday, but he saw Once Upon a Time in Hollywood.... He hasn’t seen The Lion King.
+     (c)   Gerald goes to the movies every day—whether it rains or shines. On Monday, it didn’t rain, and Gerald went to
+           the movies. He saw The Lion King.
+     (d)   Gerald goes to the movies when it rains—if it doesn’t rain, he stays home. On Sunday, it rained, and Gerald saw
+           The Lion King. He loved it, and planned to go back if it rained again on Monday; but, on Monday, it didn’t rain.
+     (e)   Gerald never goes to the movies, and hasn’t seen The Lion King.
+
+
+
+
+                              I never order meat if there’s something without meat on the menu
+                              At Panera, there’s something without meat on the menu
+                              At Panera, I ordered meat
+                          ∴   I’m a vegan
+
+5.   (a)   The argument is valid
+     (b)   I sometimes order meat, even when there’s something without meat on the menu—but only when I’m really craving
+           it.
+     (c)   I never order meat if there’s something without meat on the menu, but at Panera, there’s only meat options. So,
+           when I’m at Panera, I order meat. But, since I sometimes eat meat, I’m not a vegan.
+     (d)   I never order meat—ever. So at Panera, I don’t order meat. I’m a vegan.
+     (e)   Who are you to judge? You eat meat, like, every day. It’s not a big deal if I have some at Panera every now and
+           again—mind your own business.
+
+
+
+
+                                            If Sam found the golden egg, she won $100
+                                            Sam didn’t win $100
+                                       ∴    Sam didn’t find the golden egg
+
+6.   (a)   The argument is valid.
+     (b)   There was a prize of $100 attached to finding the golden egg, but Sam never found the golden egg, so she didn’t
+           win the prize.
+     (c)   If Sam found the golden egg, she only won $50. But she didn’t find it, so she didn’t win $100.
+     (d)   There was a prize of $100 attached to finding the golden egg. Sam found the golden egg and won $100.
+     (e)   Sam didn’t even want the $100 anyhow. She never bothered to look. That’s why she didn’t find the golden egg.
+
+
+                                                                  12
+      Part 2: Joint Possibility and Joint Impossibility
+ 7. Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+    they are all true. In jointly impossible, say why they are jointly impossible.
+
+           In the Smithsonian, there’s a square circle which is is both completely red all over completely green all over, and
+           weighs more than itself
+           Sunday is the Lord’s day
+           Bacon isn’t meat
+
+ 8.   Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+      they are all true. If jointly impossible, say why they are jointly impossible.
+           Mr. Smithers never leaves work before 5:00p.m.
+           On Monday, Homer left work after Mr. Burns did.
+           Mr. Burns never leaves work before Mr. Smithers does.
+           On Monday, Homer left work at 4:50p.m.
+           On Monday, Homer, Mr. Burns, and Mr. Smithers were all at work.
+ 9.   Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+      they are all true. If jointly impossible, say why they are jointly impossible.
+
+           Either the Butler, the Gardener, or the Maid did it.
+           If the Maid did it, then the Butler knows that the Maid did it.
+           Whoever did it killed anyone (else) who knows that they did it.
+           The Gardener and the Butler are alive.
+           If the Butler knows who did it, then he told the Gardener.
+
+10.   Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+      they are all true. If jointly impossible, say why they are jointly impossible.
+           Tammy only speaks the truth
+           Franny only speaks falsehoods
+           Franny says “Tammy only speaks the truth”
+
+11.   Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+      they are all true. If jointly impossible, say why they are jointly impossible.
+           One of Tammy and Franny always speaks the truth—the other only ever speaks falsehoods.
+           Either Tammy has the amulet or Franny does (and they don’t both have it).
+           Tammy says “I don’t have the amulet”.
+           Franny says “I have the amulet”.
+           Tammy has the amulet.
+12.   Are the following statements jointly possible or jointly impossible? If jointly possible, describe a possibility in which
+      they are all true. If jointly impossible, say why they are jointly impossible.
+
+           Exactly one of Franny, Sammy, and Tammy has the amulet—the others don’t have it.
+           Exactly one of Franny, Sammy, and Tammy speaks the truth—the others only speak falsehoods.
+           Franny says “I have the amulet”.
+           Sammy says “I don’t have the amulet”.
+           Tammy says “Franny doesn’t have the amulet”.
+
+
+
+                                                                 13
+      problem set 1 solutions · phil 0500
+
+ 1. (d)
+ 2. (a)
+
+ 3.   (a)
+ 4.   (c) and (d)
+ 5. (a)
+ 6. (a)
+
+ 7. They are jointly impossible, because it is impossible for there to be a square circle; it is impossible for something to be
+    both completely red and completely green; and it is impossible for something to weigh more than itself.
+ 8.   They are jointly impossible. If Homer left work at 4:50 on Monday, and Homer left work after Mr. Burns did, then
+      Mr. Burns must have left work before 4:50 on Monday. But if Mr. Burns never leaves work before Mr. Smithers, then
+      that means that Mr. Smithers must have left work before 4:50 on Monday. But the first statement tells us that this never
+      happens. It’s not possible for Mr. Smithers to both leave work before 5:00pm on Monday and to never leave work before
+      5:00pm. So it’s not possible for all of these statements to be true at once.
+ 9.   They are jointly possible. Suppose that the Gardener did it, but that nobody other than the victim knows that the
+      Gardener did it. It could still be true that, if the Maid did it, then the Butler knows that she did it—but, since the Maid
+      didn’t do it, the Butler doesn’t know that she did it. And it could still be true that the Gardener killed anyone (else) who
+      knows that he did it. Likewise, if the Butler knows who did it, then he would have told the Gardener. But the Butler
+      doesn’t know who did it.
+10.   They are jointly impossible. If Franny only speaks falsehoods, and she says “Tammy only speaks the truth”, then the first
+      statement, “Tammy only speaks the truth”, must be false. So if the second two statements are true, then the first is false.
+      So they can’t all be true together.
+
+11.   They are jointly impossible. The final statement tells us that Tammy has the amulet. Then, when Tammy says “I don’t
+      have the amulet”, she says something false. So Tammy must be the one who speaks only falsehoods. So Franny must
+      speak only the truth. So, when Franny says “I have the amulet”, she must be speaking truly. So Franny has the amulet.
+      But the final statement said that it was Tammy who has the amulet. So these statements can’t all be true at once.
+
+12.   They are jointly possible. Suppose that Tammy speaks the truth and Sammy has the amulet. Then, Franny speaks falsely
+      when she says “I have the amulet”. Sammy speaks falsely when he says “I don’t have the amulet”. And Tammy speaks
+      truly when she says “Franny doesn’t have the amulet”. So all the claims are true together.
+
+
+
+
+                                                                  14
+

@@ -1,0 +1,582 @@
+    Predicate Logic
+    Syntax
+
+
+
+    PHIL 110 / S19
+
+
+
+
+PHIL 110 / S19   J. Dmitri Gallow   1
+Outline
+
+  Syntax for PL
+     Free and Bound Variables
+     Important Syntactic Features in PL
+
+  Semantics for PL
+     Interpretations
+     Truth on an Interpretation
+     Four Important Statement Forms
+     Order of Quantifiers
+
+
+                                          2
+Syntax for PL
+Syntax for PL
+
+Free and Bound Variables
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+
+
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                           ∀x ∀y Fy → ∃z Gzx
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                           ∀x ∀y Fy → ∃z Gzx
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                           ∀x ∀y Fy → ∃z Gzx
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                           ∀x ∀y Fy → ∃z Gzx
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                          ∀x (∀y Fy → ∃z Gzx)
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                          ∀x (∀y Fy → ∃z Gzx)
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                          ∀x (∀y Fy → ∃z Gzx)
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                          ∀x (∀y Fy → ∃z Gzx)
+                                                                        3
+Free and Bound Variables
+
+
+   A variable x in a sentence of PL is bound if and only if it occurs
+   within the scope of a quantifier, ∀x or ∃x, whose associated
+   variable is x.
+
+
+
+   A variable x in a sentence of PL is free if and only if it does
+   not occur within the scope of a quantifier, ∀x or ∃x, whose
+   associated variable is x.
+
+
+    • E.g.,
+                          ∀x (∀y Fy → ∃z Gzx)
+                                                                        3
+Free and Bound Variables
+
+
+
+
+                  ∀w(∃y Lwy → ∃w Aw)
+
+
+
+
+                                       4
+Free and Bound Variables
+
+
+
+
+                  ∀w(∃y Lwy → ∃w Aw)
+
+
+
+
+                                       4
+Free and Bound Variables
+
+
+
+   In a sentence of the form ∀xA or ∃xA, the quantifier binds
+   every free occurrence of x in A. If an occurrence of x in A is
+   already bound, then the quantifier does not bind it.
+
+
+
+
+                                                                    5
+Free and Bound Variables
+
+
+
+   In a sentence of the form ∀xA or ∃xA, the quantifier binds
+   every free occurrence of x in A. If an occurrence of x in A is
+   already bound, then the quantifier does not bind it.
+
+
+
+    • E.g., in
+                                 ∃x ∀x Fx
+      the variable ‘x’ is bound by the universal quantifier ‘∀x’. It is
+      not bound by the existential quantifier ‘∃x’.
+
+                                                                          5
+Open and Closed
+
+
+
+
+    • If all variables in A are bound, then we’ll say that A is closed
+
+
+
+
+                                                                         6
+Open and Closed
+
+
+
+
+    • If all variables in A are bound, then we’ll say that A is closed
+    • If a variable occurs free in A, then we’ll say that A is open
+
+
+
+
+                                                                         6
+Open and Closed
+
+
+
+
+    • If all variables in A are bound, then we’ll say that A is closed
+    • If a variable occurs free in A, then we’ll say that A is open
+    • When translating into PL, we want our translations to be
+      closed.
+
+
+
+
+                                                                         6
+Free and Bound Variables
+
+
+
+
+                    ∃x Lxy ∧ ∀y Lyx
+
+
+
+
+                                      7
+Free and Bound Variables
+
+
+
+
+                    ∃x Lxy ∧ ∀y Lyx
+
+
+
+
+                                      7
+Free and Bound Variables
+
+
+
+
+                    ∃x Lxy ∧ ∀y Lyx
+
+
+
+
+                                      7
+Free and Bound Variables
+
+
+
+
+                    ∃x Lxy ∧ ∀y Lyx
+
+
+
+
+                                      7
+Free and Bound Variables
+
+
+
+
+                    ∃x Lxy ∧ ∀y Lyx
+
+
+
+
+                                      7
+Free and Bound Variables
+
+
+
+
+                      ∀x Ax ∧ Bx
+
+
+
+
+                                   7
+Free and Bound Variables
+
+
+
+
+                      ∀x Ax ∧ Bx
+
+
+
+
+                                   7
+Free and Bound Variables
+
+
+
+
+                      ∀x Ax ∧ Bx
+
+
+
+
+                                   7
+Free and Bound Variables
+
+
+
+
+                ∀x(Ax ∧ Bx) ∧ ∀y(Cx ∧ Dy)
+
+
+
+
+                                            7
+Free and Bound Variables
+
+
+
+
+                ∀x(Ax ∧ Bx) ∧ ∀y(Cx ∧ Dy)
+
+
+
+
+                                            7
+Free and Bound Variables
+
+
+
+
+                ∀x(Ax ∧ Bx) ∧ ∀y(Cx ∧ Dy)
+
+
+
+
+                                            7
+Free and Bound Variables
+
+
+
+
+                ∀x(Ax ∧ Bx) ∧ ∀y(Cx ∧ Dy)
+
+
+
+
+                                            7
+Free and Bound Variables
+
+
+
+
+                ∀x(Ax ∧ Bx) ∧ ∀y(Cx ∧ Dy)
+
+
+
+
+                                            7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Free and Bound Variables
+
+
+
+
+               ∀x ∃y [Rxy → (Jz ∧ Kx)] ∨ Ryx
+
+
+
+
+                                               7
+Syntax for PL
+
+Important Syntactic Features in PL
+Parenthases
+
+
+
+
+     ∀x ∃y Lxy → Gx)   ∀x ∃y Lxy → Gx
+
+       ∃y Lxy → Gx     ∀x ∃y Lxy   Gx
+
+       ∃y Lxy   Gx      ∃y Lxy
+
+        Lxy              Lxy
+
+
+
+
+                                        8
+Term Order
+
+
+
+
+       ∀x ∃y Lxy   ∀x ∃y Lyx
+
+        ∃y Lxy      ∃y Lyx
+
+         Lxy         Lyx
+
+
+
+
+                               9
+Quantifier Order
+
+
+
+
+        ∃y ∀x Lxy   ∀x ∃y Lxy
+
+         ∀x Lxy      ∃y Lxy
+
+          Lxy         Lxy
+
+
+
+
+                                10
+Predicate Logic
+Semantics
+
+
+
+PHIL 110 / S19
+
+
+
+
+                  11
+Outline
+
+  Syntax for PL
+     Free and Bound Variables
+     Important Syntactic Features in PL
+
+  Semantics for PL
+     Interpretations
+     Truth on an Interpretation
+     Four Important Statement Forms
+     Order of Quantifiers
+
+
+                                          12
+

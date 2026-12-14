@@ -1,0 +1,1254 @@
+           Semantics for PL
+
+
+
+
+PHIL 110 / S20   J. Dmitri Gallow
+Semantics for PL
+
+Interpretations
+Semantics for SL
+
+
+
+
+   A valuation is an assignment of truth-value—either true or
+   false—to every statement letter of SL.
+
+
+
+    ◃ Given a valuation, we can determine whether sentences of
+      SL are true or false.
+
+
+
+                                                                 13
+Semantics for SL
+
+
+
+
+    ◃ An argument of SL is an entailment iff every valuation
+      which makes all the premises true makes the conclusion
+      true as well
+
+
+
+
+                                                               14
+Semantics for SL
+
+
+
+
+    ◃ An argument of SL is an entailment iff every valuation
+      which makes all the premises true makes the conclusion
+      true as well
+    ◃ A collection of sentences of SL are consistent iff there is
+      some valution which makes all of the sentences true.
+
+
+
+
+                                                                    14
+Semantics for SL
+
+
+
+
+    ◃ An argument of SL is an entailment iff every valuation
+      which makes all the premises true makes the conclusion
+      true as well
+    ◃ A collection of sentences of SL are consistent iff there is
+      some valution which makes all of the sentences true.
+    ◃ A sentence is a tautology iff it is true on every valuation.
+
+
+
+
+                                                                     14
+Semantics for PL
+
+
+   An interpretation, I, tells us:
+     1) What domain of things we are talking about
+
+
+
+
+                                                     15
+Semantics for PL
+
+
+   An interpretation, I, tells us:
+     1) What domain of things we are talking about
+     2) For each relevant term (name or variable), what thing in
+        the domain it refers to
+
+
+
+
+                                                                   15
+Semantics for PL
+
+
+   An interpretation, I, tells us:
+     1) What domain of things we are talking about
+     2) For each relevant term (name or variable), what thing in
+        the domain it refers to
+     3) For every relevant predicate of PL, which things in the
+        domain the predicate is true of
+
+
+
+
+                                                                   15
+Semantics for PL
+
+
+   An interpretation, I, tells us:
+     1) What domain of things we are talking about
+     2) For each relevant term (name or variable), what thing in
+        the domain it refers to
+     3) For every relevant predicate of PL, which things in the
+        domain the predicate is true of
+
+
+
+    ◃ Given an interpretation, we can determine whether
+      sentences of PL are true or false.
+
+                                                                   15
+An Interpretation
+
+
+
+
+                    ∀z(Dz → Hz), Do ∴ Ho
+
+
+
+
+                                           16
+An Interpretation
+
+
+
+
+                    ∀z(Dz → Hz), Do ∴ Ho
+
+                    Domain : all people
+                       Hx : x is happy
+                       Dx :      x has a dog
+                         o : Obama
+
+
+
+
+                                               16
+An Interpretation
+
+
+
+
+                    ∀z(Dz → Hz), Do ∴ Ho
+
+
+
+
+                                           17
+An Interpretation
+
+
+
+
+                    ∀z(Dz → Hz), Do ∴ Ho
+
+              Domain : Adam, Betty, and Carl
+                  H : Adam and Betty
+                  D : Adam
+                   o : Adam
+
+
+
+
+                                               17
+An Interpretation
+
+
+
+
+                    ∀z(Dz → Hz), Do ∴ Ho
+
+                     Domain : 1, 2, and 3
+                         H : 1 and 2
+                         D :1
+                          o :1
+
+
+
+
+                                            17
+Interpretations
+
+     • There are two ways to specify what things in the domain a
+       predicate of PL is true of:
+
+
+
+
+                                                                   18
+Interpretations
+
+     • There are two ways to specify what things in the domain a
+       predicate of PL is true of:
+    ◃ provide a gappy English sentence, with the understanding
+      that the predicate is true of whatever makes that sentence
+      true.
+
+
+
+
+                                                                   18
+Interpretations
+
+     • There are two ways to specify what things in the domain a
+       predicate of PL is true of:
+    ◃ provide a gappy English sentence, with the understanding
+      that the predicate is true of whatever makes that sentence
+      true.
+    ◃ provide a list of things from the domain, with the
+      understanding that the predicate is true of those and only
+      those things.
+
+
+
+
+                                                                   18
+Interpretations
+
+     • There are two ways to specify what things in the domain a
+       predicate of PL is true of:
+    ◃ provide a gappy English sentence, with the understanding
+      that the predicate is true of whatever makes that sentence
+      true.
+    ◃ provide a list of things from the domain, with the
+      understanding that the predicate is true of those and only
+      those things.
+     • Either method is acceptable, but if you use the former:
+       make sure your grader knows which things in the domain
+       make the sentence true.
+
+                                                                   18
+Interpretations
+
+
+
+
+                  ∃zHz → Fa
+
+
+
+
+                              19
+Interpretations
+
+
+
+
+                           ∃zHz → Fa
+
+
+
+                  Domain : Sabeen and Matthew
+                     Hx :     x lives in New York
+                      Fx :    x lives in London
+                       a : Sabeen
+
+
+
+                                                    19
+2-place Predicates
+
+
+
+
+     • When you’re specifying which things satisfy a 1-place
+       predicate, you can just list them.
+
+
+
+
+                                                               20
+2-place Predicates
+
+
+
+
+     • When you’re specifying which things satisfy a 1-place
+       predicate, you can just list them.
+     • When you’re specifying which things satisfy a 2-place
+       predicate, you need to list them, in order.
+
+
+
+
+                                                               20
+2-place Predicates
+
+
+
+
+                     ∀xLax ∧ ∃yLya
+
+
+
+
+                                     21
+2-place Predicates
+
+
+
+
+                       ∀xLax ∧ ∃yLya
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+
+
+
+
+                                                       21
+2-place Predicates
+
+
+
+
+                          ∀xLax ∧ ∃yLya
+
+                     Domain : 1 and 2
+                          L : ⟨ 1, 2 ⟩, ⟨ 1, 1 ⟩
+                          a :1
+
+
+
+
+                                                   21
+Semantics for PL
+
+Truth on an Interpretation
+Atomic Truth
+
+
+
+    • An atomic sentence is an N-place predicate followed by N
+      terms.
+
+
+
+
+                                                                 22
+Atomic Truth
+
+
+
+    • An atomic sentence is an N-place predicate followed by N
+      terms.
+    ◃ E.g., ‘Fa’, ‘Gxb’, ‘Raja’, . . .
+
+
+
+
+                                                                 22
+Atomic Truth
+
+
+
+    • An atomic sentence is an N-place predicate followed by N
+      terms.
+    ◃ E.g., ‘Fa’, ‘Gxb’, ‘Raja’, . . .
+
+
+
+   An atomic sentence ‘Rt1 t2 . . . tN’ is true on an interpretation
+   I iff, according to I, R is true of the objects referred to by
+   t1, t2, . . . , tN (in that order).
+
+
+
+                                                                       22
+Atomic Truth
+
+
+
+
+               Ha
+
+
+
+
+                    23
+Atomic Truth
+
+
+
+
+                          Ha
+
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+
+
+
+                                                23
+Atomic Truth
+
+
+
+
+                          Ha [T]
+
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+
+
+
+                                                23
+Atomic Truth
+
+
+
+
+               Lxa
+
+
+
+
+                     24
+Atomic Truth
+
+
+
+
+                         Lxa
+
+
+
+       Domain : Sammy and Tammy
+            L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+            a : Sammy
+            x : Tammy
+
+
+
+                                                      24
+Atomic Truth
+
+
+
+
+                         Lxa [F]
+
+
+
+       Domain : Sammy and Tammy
+            L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+            a : Sammy
+            x : Tammy
+
+
+
+                                                      24
+Atomic Truth
+
+
+
+
+               Lxa
+
+
+
+
+                     25
+Atomic Truth
+
+
+
+
+                            Lxa
+
+
+
+               Domain : 1, 2, 3, 4, 5, . . .
+                  Lxy :     x is greater than   y
+                    a :1
+                    x :3
+
+
+
+                                                    25
+Atomic Truth
+
+
+
+
+                            Lxa [T]
+
+
+
+               Domain : 1, 2, 3, 4, 5, . . .
+                  Lxy :     x is greater than   y
+                    a :1
+                    x :3
+
+
+
+                                                    25
+Truth on an Interpretation
+
+
+
+    ¬) ‘¬ A’ is true on I iff ‘ A’ is false on I
+
+
+
+
+                                                   26
+Truth on an Interpretation
+
+
+
+    ¬) ‘¬ A’ is true on I iff ‘ A’ is false on I
+    ∧) ‘(A ∧ B)’ is true on I iff both ‘ A’ and ‘B’ are true on I
+
+
+
+
+                                                                    26
+Truth on an Interpretation
+
+
+
+    ¬) ‘¬ A’ is true on I iff ‘ A’ is false on I
+    ∧) ‘(A ∧ B)’ is true on I iff both ‘ A’ and ‘B’ are true on I
+    ∨) ‘(A ∨ B)’ is true on I iff either ‘ A’ or ‘ B’ is true on I
+
+
+
+
+                                                                     26
+Truth on an Interpretation
+
+
+
+     ¬) ‘¬ A’ is true on I iff ‘ A’ is false on I
+     ∧) ‘(A ∧ B)’ is true on I iff both ‘ A’ and ‘B’ are true on I
+     ∨) ‘(A ∨ B)’ is true on I iff either ‘ A’ or ‘ B’ is true on I
+    →) ‘(A → B)’ is true on I iff either ‘ A’ is false on I or ‘ B’ is
+       true on I
+
+
+
+
+                                                                         26
+Truth on an Interpretation
+
+
+
+     ¬) ‘¬ A’ is true on I iff ‘ A’ is false on I
+     ∧) ‘(A ∧ B)’ is true on I iff both ‘ A’ and ‘B’ are true on I
+     ∨) ‘(A ∨ B)’ is true on I iff either ‘ A’ or ‘ B’ is true on I
+    →) ‘(A → B)’ is true on I iff either ‘ A’ is false on I or ‘ B’ is
+       true on I
+   ←
+   →) ‘(A ←→ B)’ is true on I iff ‘ A’ and ‘B’ have the same
+      truth-value on I
+
+
+
+
+                                                                         26
+Truth on an Interpretation
+
+
+
+                      Lax → ¬ Laa
+
+
+
+
+                                    27
+Truth on an Interpretation
+
+
+
+                       Lax → ¬ Laa
+
+
+
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Tammy
+
+
+
+                                                       27
+Truth on an Interpretation
+
+
+
+                       Lax → ¬ Laa
+                        T
+
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Tammy
+
+
+
+                                                       27
+Truth on an Interpretation
+
+
+
+                       Lax → ¬ Laa
+                        T          T
+
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Tammy
+
+
+
+                                                       27
+Truth on an Interpretation
+
+
+
+                       Lax → ¬ Laa
+                        T      F   T
+
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Tammy
+
+
+
+                                                       27
+Truth on an Interpretation
+
+
+
+                       Lax → ¬ Laa
+                        T    F F   T
+
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Tammy
+
+
+
+                                                       27
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+
+
+
+
+                                      28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+
+
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T       F
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T       F          T
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T       F          T        F
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T   T   F          T        F
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T   T   F          T    F   F
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Truth on an Interpretation
+
+
+
+              (Ha ∨ Dc) ←
+                        → (Ha → Dc)
+               T   T   F     F    T    F   F
+
+
+               Domain : Adam, Betty, and Carl
+                   H : Adam and Betty
+                   D : Adam
+                    a : Adam
+                    c : Carl
+
+
+
+                                                28
+Modified Interpretations
+
+
+
+
+  The interpretation I:
+
+         Domain : Sammy and Tammy
+              L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+              a : Sammy
+              x : Tammy
+
+
+
+
+                                                        29
+Modified Interpretations
+
+
+
+
+  The interpretation I[x : Sammy]
+
+        Domain : Sammy and Tammy
+             L : ⟨ Sammy, Tammy ⟩ , ⟨ Sammy, Sammy ⟩
+             a : Sammy
+             x : Sammy
+
+
+
+
+                                                       29
+Modified Interpretations
+
+
+
+  The interpretation I:
+
+             Domain : 1, 2, 3, 4, and 5
+                Rxy : ⟨ 1, 2 ⟩, ⟨ 2, 5 ⟩, ⟨ 5, 1 ⟩, ⟨ 4, 4 ⟩
+                  F : 4, 5
+                  a :1
+
+
+
+
+                                                               30
+Modified Interpretations
+
+
+
+  The interpretation I[x : 3]
+
+              Domain : 1, 2, 3, 4, and 5
+                 Rxy : ⟨ 1, 2 ⟩, ⟨ 2, 5 ⟩, ⟨ 5, 1 ⟩, ⟨ 4, 4 ⟩
+                   F : 4, 5
+                   a :1
+                  x :3
+
+
+
+
+                                                                30
+Modified Interpretations
+
+
+
+  The interpretation I[x : 3, y : 5]:
+
+               Domain : 1, 2, 3, 4, and 5
+                  Rxy : ⟨ 1, 2 ⟩, ⟨ 2, 5 ⟩, ⟨ 5, 1 ⟩, ⟨ 4, 4 ⟩
+                    F : 4, 5
+                    a :1
+                   x :3
+                    y :5
+
+
+
+
+                                                                 30
+Modified Interpretations
+
+
+
+
+   If I is an interpretation, d is something in the domain of I, and
+   x is a variable, then the modified interpretation I[x : d] is the
+   interpretation which is exactly like I, except that the variable x
+   refers to d.
+
+
+
+
+                                                                        31
+Truth on an Interpretation
+
+
+
+
+    ∃) ‘∃x A’ is true on I iff ‘A’ is true on I[x : d] for some d in
+       the domain of I
+
+
+
+
+                                                                       32
+Truth on an Interpretation
+
+
+
+
+    ∃) ‘∃x A’ is true on I iff ‘A’ is true on I[x : d] for some d in
+       the domain of I
+    ∀) ‘∀x A’ is true on I iff ‘A’ is true on I[x : d] for every d in
+       the domain of I
+
+
+
+
+                                                                        32
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw
+
+
+                             I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw
+
+
+                          I[w : Amy]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      w : Amy
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw [F]
+
+
+                          I[w : Amy]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      w : Amy
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw [F]
+
+
+                       I[w : Bruce]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      w : Bruce
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw [F, T]
+
+
+                       I[w : Bruce]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw
+
+                   Fw [F, T]
+
+
+                               I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+
+                  ∃w Fw [T]
+
+                   Fw [F, T]
+
+
+                               I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          33
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy
+
+
+
+                             I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy
+
+
+
+                          I[y : Amy]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      y : Amy
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy [F]
+
+
+
+                          I[y : Amy]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      y : Amy
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy [F]
+
+
+
+                          I[y : Bruce]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      y : Bruce
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy [F, T]
+
+
+
+                          I[y : Bruce]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy
+
+                   Fy [F, T]
+
+
+
+                               I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          34
+Truth on an Interpretation
+
+
+                  ∀y Fy [F]
+
+                   Fy [F, T]
+
+
+
+                               I
+                 Domain : Amy and Bruce
+                      F : Bruce
+
+
+
+
+                                          34
+Predicate Logic
+Semantics
+
+
+
+PHIL 110 / S20
+
+
+
+
+                  35
+Outline
+
+  Syntax for PL
+     Free and Bound Variables
+     Important Syntactic Features in PL
+
+  Semantics for PL
+     Interpretations
+     Truth on an Interpretation
+     Four Important Statement Forms
+     Order of Quantifiers
+
+
+                                          36
+Modified Interpretations
+
+
+
+
+   If I is an interpretation, d is something in the domain of I, and
+   x is a variable, then the modified interpretation I[x : d] is the
+   interpretation which is exactly like I, except that the variable x
+   refers to d.
+
+
+
+
+                                                                        37
+Truth on an Interpretation
+
+
+
+
+    ∃) ‘∃x A’ is true on I iff ‘A’ is true on I[x : d] for some d in
+       the domain of I
+
+
+
+
+                                                                       38
+Truth on an Interpretation
+
+
+
+
+    ∃) ‘∃x A’ is true on I iff ‘A’ is true on I[x : d] for some d in
+       the domain of I
+    ∀) ‘∀x A’ is true on I iff ‘A’ is true on I[x : d] for every d in
+       the domain of I
+
+
+
+
+                                                                        38
+

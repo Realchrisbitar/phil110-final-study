@@ -1,0 +1,4920 @@
+forallx
+      CALGARY
+
+       Solutions to
+Selected Exercises
+
+
+
+
+                P. D. Magnus
+                  Tim Button
+                Richard Zach
+         with contributions by
+            Robert Trueman
+             J. Robert Loftis
+      Aaron Thomas-Bolduc
+
+
+                    Fall 2025
+                                                                      ii
+
+This booklet is based on the solutions booklet to forallx: Cambridge,
+by
+
+Tim Button
+University of Cambridge
+
+used under a CC BY 4.0 license, based in turn on forallx, by
+
+P.D. Magnus
+University at Albany, State University of New York
+
+used under a CC BY 4.0 license, and was remixed & expanded by
+
+Aaron Thomas-Bolduc & Richard Zach
+University of Calgary
+
+It includes additional material from forallx by P.D. Magnus, used
+under a CC BY 4.0 license, and from forallx: Lorain County Remix,
+by Cathal Woods and J. Robert Loftis, and from A Modal Logic Primer
+by Robert Trueman, used with permission.
+
+This work is licensed under a Creative Commons Attribution 4.0 li-
+cense. You are free to copy and redistribute the material in any medium
+or format, and remix, transform, and build upon the material for any
+purpose, even commercially, under the following terms:
+   ⊲ You must give appropriate credit, provide a link to the license,
+     and indicate if changes were made. You may do so in any rea-
+     sonable manner, but not in any way that suggests the licensor
+     endorses you or your use.
+   ⊲ You may not apply legal terms or technological measures that
+     legally restrict others from doing anything the license permits.
+The LATEX source for this book is available on GitHub and a PDF at
+forallx.openlogicproject.org. This version is revision 8642250 (2026-07-
+18).
+
+The preparation of this textbook was made possible by a grant from
+the Taylor Institute for Teaching and Learning.
+Contents
+1    Arguments                           1
+2    The scope of logic                  2
+3    Other logical notions               4
+5    Connectives                         8
+6    Sentences of TFL                   15
+7    Ambiguity                          17
+11   Complete truth tables              18
+12   Semantic concepts                  26
+14   Truth table shortcuts              33
+15   Partial truth tables               36
+17   Basic rules for TFL                44
+19   Additional rules for TFL           52
+20   Proof-theoretic concepts           56
+21   Derived rules                      66
+22   Soundness and completeness         68
+24   Sentences with one quantifier      70
+25   Multiple generality                74
+26   Identity                           79
+27   Sentences of FOL                   81
+28   Definite descriptions              82
+29   Ambiguity                          86
+31   Truth in FOL                       88
+32   Semantic concepts                  91
+33   Using Interpretations              93
+35   Properties of relations            97
+36   Basic rules for FOL                98
+38   Conversion of quantifiers         118
+39   Rules for identity                128
+
+
+                                 iii
+CONTENTS                         iv
+
+40   Derived rules              139
+43   Natural deduction for ML   142
+44   Semantics for ML           153
+45   Normal forms               156
+47   Proving equivalences       157
+CHAPTER 1
+
+
+Arguments
+Highlight the phrase which expresses the conclusion of each of these
+arguments:
+
+  1. It is sunny. So I should take my sunglasses.
+  2. It must have been sunny. I did wear my sunglasses, after all.
+  3. No one but you has had their hands in the cookie-jar. And the
+     scene of the crime is littered with cookie-crumbs. You’re the cul-
+     prit!
+  4. Miss Scarlett and Professor Plum were in the study at the time
+     of the murder. And Reverend Green had the candlestick in the
+     ballroom, and we know that there is no blood on his hands. Hence
+     Colonel Mustard did it in the kitchen with the lead pipe. Recall,
+     after all, that the gun had not been fired.
+
+
+
+
+                                  1
+CHAPTER 2
+
+
+The scope of
+logic
+A. Which of the following arguments is valid? Which is invalid?
+
+  1.      Socrates is a man.
+          All men are carrots.
+        ∴ Socrates is a carrot.                                  Valid
+  2.      Abe Lincoln was either born in Illinois or he was once pres-
+          ident.
+          Abe Lincoln was never president.
+        ∴ Abe Lincoln was born in Illinois.                      Valid
+  3.      If I pull the trigger, Abe Lincoln will die.
+          I do not pull the trigger.
+        ∴ Abe Lincoln will not die.                            Invalid
+          Abe Lincoln might die for some other reason: someone else
+          might pull the trigger; he might die of old age.
+  4.      Abe Lincoln was either from France or from Luxemborg.
+          Abe Lincoln was not from Luxemborg.
+        ∴ Abe Lincoln was from France.                           Valid
+  5.      If the world were to end today, then I would not need to get
+          up tomorrow morning.
+          I will need to get up tomorrow morning.
+        ∴ The world will not end today.                          Valid
+  6.      Joe is now 19 years old.
+          Joe is now 87 years old.
+
+
+                                  2
+CHAPTER 2. THE SCOPE OF LOGIC                                            3
+
+        ∴ Bob is now 20 years old.                                  Valid
+          An argument is valid if and only if it is impossible for all the
+          premises to be true and the conclusion false. It is impossible
+          for all the premises to be true; so it is certainly impossible
+          that the premises are all true and the conclusion is false.
+B. Could there be:
+
+   1. A valid argument that has one false premise and one true
+      premise?                                                         Yes.
+      Example: the first argument, above.
+   2. A valid argument that has only false premises?                   Yes.
+      Example: Socrates is a frog, all frogs are excellent pianists, there-
+      fore Socrates is an excellent pianist.
+   3. A valid argument with only false premises and a false conclusion?
+      Yes.
+      The same example will suffice.
+   4. An invalid argument that can be made valid by the addition of a
+      new premise?                                                     Yes.
+      Plenty of examples, but let me offer a more general observation.
+      We can always make an invalid argument valid, by adding a con-
+      tradiction into the premises. For an argument is valid if and only
+      if it is impossible for all the premises to be true and the conclu-
+      sion false. If the premises are contradictory, then it is impossible
+      for them all to be true (and the conclusion false).
+   5. A valid argument that can be made invalid by the addition of a
+      new premise?                                                     No.
+      An argument is valid if and only if it is impossible for all the
+      premises to be true and the conclusion false. Adding another
+      premise will only make it harder for the premises all to be true
+      together.
+
+In each case: if so, give an example; if not, explain why not.
+CHAPTER 3
+
+
+Other logical
+notions
+A. For each of the following: Is it necessarily true, necessarily false,
+or contingent?
+   1. Caesar crossed the Rubicon.                            Contingent
+   2. Someone once crossed the Rubicon.                      Contingent
+   3. No one has ever crossed the Rubicon.                   Contingent
+   4. If Caesar crossed the Rubicon, then someone has. Necessarily
+      true
+   5. Even though Caesar crossed the Rubicon, no one has ever crossed
+      the Rubicon.                                     Necessarily false
+   6. If anyone has ever crossed the Rubicon, it was Caesar. Contingent
+B. For each of the following: Is it a necessary truth, a necessary false-
+hood, or contingent?
+   1. Elephants dissolve in water.
+   2. Wood is a light, durable substance useful for building things.
+   3. If wood were a good building material, it would be useful for
+      building things.
+   4. I live in a three story building that is two stories tall.
+   5. If gerbils were mammals they would nurse their young.
+C. Which of the following pairs of sentences are necessarily equivalent?
+   1. Elephants dissolve in water.
+      If you put an elephant in water, it will disintegrate.
+
+                                    4
+CHAPTER 3. OTHER LOGICAL NOTIONS                                      5
+
+  2. All mammals dissolve in water.
+     If you put an elephant in water, it will disintegrate.
+  3. George Bush was the 43rd president.
+     Barack Obama is the 44th president.
+  4. Barack Obama is the 44th president.
+     Barack Obama was president immediately after the 43rd presi-
+     dent.
+  5. Elephants dissolve in water.
+     All mammals dissolve in water.
+
+D. Which of the following pairs of sentences are necessarily equivalent?
+
+  1. Thelonious Monk played piano.
+     John Coltrane played tenor sax.
+  2. Thelonious Monk played gigs with John Coltrane.
+     John Coltrane played gigs with Thelonious Monk.
+  3. All professional piano players have big hands.
+     Piano player Bud Powell had big hands.
+  4. Bud Powell suffered from severe mental illness.
+     All piano players suffer from severe mental illness.
+  5. John Coltrane was deeply religious.
+     John Coltrane viewed music as an expression of spirituality.
+
+E. Consider the following sentences:
+
+ G1. There are at least four giraffes at the wild animal park.
+ G2. There are exactly seven gorillas at the wild animal park.
+ G3. There are not more than two Martians at the wild animal park.
+ G4. Every giraffe at the wild animal park is a Martian.
+
+    Now consider each of the following collections of sentences. Which
+are jointly possible? Which are jointly impossible?
+
+  1. Sentences G2, G3, and G4                           Jointly possible
+  2. Sentences G1, G3, and G4                        Jointly impossible
+  3. Sentences G1, G2, and G4                           Jointly possible
+  4. Sentences G1, G2, and G3                           Jointly possible
+
+F. Consider the following sentences.
+
+M1. All people are mortal.
+M2. Socrates is a person.
+M3. Socrates will never die.
+CHAPTER 3. OTHER LOGICAL NOTIONS                                         6
+
+M4. Socrates is mortal.
+
+Which combinations of sentences are jointly possible? Mark each “pos-
+sible” or “impossible.”
+
+   1. Sentences M1, M2, and M3
+   2. Sentences M2, M3, and M4
+   3. Sentences M2 and M3
+   4. Sentences M1 and M4
+   5. Sentences M1, M2, M3, and M4
+
+G. Which of the following is possible? If it is possible, give an example.
+If it is not possible, explain why.
+
+   1. A valid argument that has one false premise and one true premise
+      Yes: ‘All whales are mammals (true). All mammals are plants
+      (false). So all whales are plants.’
+   2. A valid argument that has a false conclusion
+      Yes. (See example from previous exercise.)
+   3. A valid argument, the conclusion of which is a necessary false-
+      hood
+      Yes: ‘1 + 1 = 3. So 1 + 2 = 4.’
+   4. An invalid argument, the conclusion of which is a necessary truth
+      No. If the conclusion is necessarily true, then there is no way to
+      make it false, and hence no way to make it false whilst making all
+      the premises true.
+   5. A necessary truth that is contingent
+      No. If a sentence is a necessary truth, it cannot possibly be false,
+      but a contingent sentence can be false.
+   6. Two necessarily equivalent sentences, both of which are necessary
+      truths
+      Yes: ‘4 is even’, ‘4 is divisible by 2’.
+   7. Two necessarily equivalent sentences, one of which is a necessary
+      truth and one of which is contingent
+      No. A necessary truth cannot possibly be false, while a contingent
+      sentence can be false. So in any situation in which the contingent
+      sentence is false, it will have a different truth value from the nec-
+      essary truth. Thus they will not necessarily have the same truth
+      value, and so will not be equivalent.
+   8. Two necessarily equivalent sentences that together are jointly im-
+      possible
+      Yes: ‘1 + 1 = 4’ and ‘1 + 1 = 3’.
+CHAPTER 3. OTHER LOGICAL NOTIONS                                        7
+
+  9. A jointly possible collection of sentences that contains a necessary
+     falsehood
+     No. If a sentence is necessarily false, there is no way to make it
+     true, let alone it along with all the other sentences.
+ 10. A jointly impossible set of sentences that contains a necessary
+     truth
+     Yes: ‘1 + 1 = 4’ and ‘1 + 1 = 2’.
+
+H. Which of the following is possible? If it is possible, give an example.
+If it is not possible, explain why.
+
+   1. A valid argument, whose premises are all necessary truths, and
+      whose conclusion is contingent
+   2. A valid argument with true premises and a false conclusion
+   3. A jointly possible collection of sentences that contains two sen-
+      tences that are not necessarily equivalent
+   4. A jointly possible collection of sentences, all of which are contin-
+      gent
+   5. A false necessary truth
+   6. A valid argument with false premises
+   7. A necessarily equivalent pair of sentences that are not jointly pos-
+      sible
+   8. A necessary truth that is also a necessary falsehood
+   9. A jointly possible collection of sentences that are all necessary
+      falsehoods
+CHAPTER 5
+
+
+Connectives
+A. Using the symbolization key given, symbolize each English sentence
+in TFL.
+
+      M : Those creatures are men in suits
+      C : Those creatures are chimpanzees
+      G : Those creatures are gorillas
+
+  1. Those creatures are not men in suits.
+     ¬M
+  2. Those creatures are men in suits, or they are not.
+     (M ∨ ¬M )
+  3. Those creatures are either gorillas or chimpanzees.
+     (G ∨ C )
+  4. Those creatures are neither gorillas nor chimpanzees.
+     ¬(C ∨ G )
+  5. If those creatures are chimpanzees, then they are neither gorillas
+     nor men in suits.
+     (C → ¬(G ∨ M ))
+  6. Unless those creatures are men in suits, they are either chim-
+     panzees or they are gorillas.
+     (M ∨ (C ∨ G ))
+
+B. Using the symbolization key given, symbolize each English sentence
+in TFL.
+
+      A: Mister Ace was murdered
+      B: The butler did it
+      C : The cook did it
+
+
+                                  8
+CHAPTER 5. CONNECTIVES                                             9
+
+      D: The Duchess is lying
+      E: Mister Edge was murdered
+      F : The murder weapon was a frying pan
+
+  1. Either Mister Ace or Mister Edge was murdered.
+     (A ∨ E)
+  2. If Mister Ace was murdered, then the cook did it.
+     (A → C )
+  3. If Mister Edge was murdered, then the cook did not do it.
+     (E → ¬C )
+  4. Either the butler did it, or the Duchess is lying.
+     (B ∨ D)
+  5. The cook did it only if the Duchess is lying.
+     (C → D)
+  6. If the murder weapon was a frying pan, then the culprit must
+     have been the cook.
+     (F → C )
+  7. If the murder weapon was not a frying pan, then the culprit was
+     either the cook or the butler.
+     (¬F → (C ∨ B))
+  8. Mister Ace was murdered if and only if Mister Edge was not mur-
+     dered.
+     (A ↔ ¬E)
+  9. The Duchess is lying, unless it was Mister Edge who was mur-
+     dered.
+     (D ∨ E)
+ 10. If Mister Ace was murdered, he was done in with a frying pan.
+     (A → F )
+ 11. Since the cook did it, the butler did not.
+     (C ∧ ¬B)
+ 12. Of course the Duchess is lying!
+     D
+
+C. Using the symbolization key given, symbolize each English sentence
+in TFL.
+      E1 : Ava is an electrician
+      E2 : Harrison is an electrician
+      F1 : Ava is a firefighter
+      F2 : Harrison is a firefighter
+      S 1 : Ava is satisfied with her career
+CHAPTER 5. CONNECTIVES                                                  10
+
+      S 2 : Harrison is satisfied with his career
+
+  1. Ava and Harrison are both electricians.
+     (E 1 ∧ E 2 )
+  2. If Ava is a firefighter, then she is satisfied with her career.
+     (F1 → S 1 )
+  3. Ava is a firefighter, unless she is an electrician.
+     (F1 ∨ E 1 )
+  4. Harrison is an unsatisfied electrician.
+     (E 2 ∧ ¬S 2 )
+  5. Neither Ava nor Harrison is an electrician.
+     ¬(E 1 ∨ E 2 )
+  6. Both Ava and Harrison are electricians, but neither of them find
+     it satisfying.
+     ((E 1 ∧ E 2 ) ∧ ¬(S 1 ∨ S 2 ))
+  7. Harrison is satisfied only if he is a firefighter.
+     (S 2 → F2 )
+  8. If Ava is not an electrician, then neither is Harrison, but if she is,
+     then he is too.
+     ((¬E 1 → ¬E2 ) ∧ (E 1 → E2 ))
+  9. Ava is satisfied with her career if and only if Harrison is not sat-
+     isfied with his.
+     (S 1 ↔ ¬S 2 )
+ 10. If Harrison is both an electrician and a firefighter, then he must
+     be satisfied with his work.
+     ((E 2 ∧ F2 ) → S 2 )
+ 11. It cannot be that Harrison is both an electrician and a firefighter.
+     ¬(E 2 ∧ F2 )
+ 12. Harrison and Ava are both firefighters if and only if neither of
+     them is an electrician.
+     ((F2 ∧ F1 ) ↔ ¬(E2 ∨ E 1 ))
+
+D. Using the symbolization key given, translate each English-language
+sentence into TFL.
+      J 1 : John Coltrane played tenor sax
+      J 2 : John Coltrane played soprano sax
+      J 3 : John Coltrane played tuba
+     M 1 : Miles Davis played trumpet
+     M 2 : Miles Davis played tuba
+
+  1. John Coltrane played tenor and soprano sax.
+CHAPTER 5. CONNECTIVES                                              11
+
+      J1 ∧ J2
+  2. Neither Miles Davis nor John Coltrane played tuba.
+     ¬(M2 ∨ J 3 ) or ¬M2 ∧ ¬ J 3
+  3. John Coltrane did not play both tenor sax and tuba.
+     ¬( J 1 ∧ J 3 ) or ¬ J 1 ∨ ¬ J 3
+  4. John Coltrane did not play tenor sax unless he also played so-
+     prano sax.
+     ¬ J1 ∨ J2
+  5. John Coltrane did not play tuba, but Miles Davis did.
+     ¬ J 3 ∧ M2
+  6. Miles Davis played trumpet only if he also played tuba.
+     M1 → M2
+  7. If Miles Davis played trumpet, then John Coltrane played at least
+     one of these three instruments: tenor sax, soprano sax, or tuba.
+     M 1 → ( J 1 ∨ ( J 2 ∨ J 3 ))
+  8. If John Coltrane played tuba then Miles Davis played neither
+     trumpet nor tuba.
+      J 3 → ¬(M1 ∨ M 2 ) or J 3 → (¬M1 ∧ ¬M 2 )
+  9. Miles Davis and John Coltrane both played tuba if and only if
+     Coltrane did not play tenor sax and Miles Davis did not play
+     trumpet.
+     ( J 3 ∧ M 2 ) ↔ (¬ J 1 ∧ ¬M 1 ) or ( J 3 ∧ M 2 ) ↔ ¬( J 1 ∨ M 1 )
+
+E. Give a symbolization key and symbolize the following English sen-
+tences in TFL.
+      A: Alice is a spy
+      B: Bob is a spy
+      C : The code has been broken
+      G : The German embassy will be in an uproar
+
+
+  1. Alice and Bob are both spies.
+     (A ∧ B)
+  2. If either Alice or Bob is a spy, then the code has been broken.
+     ((A ∨ B) → C )
+  3. If neither Alice nor Bob is a spy, then the code remains unbroken.
+     (¬(A ∨ B) → ¬C )
+  4. The German embassy will be in an uproar, unless someone has
+     broken the code.
+     (G ∨ C )
+CHAPTER 5. CONNECTIVES                                                 12
+
+  5. Either the code has been broken or it has not, but the German
+     embassy will be in an uproar regardless.
+     ((C ∨ ¬C ) ∧ G )
+  6. Either Alice or Bob is a spy, but not both.
+     ((A ∨ B) ∧ ¬(A ∧ B))
+
+F. Give a symbolization key and symbolize the following English sen-
+tences in TFL.
+      F : There is food to be found in the pridelands
+      R: Rafiki will talk about squashed bananas
+      A: Simba is alive
+      K : Scar will remain as king
+
+
+  1. If there is food to be found in the pridelands, then Rafiki will talk
+     about squashed bananas.
+     (F → R)
+  2. Rafiki will talk about squashed bananas unless Simba is alive.
+     (R ∨ A)
+  3. Rafiki will either talk about squashed bananas or he won’t, but
+     there is food to be found in the pridelands regardless.
+     ((R ∨ ¬R) ∧ F )
+  4. Scar will remain as king if and only if there is food to be found
+     in the pridelands.
+     (K ↔ F )
+  5. If Simba is alive, then Scar will not remain as king.
+     (A → ¬K )
+
+G. For each argument, write a symbolization key and symbolize all of
+the sentences of the argument in TFL.
+
+  1. If Dorothy plays the piano in the morning, then Roger wakes
+     up cranky. Dorothy plays piano in the morning unless she is
+     distracted. So if Roger does not wake up cranky, then Dorothy
+     must be distracted.
+            P : Dorothy plays the Piano in the morning
+            C : Roger wakes up cranky
+            D: Dorothy is distracted
+     (P → C ), (P ∨ D), (¬C → D)
+CHAPTER 5. CONNECTIVES                                                      13
+
+  2. It will either rain or snow on Tuesday. If it rains, Neville will be
+     sad. If it snows, Neville will be cold. Therefore, Neville will either
+     be sad or cold on Tuesday.
+            T1 : It rains on Tuesday
+            T2 : It snows on Tuesday
+             S : Neville is sad on Tuesday
+            C : Neville is cold on Tuesday
+     (T1 ∨ T2 ), (T1 → S ), (T2 → C ), (S ∨ C )
+  3. If Zoog remembered to do his chores, then things are clean but
+     not neat. If he forgot, then things are neat but not clean. There-
+     fore, things are either neat or clean; but not both.
+             Z : Zoog remembered to do his chores
+             C : Things are clean
+             N : Things are neat
+      (Z → (C ∧ ¬N )), (¬Z → (N ∧ ¬C )), ((N ∨ C ) ∧ ¬(N ∧ C )).
+H. For each argument, write a symbolization key and translate the ar-
+gument as well as possible into TFL. The part of the passage in italics
+is there to provide context for the argument, and doesn’t need to be
+symbolized.
+  1. It is going to rain soon. I know because my leg is hurting, and
+     my leg hurts if it’s going to rain.
+  2. Spider-man tries to figure out the bad guy’s plan. If Doctor Octopus
+     gets the uranium, he will blackmail the city. I am certain of this
+     because if Doctor Octopus gets the uranium, he can make a dirty
+     bomb, and if he can make a dirty bomb, he will blackmail the
+     city.
+  3. A westerner tries to predict the policies of the Chinese government. If the
+     Chinese government cannot solve the water shortages in Beijing,
+     they will have to move the capital. They don’t want to move the
+     capital. Therefore they must solve the water shortage. But the
+     only way to solve the water shortage is to divert almost all the
+     water from the Yangzi river northward. Therefore the Chinese
+     government will go with the project to divert water from the south
+     to the north.
+I. We symbolized an exclusive or using ‘∨’, ‘∧’, and ‘¬’. How could you
+symbolize an exclusive or using only two connectives? Is there any way
+to symbolize an exclusive or using only one connective?
+For two connectives, we could offer any of the following:
+CHAPTER 5. CONNECTIVES                                           14
+
+                          ¬(A ↔ B)
+                          (¬A ↔ B)
+                    (¬(¬A∧ ¬B) ∧ ¬(A∧ B))
+
+But if we wanted to symbolize it using only one connective, we would
+have to introduce a new primitive connective.
+CHAPTER 6
+
+
+Sentences of
+TFL
+A. For each of the following: (a) Is it a sentence of TFL, strictly speak-
+ing? (b) Is it a sentence of TFL, allowing for our relaxed bracketing
+conventions?
+   1. (A)                                                   (a) no (b) no
+   2. J 374 ∨ ¬ J 374                                      (a) no (b) yes
+   3. ¬¬¬¬F                                               (a) yes (b) yes
+   4. ¬ ∧ S                                                 (a) no (b) no
+   5. (G ∧ ¬G )                                           (a) yes (b) yes
+   6. (A → (A ∧ ¬F )) ∨ (D ↔ E)                            (a) no (b) yes
+   7. [(Z ↔ S ) → W ] ∧ [ J ∨ X ]                          (a) no (b) yes
+   8. (F ↔ ¬D → J ) ∨ (C ∧ D)                               (a) no (b) no
+B. Are there any sentences of TFL that contain no atomic sentences?
+Explain your answer.
+No. Atomic sentences contain atomic sentences (trivially). And every
+more complicated sentence is built up out of less complicated sen-
+tences, that were in turn built out of less complicated sentences, . . . ,
+that were ultimately built out of atomic sentences.
+
+C. What is the scope of each connective in the sentence
+                                      
+                    (H → I ) ∨ (I → H ) ∧ ( J ∨ K )
+
+
+
+                                    15
+CHAPTER 6. SENTENCES OF TFL                                        16
+
+The scope of the left-most instance of ‘→’ is ‘(H → I )’.
+The scope of the right-most instance of ‘→’ is ‘(I → H )’.       
+The scope of the left-most instance of ‘∨ is ‘ (H → I ) ∨ (I → H ) ’
+The scope of the right-most instance of ‘∨’ is ‘( J ∨ K )’
+The scope of the conjunction is the entire sentence; so conjunction is
+the main logical connective of the sentence.
+CHAPTER 7
+
+
+Ambiguity
+Practice exercises
+A. The following sentences are ambiguous. Give symbolization keys
+for each and symbolize the different readings.
+  1. Haskell is a birder and enjoys watching cranes.
+            B: Haskell is a birder
+           C 1 : Haskell enjoys watching cranes (the bird)
+           C 2 : Haskell enjoys watching cranes (the construction
+          equipment)
+     B ∧ C1
+     B ∧ C2
+  2. The zoo has lions or tigers and bears.
+
+           L: The zoo has lions
+           T : The zoo has tigers
+           B: The zoo has bears
+     L ∨ (T ∧ B)
+     (L ∨ T ) ∧ B.
+  3. The flower is not red or fragrant.
+
+            R: The flower is red
+            F : The flower is fragrant
+     ¬(R ∨ F )
+     ¬R ∨ F
+
+
+                                 17
+CHAPTER 11
+
+
+Complete
+truth tables
+A. Complete truth tables for each of the following:
+
+  1. A → A
+                                A       A →A
+                                T       TTT
+                                F       FTF
+  2. C → ¬C
+                               C    C → ¬C
+                               T    T F FT
+                               F    F TTF
+  3. (A ↔ B) ↔ ¬(A ↔ ¬B)
+
+                      A   B    (A ↔B) ↔ ¬ (A ↔ ¬ B)
+                      T   T    T T T TT T F F T
+                      T   F    T F F TF T TT F
+                      F   T     F F T TF F TFT
+                      F   F     F T F TT F F T F
+  4. (A → B) ∨ (B → A)
+
+
+
+
+                                   18
+CHAPTER 11. COMPLETE TRUTH TABLES                          19
+
+                         A    B   (A →B) ∨ (B →A)
+                         T    T   T T TTT T T
+                         T    F   T F FTF T T
+                         F    T    F T TTT F F
+                         F    F    F T FTF T F
+  5. (A ∧ B) → (B ∨ A)
+
+                          A   B       (A ∧ B) → (B ∨ A)
+                          T   T       TTT T TTT
+                          T   F       T F F T F TT
+                          F   T        F FT T TTF
+                          F   F        F F F T F F F
+  6. ¬(A ∨ B) ↔ (¬A ∧ ¬B)
+
+                     A B ¬ (A ∨ B) ↔ (¬A ∧ ¬ B)
+                     T T F T T T T F TF F T
+                     T  F F T T F T F TFT F
+                     F T F F TT T T FFF T
+                     F  F T F F F T T F TT F
+                      
+  7. (A ∧ B) ∧ ¬(A ∧ B) ∧ C
+
+                                                    
+                 A   B        C   (A ∧ B) ∧ ¬ (A ∧ B) ∧C
+                 T   T        T   T T T F F T T T FT
+                 T   T        F   T T T FF T T T FF
+                 T   F        T   T F F FT T F F FT
+                 T   F        F   T F F FT T F F FF
+                 F   T        T   F F T FT F F T FT
+                 F   T        F   F F T FT F F T FF
+                 F   F        T   F F F FT F F F FT
+                 F   F        F   F F F FT F F F FF
+  8. [(A ∧ B) ∧ C ] → B
+CHAPTER 11. COMPLETE TRUTH TABLES                                      20
+
+                       A   B    C   [(A ∧ B) ∧C ] →B
+                       T   T    T    T T T T T TT
+                       T   T    F    T T T F F TT
+                       T   F    T    T F F F T TF
+                       T   F    F    T F F F F TF
+                       F   T    T    F F T F T TT
+                       F   T    F    F F T F F TT
+                       F   F    T    F F F F T TF
+                       F   F    F    F F F F F TF
+                  
+  9. ¬ (C ∨ A) ∨ B
+
+                                                  
+                       A    B   C    ¬ (C ∨ A) ∨ B
+                       T    T   T     F TT T T T
+                       T    T   F     F FT T T T
+                       T    F   T     F TT T T F
+                       T    F   F     F FT T T F
+                       F    T   T     F TT F T T
+                       F    T   F     F FF F TT
+                       F    F   T     F TT F T F
+                       F    F   F     T FF F F F
+
+B. Check all the claims made in introducing the new notational con-
+ventions in §10.3, i.e. show that:
+  1. ‘((A ∧ B) ∧ C )’ and ‘(A ∧ (B ∧ C ))’ have the same truth table
+                 A     B   C    (A ∧ B) ∧ C   A ∧ (B ∧C )
+                 T     T   T    T T T TT      TT T T T
+                 T     T   F    TTT FF        TF T F F
+                 T     F   T    T F F FT      TF F F T
+                 T     F   F    T F F FF      TF F F F
+                 F     T   T     F F T FT     FF T TT
+                 F     T   F     F F T FF     FF T F F
+                 F     F   T     F F F FT     FF F F T
+                 F     F   F     F F F FF     FF F F F
+  2. ‘((A ∨ B) ∨ C )’ and ‘(A ∨ (B ∨ C ))’ have the same truth table
+CHAPTER 11. COMPLETE TRUTH TABLES                                 21
+
+                 A     B   C   (A ∨ B) ∨ C   A ∨ (B ∨C )
+                 T     T   T   T T T TT      TT T T T
+                 T     T   F   T T T TF      TT T T F
+                 T     F   T   T T F TT      TT F T T
+                 T     F   F   T T F TF      TT F F F
+                 F     T   T    F T T TT     FT T T T
+                 F     T   F    F T T TF     FT T T F
+                 F     F   T    F F F TT     FT F T T
+                 F     F   F    F F F FF     FF F F F
+  3. ‘((A ∨ B) ∧ C )’ and ‘(A ∨ (B ∧ C ))’ do not have the same truth
+     table
+                 A     B   C   (A ∨ B) ∧ C   A ∨ (B ∧C )
+                 T     T   T   T T T TT      TT T T T
+                 T     T   F   TTT FF        TT T F F
+                 T     F   T   T T F TT      TT F F T
+                 T     F   F   TT F FF       TT F F F
+                 F     T   T    F T T TT     FT T T T
+                 F     T   F    F TT FF      FF T F F
+                 F     F   T    F F F FT     FF F F T
+                 F     F   F    F F F FF     FF F F F
+  4. ‘((A → B) → C )’ and ‘(A → (B → C ))’ do not have the same
+     truth table
+                A      B   C   (A →B) →C     A → (B →C )
+                T      T   T   T T T TT      TT T T T
+                T      T   F   T T T FF      TF T F F
+                T      F   T   T F F TT      TT F T T
+                T      F   F   T F F TF      TT F T F
+                F      T   T    F T T TT     FT T T T
+                F      T   F    F T T FF     FT T F F
+                F      F   T    F T F TT     FT F T T
+                F      F   F    F T F FF     FT F T F
+
+Also, check whether:
+
+  5. ‘((A ↔ B) ↔ C )’ and ‘(A ↔ (B ↔ C ))’ have the same truth
+     table
+     Indeed they do:
+CHAPTER 11. COMPLETE TRUTH TABLES                                         22
+
+                 A     B   C      (A ↔B) ↔C             A ↔ (B ↔C )
+                 T     T   T      T T T TT              TT T T T
+                 T     T   F      T T T FF              TF T F F
+                 T     F   T      T F F FT              TF F F T
+                 T     F   F      T F F TF              TT F T F
+                 F     T   T       F F T FT             FF T T T
+                 F     T   F       F F T TF             FT T F F
+                 F     F   T       F T F TT             FT F F T
+                 F     F   F       F T F FF             FF F T F
+
+C. Write complete truth tables for the following sentences and mark the
+column that represents the possible truth values for the whole sentence.
+
+  1. ¬(S ↔ (P → S ))
+                           ¬      (S      ↔    (P   →      S))
+                           F      T       T    T    T       T
+                           F      T       T     F   T       T
+                           F      F       T    T    F       F
+                           T      F       F     F   T       F
+  2. ¬[(X ∧ Y ) ∨ (X ∨ Y )]
+
+                       ¬   [(X        ∧   Y)    ∨   (X      ∨    Y)]
+                       F    T         T   T     T    T      T    T
+                       F    T         F   F     T    T      T     F
+                       F    F         F   T     T    F      T    T
+                       T    F         F   F     F    F      F     F
+  3. (A → B) ↔ (¬B ↔ ¬A)
+
+                  (A       →     B)       ↔    (¬   B     ↔      ¬   A)
+                   T       T     T        T     F   T     T      F   T
+                   T       F     F        T    T    F     F      F   T
+                   F       T     T        F     F   T     F      T   F
+                   F       T     F        T    T    F     T      T   F
+  4. [C ↔ (D ∨ E)] ∧ ¬C
+CHAPTER 11. COMPLETE TRUTH TABLES                                    23
+
+                     [C    ↔    (D     ∨    E)]   ∧    ¬   C
+                      T    T     T     T    T     F    F   T
+                      T    T     T     T     F    F    F   T
+                      T    T     F     T    T     F    F   T
+                      T    F     F     F     F    F    F   T
+                      F    F     T     T    T     F    T   F
+                      F    F     T     T     F    F    T   F
+                      F    F     F     T    T     F    T   F
+                      F    T     F     F     F    T    T   F
+  5. ¬(G ∧ (B ∧ H )) ↔ (G ∨ (B ∨ H ))
+
+
+
+           ¬   (G    ∧    (B   ∧     H))   ↔      (G   ∨   (B   ∨   H))
+           F    T    T    T    T      T    F       T   T   T    T    T
+           T    T    F    T    F      F    T       T   T   T    T    F
+           T    T    F     F   F      T    T       T   T    F   T    T
+           T    T    F     F   F      F    T       T   T    F   F    F
+           T    F    F    T    T      T    T       F   T   T    T    T
+           T    F    F    T    F      F    T       F   T   T    T    F
+           T    F    F     F   F      T    T       F   T    F   T    T
+           T    F    F     F   F      F    F       F   F    F   F    F
+
+
+D. Write complete truth tables for the following sentences and mark the
+column that represents the possible truth values for the whole sentence.
+
+  1. (D ∧ ¬D) → G
+
+
+                          (D    ∧    ¬     D)     →    G
+                           T    F    F     T      T    T
+                           T    F    F     T      T    F
+                           F    F    T     F      T    T
+                           F    F    T     F      T    F
+
+  2. (¬P ∨ ¬M ) ↔ M
+CHAPTER 11. COMPLETE TRUTH TABLES                                                        24
+
+                         (¬        P   ∨     ¬        M)     ↔        M
+                          F        T   F     F        T      F        T
+                          F        T   T     T        F      F        F
+                         T         F   T     F        T      T        T
+                         T         F   T     T        F      F        F
+
+  3. ¬¬(¬A ∧ ¬B)
+
+                         ¬         ¬   (¬        A    ∧      ¬        B)
+                         F         T    F        T    F      F        T
+                         F         T    F        T    F      T        F
+                         F         T   T         F    F      F        T
+                         T         F   T         F    T      T        F
+
+  4. [(D ∧ R) → I ] → ¬(D ∨ R)
+
+              [(D    ∧        R)       →    I]       →     ¬      (D       ∨   R)
+               T     T        T        T    T        F     F       T       T   T
+               T     T        T        F    F        T     F       T       T   T
+               T     F        F        T    T        F     F       T       T   F
+               T     F        F        T    F        F     F       T       T   F
+               F     F        T        T    T        F     F       F       T   T
+               F     F        T        T    F        F     F       F       T   T
+               F     F        F        T    T        T     T       F       F   F
+               F     F        F        T    F        T     T       F       F   F
+
+  5. ¬[(D ↔ O ) ↔ A] → (¬D ∧ O )
+
+          ¬    [(D   ↔         O)      ↔         A]      →       (¬        D   ∧    O)
+          F     T    T         T       T         T       T        F        T   F    T
+          T     T    T         T       F         F       F        F        T   F    T
+          T     T    F         F       F         T       F        F        T   F    F
+          F     T    F         F       T         F       T        F        T   F    F
+          T     F    F         T       F         T       T       T         F   T    T
+          F     F    F         T       T         F       T       T         F   T    T
+          F     F    T         F       T         T       T       T         F   F    F
+          T     F    T         F       F         F       F       T         F   F    F
+CHAPTER 11. COMPLETE TRUTH TABLES                                  25
+
+   If you want additional practice, you can construct truth tables for
+any of the sentences and arguments in the exercises for the previous
+chapter.
+CHAPTER 12
+
+
+Semantic
+concepts
+A. Revisit your answers to exercise 11A. Determine which sentences
+were tautologies, which were contradictions, and which were neither
+tautologies nor contradictions.
+  1. A → A                                                 Tautology
+  2. C → ¬C                                                   Neither
+  3. (A ↔ B) ↔ ¬(A ↔ ¬B)                                   Tautology
+  4. (A → B) ∨ (B → A)                                     Tautology
+  5. (A ∧ B) → (B ∨ A)                                     Tautology
+  6. ¬(A
+        ∨ B) ↔ (¬A ∧ ¬B)
+                                                          Tautology
+  7. (A ∧ B) ∧ ¬(A ∧ B) ∧ C                             Contradiction
+  8. [(A
+        ∧ B) ∧ C ] →
+                     B                                    Tautology
+  9. ¬ (C ∨ A) ∨ B                                            Neither
+
+
+B. Use truth tables to determine whether these sentences are jointly
+satisfiable, or jointly unsatisfiable:
+
+  1. A → A, ¬A → ¬A, A ∧ A, A ∨ A      Jointly satisfiable (see line 1)
+
+                A    A →A     ¬A→¬A       A ∧A      A ∨A
+                T    TTT      FTT FT      TTT       TTT
+                F    FTF      TF T TF     FFF       FFF
+  2. A ∨ B, A → C , B → C              Jointly satisfiable (see line 1)
+
+                                26
+CHAPTER 12. SEMANTIC CONCEPTS                                         27
+
+                 A    B   C       A ∨B    A →C      B →C
+                 T    T   T       TTT     TTT       TTT
+                 T    T   F       TTT     TFF       TFF
+                 T    F   T       TTT     TTT       FTT
+                 T    F   F       TT F    TFF       FTF
+                 F    T   T       FTF     FTT       TTT
+                 F    T   F       F TT    FTF       TFF
+                 F    F   T       FFF     FTT       FTT
+                 F    F   F       FFF     FTF       FTF
+  3. B ∧ (C ∨ A), A → B, ¬(B ∨ C )                 Jointly unsatisfiable
+             A   B    C   B ∧ (C ∨ A)      A →B      ¬ (B ∨C )
+             T   T    T   TT T T T         TTT       FTTT
+             T   T    F   TT F T T         TTT       FTTF
+             T   F    T   FF T TT          TFF       F FTT
+             T   F    F   FF F TT          TFF       TF F F
+             F   T    T   TT T T F         FTT       FTTT
+             F   T    F   TF F F F         FTT       FTTF
+             F   F    T   FF T T F         FTF       F FTT
+             F   F    F   FF F F F         FTF       TF F F
+  4. A ↔ (B ∨ C ), C → ¬A, A → ¬B        Jointly satisfiable (see line 8)
+             A   B   C    A ↔ (B ∨C )     C →¬A        A→¬B
+             T   T   T    TT T T T        T F FT       T F FT
+             T   T   F    TT T T F        F T FT       T F FT
+             T   F   T    TT F T T        T F FT       TTTF
+             T   F   F    TF F F F        F T FT       TTTF
+             F   T   T    FF TTT          T T TF       F T FT
+             F   T   F    FF TTF          F TTF        F T FT
+             F   F   T    FF FTT          T T TF       F TTF
+             F   F   F    FT F F F        F TTF        F TTF
+
+C. Use truth tables to determine whether each argument is valid or
+invalid.
+  1. A → A ∴ A                                      Invalid (see line 2)
+                              A    A →A     A
+                              T    TTT      T
+                              F    FTF      F
+CHAPTER 12. SEMANTIC CONCEPTS                                           28
+
+  2. A → (A ∧ ¬A) ∴ ¬A                                               Valid
+                             A   A → (A ∧ ¬ A)    ¬A
+                             T   T F T FF T       FT
+                             F   F T F FT F       TF
+  3. A ∨ (B → A) ∴ ¬A → ¬B                                           Valid
+                        A    B   A ∨ (B →A)      ¬A→¬B
+                        T    T   TT T T T        FT T FT
+                        T    F   TT F T T        FT T TF
+                        F    T   FF T F F        TF F FT
+                        F    F   FT F T F        TF TTF
+  4. A ∨ B,B ∨ C , ¬A ∴ B ∧ C                          Invalid (see line 6)
+                A   B       C    A ∨B    B ∨C     ¬A      B ∧C
+                T   T       T    TTT     TTT      FT      TTT
+                T   T       F    TTT     TT F     FT      TF F
+                T   F       T    TT F    F TT     FT      FFT
+                T   F       F    TT F    FFF      FT      FFF
+                T   T       T    F TT    TTT      TF      TTT
+                T   T       F    F TT    TT F     TF      TF F
+                T   F       T    FFF     F TT     TF      FFT
+                T   F       F    FFF     FFF      TF      FFF
+  5. (B ∧ A) → C , (C ∧ A) → B ∴ (C ∧ B) → A Invalid (see line 5)
+          A   B     C       (B ∧ A) →C   (C ∧ A) →B       (C ∧ B) →A
+          T   T     T       T TT TT       T TT TT          T T T TT
+          T   T     F       TTT F F       F F T TT         F F T TT
+          T   F     T        F F T TT     TTT F F          T F F TT
+          T   F     F        F FT TF      F FT TF          F F F TT
+          F   T     T       T F F TT      T F F TT         TTT FF
+          F   T     F       TF F TF       F F F TT         F FT TF
+          F   F     T        F F F TT     T F F TF         T F F TF
+          F   F     F        F F F TF     F F F TF         F F F TF
+
+D. Determine whether each sentence is a tautology, a contradiction, or
+a contingent sentence, using a complete truth table.
+  1. ¬B ∧ B                                                 Contradiction
+  2. ¬D ∨ D                                                    Tautology
+CHAPTER 12. SEMANTIC CONCEPTS                                             29
+
+   3. (A ∧ B) ∨ (B ∧ A)                                       Contingent
+   4. ¬[A → (B → A)]                                        Contradiction
+   5. A ↔ [A → (B ∧ ¬B)]                                    Contradiction
+   6. [(A ∧ B) ↔ B] → (A → B)                                 Contingent
+
+E. Determine whether each the following sentences are logically equiva-
+lent using complete truth tables. If the two sentences really are logically
+equivalent, write “equivalent.” Otherwise write, “Not equivalent.”
+   1. A and ¬A
+   2. A ∧ ¬A and ¬B ↔ B
+   3. [(A ∨ B) ∨ C ] and [A ∨ (B ∨ C )]
+   4. A ∨ (B ∧ C ) and (A ∨ B) ∧ (A ∨ C )
+   5. [A ∧ (A ∨ B)] → B and A → B
+
+F. Determine whether each the following sentences are logically equiv-
+alent using complete truth tables. If the two sentences really are equiv-
+alent, write “equivalent.” Otherwise write, “not equivalent.”
+
+   1. A → A and A ↔ A
+   2. ¬(A → B) and ¬A → ¬B
+   3. A ∨ B and ¬A → B
+   4. (A → B) → C and A → (B → C )
+   5. A ↔ (B ↔ C ) and A ∧ (B ∧ C )
+G. Determine whether each collection of sentences is jointly satisfiable
+or jointly unsatisfiable using a complete truth table.
+
+   1. A ∧ ¬B, ¬(A → B), B → A                                   Consistent
+            A    ∧    ¬    B       ¬    (A   →     B)       B    →    A
+            T    F    F    T       F     T   T     T        T    T    T
+            T    T    T    F       T     T   F     F        F    T    T
+            F    F    F    T       F     F   T     T        T    F    F
+            F    F    T    F       F     F   T     F        F    T    F
+   2. A ∨ B, A → ¬A, B → ¬B                                   Unsatisfiable
+             A    ∨    B       A   →     ¬    A      B    →     ¬    B
+             T    T    T       T   F     F    T      T    F     F    T
+             T    T    F       T   F     F    T      F    T     T    F
+             F    T    T       F   T     T    F      T    F     F    T
+             F    F    F       F   T     T    F      F    T     T    F
+CHAPTER 12. SEMANTIC CONCEPTS                                           30
+
+  3. ¬(¬A ∨ B), A → ¬C , A → (B → C )                          Consistent
+
+
+
+       ¬    (¬   A    ∨   B)       A   →     ¬   C       A     →     (B       →   C
+       F     F   T    T   T        T   F     F   T       T     T     T        T   T
+       F     F   T    T   T        T   T     T   F       T     F     T        F   F
+       T     F   T    F   F        T   F     F   T       T     T      F       T   T
+       T     F   T    F   F        T   T     T   F       T     T      F       T    F
+       F    T    F    T   T        F   T     F   T       F     F     T        T   T
+       F    T    F    T   T        F   T     T   F       F     T     T        F   F
+       F    T    F    T   F        F   T     F   T       F     T      F       T   T
+       F    T    F    T   F        F   T     T   F       F     T      F       T   F
+  4. A → B, A ∧ ¬B                                           Unsatisfiable
+  5. A → (B → C ), (A → B) → C , A → C                        Consistent
+
+H. Determine whether each collection of sentences is jointly satisfiable
+or jointly unsatisfiable, using a complete truth table.
+  1. ¬B, A → B, A                                            Unsatisfiable
+  2. ¬(A ∨ B), A ↔ B, B → A                                   Consistent
+  3. A ∨ B, ¬B, ¬B → ¬A                                      Unsatisfiable
+  4. A ↔ B, ¬B ∨ ¬A, A → B                                    Consistent
+  5. (A ∨ B) ∨ C , ¬A ∨ ¬B, ¬C ∨ ¬B                           Consistent
+
+I. Determine whether each argument is valid or invalid, using a com-
+plete truth table.
+  1. A → B, B ∴ A                                                   Invalid
+  2. A ↔ B, B ↔ C ∴ A ↔ C                                             Valid
+  3. A → B, A → C ∴ B → C                                          Invalid.
+  4. A → B, B → A ∴ A ↔ B                                             Valid
+J. Determine whether each argument is valid or invalid, using a com-
+plete truth table.
+                        
+   1. A ∨ A → (A ↔ A) ∴ A                                     Invalid
+   2. A ∨ B, B ∨ C , ¬B ∴ A ∧ C                                 Valid
+   3. A → B, ¬A ∴ ¬B                                          Invalid
+   4. A, B ∴ ¬(A → ¬B)                                          Valid
+   5. ¬(A ∧ B), A ∨ B, A ↔ B ∴ C                                Valid
+CHAPTER 12. SEMANTIC CONCEPTS                                         31
+
+K. Answer each of the questions below and justify your answer.
+  1. Suppose that A and B are logically equivalent. What can you say
+     about A ↔ B?
+     A and B have the same truth value on every line of a complete
+     truth table, so A ↔ B is true on every line. It is a tautology.
+  2. Suppose that (A ∧ B) → C is neither a tautology nor a contra-
+     diction. What can you say about whether A, B ∴ C is valid?
+     Since the sentence (A∧ B) → C is not a tautology, there is some
+     line on which it is false. Since it is a conditional, on that line, A
+     and B are true and C is false. So the argument is invalid.
+  3. Suppose that A, B and C are jointly unsatisfiable. What can you
+     say about (A∧ B ∧ C)?
+     Since the sentences are jointly unsatisfiable, there is no valuation
+     on which they are all true. So their conjunction is false on every
+     valuation. It is a contradiction
+  4. Suppose that A is a contradiction. What can you say about
+     whether A, B ⊨ C?
+     Since A is false on every line of a complete truth table, there is no
+     line on which A and B are true and C is false. So the entailment
+     holds.
+  5. Suppose that C is a tautology. What can you say about whether
+     A, B ⊨ C?
+     Since C is true on every line of a complete truth table, there is no
+     line on which A and B are true and C is false. So the entailment
+     holds.
+  6. Suppose that A and B are logically equivalent. What can you say
+     about (A∨ B)?
+     Not much. Since A and B are true on exactly the same lines of
+     the truth table, their disjunction is true on exactly the same lines.
+     So, their disjunction is logically equivalent to them.
+  7. Suppose that A and B are not logically equivalent. What can you
+     say about (A∨ B)?
+     A and B have different truth values on at least one line of a
+     complete truth table, and (A ∨ B) will be true on that line. On
+     other lines, it might be true or false. So (A ∨ B) is either a
+     tautology or it is contingent; it is not a contradiction.
+
+L. Consider the following principle:
+     Suppose A and B are logically equivalent. Suppose an ar-
+     gument contains A (either as a premise, or as the conclu-
+CHAPTER 12. SEMANTIC CONCEPTS                                        32
+
+     sion). The validity of the argument would be unaffected, if
+     we replaced A with B.
+
+Is this principle correct? Explain your answer.
+The principle is correct. Since A and B are logically equivalent, they
+have the same truth table. So every valuation that makes A true also
+makes B true, and every valuation that makes A false also makes B
+false. So if no valuation makes all the premises true and the conclusion
+false, when A was among the premises or the conclusion, then no val-
+uation makes all the premises true and the conclusion false, when we
+replace A with B.
+CHAPTER 14
+
+
+Truth table
+shortcuts
+A. Using shortcuts, determine whether each sentence is a tautology, a
+contradiction, or neither.
+  1. ¬B ∧ B                                             Contradiction
+                                 B        ¬B ∧B
+                                 T        F F
+                                 F           F
+  2. ¬D ∨ D                                                Tautology
+
+                                 D        ¬D ∨ D
+                                 T           T
+                                 F        T T
+  3. (A ∧ B) ∨ (B ∧ A)                                        Neither
+                         A   B       (A ∧ B) ∨ (B ∧A)
+                         T   T          T T
+                         T   F          F F F
+                         F   T          F F F
+                         F   F          F F F
+  4. ¬[A → (B → A)]                                     Contradiction
+
+
+
+
+                                     33
+CHAPTER 14. TRUTH TABLE SHORTCUTS                                        34
+
+                            A       B    ¬[ A → (B →A)]
+                            T       T    F T       T
+                            T       F    F T       T
+                            F       T    F T
+                            F       F    F T
+  5. A ↔ [A → (B ∧ ¬B)]                                        Contradiction
+                        A       B       A ↔ [A → (B ∧ ¬B)]
+                        T       T         F    F    FF
+                        T       F         F    F    F
+                        F       T         F    T
+                        F       F         F    T
+  6. ¬(A ∧ B) ↔ A                                                    Neither
+                            A       B     ¬ (A ∧ B) ↔A
+                            T       T     F T F
+                            T       F     T F T
+                            F       T     T F       F
+                            F       F     T F       F
+  7. A → (B ∨ C )                                                    Neither
+                            A       B    C   A → (B ∨C )
+                            T       T    T     T T
+                            T       T    F     T T
+                            T       F    T     T T
+                            T       F    F     F    F
+                            F       T    T     T
+                            F       T    F     T
+                            F       F    T     T
+                            F       F    F     T
+  8. (A ∧ ¬A) → (B ∨ C )                                          Tautology
+                    A       B       C     (A ∧ ¬A) → (B ∨C )
+                    T       T       T        FF T
+                    T       T       F        FF T
+                    T       F       T        FF T
+                    T       F       F        FF T
+                    F       T       T        F     T
+                    F       T       F        F     T
+                    F       F       T        F     T
+                    F       F       F        F     T
+CHAPTER 14. TRUTH TABLE SHORTCUTS                             35
+
+  9. (B ∧ D) ↔ [A ↔ (A ∨ C )]                             Neither
+              A    B   C   D    (B ∧ D) ↔ [A ↔ (A ∨C )]
+              T    T   T   T       T T       T T
+              T    T   T   F       F    F    T T
+              T    T   F   T       T T       T T
+              T    T   F   F       F    F    T T
+              T    F   T   T       F    F    T T
+              T    F   T   F       F    F    T T
+              T    F   F   T       F    F    T T
+              T    F   F   F       F    F    T T
+              F    T   T   T       T    F    F    T
+              F    T   T   F       F    T    F    T
+              F    T   F   T       T T       T    F
+              F    T   F   F       F    F    T    F
+              F    F   T   T       F    T    F    T
+              F    F   T   F       F    T    F    T
+              F    F   F   T       F    F    T    F
+              F    F   F   F       F    F    T    F
+CHAPTER 15
+
+
+Partial truth
+tables
+A. Use complete or partial truth tables (as appropriate) to determine
+whether these pairs of sentences are logically equivalent:
+  1. A, ¬A                                             Not logically equivalent
+
+                                    A        A   ¬A
+                                    T        T    F
+  2. A, A ∨ A                                             Logically equivalent
+
+                                A        A       A∨A
+                                T        T        T
+                                F        F        F
+  3. A → A, A ↔ A                                         Logically equivalent
+
+                            A       A→A           A↔A
+                            T        T             T
+                            F        T             T
+  4. A ∨ ¬B, A → B                                     Not logically equivalent
+
+                        A       B       A ∨ ¬B        A→B
+                        T       F         T            F
+  5. A ∧ ¬A, ¬B ↔ B                                       Logically equivalent
+
+
+                                        36
+CHAPTER 15. PARTIAL TRUTH TABLES                                                37
+
+                             A       B     A ∧ ¬A    ¬ B ↔B
+                             T       T       FF      F F
+                             T       F       FF      T F
+                             F       T       F       F F
+                             F       F       F       T F
+   6. ¬(A ∧ B), ¬A ∨ ¬B                                    Logically equivalent
+
+                         A       B       ¬ (A ∧ B)    ¬A ∨ ¬B
+                         T       T       F T          F FF
+                         T       F       T F          F TT
+                         F       T       T F          T TF
+                         F       F       T F          T TT
+   7. ¬(A → B), ¬A → ¬B                                 Not logically equivalent
+
+                         A       B       ¬ (A →B)     ¬A → ¬B
+                         T       T       F T          F TF
+   8. (A → B), (¬B → ¬A)                                   Logically equivalent
+
+                       A         B       (A → B)     (¬B → ¬ A)
+                       T         T          T         F T
+                       T         F          F        T FF
+                       F         T          T         F T
+                       F         F          T        T TT
+
+B. Use complete or partial truth tables (as appropriate) to determine
+whether these sentences are jointly satisfiable, or jointly unsatisfiable:
+
+   1. A ∧ B, C → ¬B, C                                        Jointly unsatisfiable
+
+                     A       B       C     A∧B       C → ¬B     C
+                     T       T       T      T          F F      T
+                     T       T       F      T          T        F
+                     T       F       T      F          T T      T
+                     T       F       F      F          T        F
+                     F       T       T      F          F F      T
+                     F       T       F      F          T        F
+                     F       F       T      F          T T      T
+                     F       F       F      F          T        F
+   2. A → B, B → C , A, ¬C                                    Jointly unsatisfiable
+CHAPTER 15. PARTIAL TRUTH TABLES                                                             38
+
+                  A       B       C       A→B           B →C             A     ¬C
+                  T       T       T        T              T              T      F
+                  T       T       F        T              F              T      T
+                  T       F       T        F              T              T      F
+                  T       F       F        F              T              T      T
+                  F       T       T        T              T              F      F
+                  F       T       F        T              F              F      T
+                  F       F       T        T              T              F      F
+                  F       F       F        T              T              F      T
+  3. A ∨ B, B ∨ C , C → ¬A                                                   Jointly satisfiable
+
+                  A       B           C       A∨B       B ∨C         C → ¬A
+                  F       T           T        T          T            T T
+  4. A, B, C , ¬D, ¬E, F                                                     Jointly satisfiable
+
+          A   B       C       D       E       F     A    B       C       ¬D      ¬E     F
+          T   T       T       F       F       T     T    T       T        T       T     T
+
+C. Use complete or partial truth tables (as appropriate) to determine
+whether each argument is valid or invalid:
+                      
+  1. A ∨ A → (A ↔ A) ∴ A                                       Invalid
+                                            
+                      A A ∨ A → (A ↔A)           A
+                      F      T T                 F
+  2. A ↔ ¬(B ↔ A) ∴ A                                                                   Invalid
+                              A       B       A ↔ ¬ (B ↔ A)              A
+                              F       F         TF     T                 F
+  3. A → B,B ∴ A                                                                        Invalid
+                                  A       B    A→B           B       A
+                                  F       T     T            T       F
+  4. A ∨ B,B ∨ C , ¬B ∴ A ∧ C                                                             Valid
+CHAPTER 15. PARTIAL TRUTH TABLES                                               39
+
+                A     B   C   A∨B              B ∨C        ¬B    A ∧C
+                T     T   T                                        T
+                T     T   F                                F       F
+                T     F   T                                        T
+                T     F   F       T             F          T       F
+                F     T   T                                F       F
+                F     T   F                                F       F
+                F     F   T       F                        T       F
+                F     F   F       F                        T       F
+  5. A ↔ B,B ↔ C ∴ A ↔ C                                                     Valid
+                 A    B   C       A↔B           B ↔C            A ↔C
+                 T    T   T                                       T
+                 T    T   F           T             F             F
+                 T    F   T                                       T
+                 T    F   F           F                           F
+                 F    T   T           F                           F
+                 F    T   F                                       T
+                 F    F   T           T             F             F
+                 F    F   F                                       T
+
+D. Determine whether each sentence is a tautology, a contradiction, or
+a contingent sentence. Justify your answer with a complete or partial
+truth table as appropriate.
+
+  1. A → ¬A                                                             Contingent
+
+                              A   A       → ¬ A
+                              T   T       F F T
+                              F   F       T T F
+
+  2. A → (A ∧ (A ∨ B))                                                   Tautology
+
+                  A   B   A       →       (A    ∧     (A       ∨ B ))
+                  T   T   T       T        T    T      T       T T
+                  T   F   T       T        T    T      T       T F
+                  F   T   F       T        F    F      F       T T
+                  F   F   F       T        F    F      F       F F
+CHAPTER 15. PARTIAL TRUTH TABLES                                                 40
+
+  3. (A → B) ↔ (B → A)                                                   Contingent
+                  A       B        (A     → B)         ↔    (B    → A)
+                  T       T         T     T T          T     T    T T
+                  T       F         T     F F          F     F    T T
+                  F       T         F     T T          F     T    F F
+                  F       F         F     T F          T     F    T F
+
+  4. A → ¬(A ∧ (A ∨ B))                                                  Contingent
+                  A       B    A        → ¬       (A   ∧    (A    ∨ B ))
+                  T       T    T        F F        T   T     T    T T
+                  T       F    T        F F        T   T     T    T F
+                  F       T    F        T T        F   F     F    T T
+                  F       F    F        T T        F   F     F    F F
+
+  5. ¬B → [(¬A ∧ A) ∨ B]                                                 Contingent
+              A       B       ¬ B        →    (( ¬ A        ∧ A) ∨ B )
+              T       T       F T        T      F T         F T  T T
+              T       F       T F        F      F T         F T  F F
+              F       T       F T        T      T F         F F T T
+              F       F       T F        F      T F         F F  F F
+
+  6. ¬(A ∨ B) ↔ (¬A ∧ ¬B)                                                  Tautology
+          A       B       ¬    (A       ∨ B)      ↔        (¬ A    ∧ ¬ B)
+          T       T       F     T       T T       T         F T    F F T
+          T       F       F     T       T F       T         F T    F T F
+          F       T       F     F       T T       T         T F    F F T
+          F       F       T     F       F F       T         T F    T T F
+
+  7. [(A ∧ B) ∧ C ] → B                                                    Tautology
+                  A       B    C        ((A   ∧   B) ∧       C)    →   B
+                  T       T    T          T   T   T  T       T     T   T
+                  T       T    F          T   T   T  F       F     T   T
+                  T       F    T          T   F   F  F       T     T   F
+                  T       F    F          T   F   F  F       F     T   F
+                  F       T    T          F   F   T  F       T     T   T
+                  F       T    F          F   F   T  F       F     T   T
+                  F       F    T          F   F   F  F       T     T   F
+                  F       F    F          F   F   F  F       F     T   F
+CHAPTER 15. PARTIAL TRUTH TABLES                                                41
+
+                  
+  8. ¬ (C ∨ A) ∨ B                                                    Contingent
+
+                   A       B     C    ¬    ((C   ∨   A)    ∨   B)
+                   T       T     T    F      T   T   T     T   T
+                   T       T     F    F      F   T   T     T   T
+                   T       F     T    F      T   T   T     T   F
+                   T       F     F    F      F   T   T     T   F
+                   F       T     T    F      T   T   F     T   T
+                   F       T     F    F      F   F   F     T   T
+                   F       F     T    F      T   T   F     T   F
+                   F       F     F    T      F   F   F     F   F
+                      
+  9. (A ∧ B) ∧ ¬(A ∧ B) ∧ C                                     Contradiction
+
+          A   B    C       ((A    ∧   B)    ∧    ¬   (A    ∧   B ))    ∧   C
+          T   T    T         T    T   T     F    F    T    T   T       F   T
+          T   T    F         T    T   T     F    F    T    T   T       F   F
+          T   F    T         T    F   F     F    T    T    F   F       F   T
+          T   F    F         T    F   F     F    T    T    F   F       F   F
+          F   T    T         F    F   T     F    T    F    F   T       F   T
+          F   T    F         F    F   T     F    T    F    F   T       F   F
+          F   F    T         F    F   F     F    T    F    F   F       F   T
+          F   F    F         F    F   F     F    T    F    F   F       F   F
+
+ 10. (A ∧ B)] → [(A ∧ C ) ∨ (B ∧ D)]                                  Contingent
+
+      A   B    C       D    ((A      ∧ B ))      →   ((A   ∧ C) ∨          (B    ∧ D))
+      T   T    T       T      T      T T         T     T   T T  T           T    T T
+      T   T    F       F      T      T T         F     T   F F  F           T    F F
+
+
+E. Determine whether each sentence is a tautology, a contradiction, or
+a contingent sentence. Justify your answer with a complete or partial
+truth table as appropriate.
+  1. ¬(A ∨ A)                                                     Contingent
+  2. (A → B) ∨ (B → A)                                            Tautology
+  3. [(A → B) → A] → A                                            Tautology
+  4. ¬[(A → B) ∨ (B → A)]                                       Contradiction
+  5. (A ∧ B) ∨ (A ∨ B)                                           Contingent
+CHAPTER 15. PARTIAL TRUTH TABLES                                      42
+
+  6. ¬(A ∧ B) ↔ A                                          Contingent
+  7. A → (B ∨ C )                                          Contingent
+  8. (A ∧ ¬A) → (B ∨ C )                                    Tautology
+  9. (B ∧ D) ↔ [A ↔ (A ∨ C )]                              Contingent
+ 10. ¬[(A → B) ∨ (C → D)]                                  Contingent
+
+F. Determine whether each the following pairs of sentences are logi-
+cally equivalent using complete truth tables. Justify your answer with a
+complete or partial truth table as appropriate.
+  1. A and A ∨ A
+  2. A and A ∧ A
+  3. A ∨ ¬B and A → B
+  4. (A → B) and (¬B → ¬A)
+  5. ¬(A ∧ B) and ¬A ∨ ¬B
+  6. ((U → (X ∨ X )) ∨ U ) and ¬(X ∧ (X ∧ U ))
+  7. ((C ∧ (N ↔ C )) ↔ C ) and (¬¬¬N → C )
+  8. [(A ∨ B) ∧ C ] and [A ∨ (B ∧ C )]
+  9. ((L ∧ C ) ∧ I ) and L ∨ C
+
+G. Determine whether each collection of sentences is jointly satisfiable
+or jointly unsatisfiable. Justify your answer with a complete or partial
+truth table as appropriate.
+
+  1. A → A, ¬A → ¬A, A ∧ A, A ∨ A                            Consistent
+  2. A → ¬A, ¬A → A                                        Insatisfiable
+  3. A ∨ B, A → C , B → C                                    Consistent
+  4. A ∨ B, A → C , B → C , ¬C                              Insatisfiable
+  5. B ∧ (C ∨ A), A → B, ¬(B ∨ C )                          Insatisfiable
+  6. (A ↔ B) → B, B → ¬(A ↔ B), A ∨ B                        Consistent
+  7. A ↔ (B ∨ C ), C → ¬A, A → ¬B                            Consistent
+  8. A ↔ B, ¬B ∨ ¬A, A → B                                   Consistent
+  9. A ↔ B, A → C , B → D, ¬(C ∨ D)                          Consistent
+ 10. ¬(A ∧ ¬B), B → ¬A, ¬B                                   Consistent
+
+H. Determine whether each argument is valid or invalid. Justify your
+answer with a complete or partial truth table as appropriate.
+  1. A → (A ∧ ¬A) ∴ ¬A                                             Valid
+  2. A ∨ B, A → B, B → A ∴ A ↔ B                                   Valid
+CHAPTER 15. PARTIAL TRUTH TABLES                                 43
+
+  3. A ∨ (B → A) ∴ ¬A → ¬B                                     Valid
+  4. A ∨ B, A → B, B → A ∴ A ∧ B                               Valid
+  5. (B ∧ A) → C , (C ∧ A) → B ∴ (C ∧ B) → A                 Invalid
+  6. ¬(¬A ∨ ¬B), A → ¬C ∴ A → (B → C )                       Invalid
+  7. A ∧ (B → C ), ¬C ∧ (¬B → ¬A) ∴ C ∧ ¬C                     Valid
+  8. A ∧ B, ¬A → ¬C , B → ¬D ∴ A ∨ B                           Valid
+  9. A → B ∴ (A ∧ B) ∨ (¬A ∧ ¬B)                             Invalid
+ 10. ¬A → B,¬B → C ,¬C → A ∴ ¬A → (¬B ∨ ¬C )                 Invalid
+
+I. Determine whether each argument is valid or invalid. Justify your
+answer with a complete or partial truth table as appropriate.
+
+  1. A ↔ ¬(B ↔ A) ∴ A                                Invalid
+  2. A ∨ B, B ∨ C , ¬A ∴ B ∧ C                       Invalid
+  3. A → C , E → (D ∨ B), B → ¬D ∴ (A ∨ C ) ∨ (B → (E ∧ D))
+     Invalid
+  4. A ∨ B, C → A, C → B ∴ A → (B → C )              Invalid
+  5. A → B, ¬B ∨ A ∴ A ↔ B                             Valid
+CHAPTER 17
+
+
+Basic rules for
+TFL
+A. The following two ‘proofs’ are incorrect. Explain the mistakes they
+make.
+
+ 1    (¬L ∧ A) ∨ L                          1   A ∧ (B ∧ C )
+ 2       ¬L ∧ A                             2   (B ∨ C ) → D
+ 3       ¬L            ∧E, 3                3   B                 ∧E, 1
+ 4       A             ∧E, 1                4   B ∨C              ∨I, 3
+ 5       L                                  5   D                 →E, 4, 2
+ 6       ⊥             ¬E, 5, 3
+ 7       A             X, 6
+ 8   A                 ∨E, 1, 2–4, 5–7
+
+∧E on line 4 can’t be applied to
+line 1, since it is not of the form        ∧E on line 3 should yield ‘B ∧C ’.
+A ∧ B. ‘A’ could be obtained by            ‘B’ could then be obtained by ∧E
+∧E, but from line 2.                       again.
+    ¬E on line 6 illicitly refers              The citation for line 5 is the
+to a line from a closed subproof           wrong way round: it should be
+(line 3).                                  ‘→E 2, 4’.
+
+                                      44
+CHAPTER 17. BASIC RULES FOR TFL                                      45
+
+B. The following three proofs are missing their citations (rule and line
+numbers). Add them, to turn them into bona fide proofs. Additionally,
+write down the argument that corresponds to each proof.
+
+
+ 1   P ∧S
+ 2   S →R
+ 3   P           ∧E, 1
+ 4   S           ∧E, 1
+ 5   R           →E, 2, 4
+ 6   R ∨E        ∨I, 5
+
+
+
+
+Corresponding argument:
+P ∧ S,S → R ∴ R ∨ E
+
+
+ 1   A→D
+ 2        A∧B
+ 3        A                  ∧E, 2
+ 4        D                  →E, 1, 3
+ 5        D ∨E               ∨I, 4
+ 6   (A ∧ B) → (D ∨ E)       →I, 2–5
+
+
+
+
+Corresponding argument:
+A → D ∴ (A ∧ B) → (D ∨ E)
+
+
+ 1       ¬L → ( J ∨ L)
+CHAPTER 17. BASIC RULES FOR TFL                        46
+
+
+ 2      ¬L
+ 3      J ∨L                  →E, 1, 2
+ 4              J
+ 5              J ∧ J         ∧I, 4, 4
+ 6              J             ∧E, 5
+ 7          L
+ 8          ⊥                 ¬E, 7, 2
+ 9              J             X, 8
+ 10     J                     ∨E, 3, 4–6, 7–9
+
+
+
+
+Corresponding argument:
+¬L → ( J ∨ L), ¬L ∴ J
+
+C. Give a proof for each of the following arguments:
+
+     1. J → ¬ J ∴ ¬ J
+
+ 1     J →¬J
+ 2          J
+ 3          ¬J          →E, 1, 2
+ 4          ⊥           ¬E, 2, 3
+ 5     ¬J               ¬I, 2–4
+
+
+
+     2. Q → (Q ∧ ¬Q ) ∴ ¬Q
+
+ 1     Q → (Q ∧ ¬Q )
+ 2       Q
+CHAPTER 17. BASIC RULES FOR TFL      47
+
+
+ 3       Q ∧ ¬Q           →E, 1, 2
+ 4       ¬Q               ∧E, 3
+ 5       ⊥                ¬E, 2, 4
+ 6     ¬Q                 ¬I, 2–5
+
+
+
+     3. A → (B → C ) ∴ (A ∧ B) → C
+
+ 1     A → (B → C )
+ 2       A∧B
+ 3       A                ∧E, 2
+ 4       B →C             →E, 1, 3
+ 5       B                ∧E, 2
+ 6       C                →E, 4, 5
+ 7     (A ∧ B) → C        →I, 2–6
+
+
+
+     4. K ∧ L ∴ K ↔ L
+
+ 1     K ∧L
+ 2       K
+ 3       L        ∧E, 1
+ 4       L
+ 5       K        ∧E, 1
+ 6     K ↔L       ↔I, 2–3, 4–5
+
+
+
+     5. (C ∧ D) ∨ E ∴ E ∨ D
+CHAPTER 17. BASIC RULES FOR TFL         48
+
+
+ 1     (C ∧ D) ∨ E
+ 2       C ∧D
+ 3       D            ∧E, 2
+ 4       E ∨D         ∨I, 3
+ 5       E
+ 6       E ∨D         ∨I, 5
+ 7     E ∨D           ∨E, 1, 2–4, 5–6
+
+
+
+     6. A ↔ B,B ↔ C ∴ A ↔ C
+
+ 1     A↔B
+ 2     B ↔C
+ 3       A
+ 4       B       ↔E, 1, 3
+ 5       C       ↔E, 2, 4
+ 6       C
+ 7       B       ↔E, 2, 6
+ 8       A       ↔E, 1, 7
+ 9     A ↔C      ↔I, 3–5, 6–8
+
+
+
+     7. ¬F → G ,F → H ∴ G ∨ H
+
+ 1      ¬F → G
+ 2      F →H
+ 3        ¬(G ∨ H )
+CHAPTER 17. BASIC RULES FOR TFL                  49
+
+
+ 4             F
+ 5             H       →E, 2, 4
+ 6             G ∨H    ∨I, 5
+ 7             ⊥       ¬E, 3, 6
+ 8         ¬F          ¬I, 4–7
+ 9         G           →E, 1, 8
+ 10        G ∨H        ∨I, 9
+ 11        ⊥           ¬E, 3, 10
+ 12     G ∨H           IP, 3–11
+
+
+
+     8. (Z ∧ K ) ∨ (K ∧ M ),K → D ∴ D
+
+ 1     (Z ∧ K ) ∨ (K ∧ M )
+ 2     K →D
+ 3         Z ∧K
+ 4         K                   ∧E, 3
+ 5         K ∧M
+ 6         K                   ∧E, 5
+ 7     K                       ∨E, 1, 3–4, 5–6
+ 8     D                       →E, 2, 7
+
+
+
+     9. P ∧ (Q ∨ R),P → ¬R ∴ Q ∨ E
+
+ 1      P ∧ (Q ∨ R)
+ 2      P → ¬R
+CHAPTER 17. BASIC RULES FOR TFL         50
+
+
+ 3    P              ∧E, 1
+ 4    ¬R             →E, 2, 3
+ 5    Q ∨R           ∧E, 1
+ 6        Q
+ 7        Q ∨E       ∨I, 6
+ 8        R
+ 9        ⊥          ¬E, 8, 4
+ 10       Q ∨E       X, 9
+ 11   Q ∨E           ∨E, 5, 6–7, 8–10
+
+
+
+ 10. S ↔ T ∴ S ↔ (T ∨ S )
+
+ 1    S ↔T
+ 2        S
+ 3        T          ↔E, 1, 2
+ 4        T ∨S       ∨I, 3
+ 5        T ∨S
+ 6            T
+ 7            S      ↔E, 1, 6
+ 8            S
+ 9            S ∧S   ∧I, 8, 8
+ 10           S      ∧E, 9
+ 11       S          ∨E, 5, 6–7, 8–10
+ 12   S ↔ (T ∨ S )   ↔I, 2–4, 5–11
+CHAPTER 17. BASIC RULES FOR TFL   51
+
+ 11. ¬(P → Q ) ∴ ¬Q
+
+ 1   ¬(P → Q )
+ 2       Q
+ 3           P
+ 4           Q ∧Q   ∧I, 2, 2
+ 5           Q      ∧E, 4
+ 6       P →Q       →I, 3–5
+ 7       ⊥          ¬E, 6, 1
+ 8   ¬Q             ¬I, 2–7
+
+
+
+ 12. ¬(P → Q ) ∴ P
+
+ 1   ¬(P → Q )
+ 2       ¬P
+ 3           P
+ 4           ⊥      ¬E, 3, 2
+ 5           Q      X, 4
+ 6       P →Q       →I, 3–5
+ 7       ⊥          ¬E, 6, 1
+ 8   P              IP, 2–7
+CHAPTER 19
+
+
+Additional
+rules for TFL
+A. The following proofs are missing their citations (rule and line num-
+bers). Add them wherever they are required:
+
+ 1   W → ¬B                            1   L ↔ ¬O
+ 2   A ∧W                              2   L ∨ ¬O
+ 3   B ∨ ( J ∧ K)                      3       ¬L
+ 4   W               ∧E, 2             4       ¬O      DS, 2, 3
+ 5   ¬B              →E, 1, 4          5       L       ↔E, 1, 4
+ 6    J ∧K           DS, 3, 5          6       ⊥       ¬E, 5, 3
+ 7   K               ∧E, 6             7   ¬¬L         ¬I, 3–6
+                                       8   L           DNE, 7
+
+
+
+
+                                  52
+CHAPTER 19. ADDITIONAL RULES FOR TFL           53
+
+
+ 1      Z → (C ∧ ¬N )
+ 2      ¬Z → (N ∧ ¬C )
+ 3          ¬(N ∨ C )
+ 4          ¬N ∧ ¬C            DeM, 3
+ 5          ¬N                 ∧E, 4
+ 6          ¬C                 ∧E, 4
+ 7              Z
+ 8              C ∧ ¬N         →E, 1, 7
+ 9              C              ∧E, 8
+ 10             ⊥              ¬E, 9, 6
+ 11         ¬Z                 ¬I, 7–10
+ 12         N ∧ ¬C             →E, 2, 11
+ 13         N                  ∧E, 12
+ 14         ⊥                  ¬E, 13, 5
+ 15     ¬¬(N ∨ C )             ¬I, 3–14
+ 16     N ∨C                   DNE, 15
+
+B. Give a proof for each of these arguments:
+
+     1. E ∨ F , F ∨ G , ¬F ∴ E ∧ G
+
+ 1     E ∨F
+ 2     F ∨G
+ 3     ¬F
+ 4     E            DS, 1, 3
+ 5     G            DS, 2, 3
+ 6     E ∧G         ∧I, 4, 5
+CHAPTER 19. ADDITIONAL RULES FOR TFL              54
+
+
+
+     2. M ∨ (N → M ) ∴ ¬M → ¬N
+
+ 1     M ∨ (N → M )
+ 2         ¬M
+ 3         N →M          DS, 1, 2
+ 4         ¬N            MT, 3, 2
+ 5     ¬M → ¬N           →I, 2–4
+
+
+
+     3. (M ∨ N ) ∧ (O ∨ P ), N → P , ¬P ∴ M ∧ O
+
+ 1     (M ∨ N ) ∧ (O ∨ P )
+ 2     N →P
+ 3     ¬P
+ 4     ¬N                     MT, 2, 3
+ 5     M ∨N                   ∧E, 1
+ 6     M                      DS, 5, 4
+ 7     O ∨P                   ∧E, 1
+ 8     O                      DS, 7, 3
+ 9     M ∧O                   ∧I, 6, 8
+
+
+
+     4. (X ∧ Y ) ∨ (X ∧ Z ), ¬(X ∧ D), D ∨ M ∴M
+
+ 1      (X ∧ Y ) ∨ (X ∧ Z )
+ 2      ¬(X ∧ D)
+ 3      D ∨M
+CHAPTER 19. ADDITIONAL RULES FOR TFL     55
+
+
+ 4        X ∧Y
+ 5        X            ∧E, 4
+ 6        X ∧Z
+ 7        X            ∧E, 6
+ 8    X                ∨E, 1, 4–5, 6–7
+ 9        D
+ 10       X ∧D         ∧I, 8, 9
+ 11       ⊥            ¬E, 10, 2
+ 12   ¬D               ¬I, 9–11
+ 13   M                DS, 3, 12
+CHAPTER 20
+
+
+Proof-theoretic
+concepts
+A. Show that each of the following sentences is a theorem:
+
+     1. O → O
+
+ 1       O
+ 2       O        R, 1
+ 3     O →O       →I, 1–2
+
+
+
+     2. N ∨ ¬N
+
+ 1       ¬(N ∨ ¬N )
+ 2           N
+ 3           N ∨ ¬N      ∨I, 2
+ 4           ⊥           ¬E, 1, 3
+ 5       ¬N              ¬I, 2–4
+ 6       N ∨ ¬N          ∨I, 5
+
+
+                                    56
+CHAPTER 19. ADDITIONAL RULES FOR TFL                 57
+
+
+ 7       ⊥                  ¬E, 1, 6
+ 8     N ∨ ¬N               IP, 1–7
+
+
+
+     3. J ↔ [ J ∨ (L ∧ ¬L)]
+
+ 1           J
+ 2           J ∨ (L ∧ ¬L)             ∨I, 1
+ 3           J ∨ (L ∧ ¬L)
+ 4               L ∧ ¬L
+ 5               L                    ∧E, 4
+ 6               ¬L                   ∧E, 4
+ 7               ⊥                    ¬E, 5, 6
+ 8        ¬(L ∧ ¬L)                   ¬I, 4–7
+ 9           J                        DS, 3, 8
+ 10      J ↔ [ J ∨ (L ∧ ¬L)]          ↔I, 1–2, 3–9
+
+
+
+     4. ((A → B) → A) → A
+
+ 1        (A → B) → A
+ 2               ¬A
+ 3               ¬(A → B)              MT, 1, 2
+ 4                   A
+ 5                   ⊥                 ¬E, 4, 2
+ 6                   B                 X, 5
+ 7               A→B                   →I, 4–6
+CHAPTER 19. ADDITIONAL RULES FOR TFL               58
+
+
+ 8              ⊥                 ¬E, 7, 3
+ 9          A                     IP, 1–8
+ 10     ((A → B) → A) → A         →I, 1–9
+
+
+
+
+B. Provide proofs to show each of the following:
+     1. C → (E ∧ G ), ¬C → G ⊢ G
+
+ 1      C → (E ∧ G )
+ 2      ¬C → G
+ 3          ¬G
+ 4              C
+ 5              E ∧G    →E, 1, 4
+ 6              G       ∧E, 5
+ 7              ⊥       ¬E, 3, 6
+ 8          ¬C          ¬I, 4–7
+ 9          G           →E, 2, 8
+ 10         ⊥           ¬E, 3, 9
+ 11     G               IP, 3–10
+
+
+
+     2. M ∧ (¬N → ¬M ) ⊢ (N ∧ M ) ∨ ¬M
+
+ 1     M ∧ (¬N → ¬M )
+ 2     M                   ∧E, 1
+ 3     ¬N → ¬M             ∧E, 1
+CHAPTER 19. ADDITIONAL RULES FOR TFL               59
+
+
+ 4         ¬N
+ 5         ¬M                 →E, 3, 4
+ 6         ⊥                  ¬E, 2, 5
+ 7     N                      IP, 4–6
+ 8     N ∧M                   ∧I, 7, 2
+ 9     (N ∧ M ) ∨ ¬M          ∨I, 8
+
+
+
+     3. (Z ∧ K ) ↔ (Y ∧ M ),D ∧ (D → M ) ⊢ Y → Z
+
+ 1      (Z ∧ K ) ↔ (Y ∧ M )
+ 2      D ∧ (D → M )
+ 3      D                         ∧E, 2
+ 4      D →M                      ∧E, 2
+ 5      M                         →E, 4, 3
+ 6          Y
+ 7          Y ∧M                  ∧I, 6, 5
+ 8          Z ∧K                  ↔E, 1, 7
+ 9          Z                     ∧E, 8
+ 10     Y →Z                      →I, 6–9
+
+
+
+     4. (W ∨ X ) ∨ (Y ∨ Z ),X → Y, ¬Z ⊢ W ∨ Y
+
+ 1      (W ∨ X ) ∨ (Y ∨ Z )
+ 2      X →Y
+ 3      ¬Z
+CHAPTER 19. ADDITIONAL RULES FOR TFL                                  60
+
+
+ 4          W ∨X
+ 5              W
+ 6              W ∨Y              ∨I, 5
+ 7              X
+ 8              Y                 →E, 2, 7
+ 9              W ∨Y              ∨I, 8
+ 10         W ∨Y                  ∨E, 4, 5–6, 7–9
+ 11         Y ∨Z
+ 12         Y                     DS, 11, 3
+ 13         W ∨Y                  ∨I, 12
+ 14     W ∨Y                      ∨E, 1, 4–10, 11–13
+
+
+
+
+C. Show that each of the following pairs of sentences are interderivable:
+
+     1. R ↔ E, E ↔ R
+
+        1       R↔E                           1     E ↔R
+        2           E                         2      E
+        3           R      ↔E, 1, 2           3      R     ↔E, 1, 2
+        4           R                         4      R
+        5           E      ↔E, 1, 4           5      E     ↔E, 1, 4
+        6       E ↔R       ↔I, 2–3, 4–5       6     R↔E    ↔I, 4–5, 2–3
+
+     2. G , ¬¬¬¬G
+
+        1       G
+        2           ¬¬¬G
+        3           ¬G      DNE, 2
+        4           ⊥       ¬E, 1, 3
+CHAPTER 19. ADDITIONAL RULES FOR TFL                               61
+
+
+      1   ¬¬¬¬G
+      2   ¬¬G          DNE, 1
+      3   G            DNE, 2
+
+  3. T → S , ¬S → ¬T
+
+      1   T →S                       1   ¬S → ¬T
+      2       ¬S                     2     T
+      3       ¬T          MT, 1, 2   3         ¬S
+      4   ¬S → ¬T         →I, 2–3    4         ¬T       →E, 1, 3
+                                     5         ⊥        ¬E, 2, 4
+                                     6     ¬¬S          ¬I, 3–5
+                                     7     S            DNE, 6
+                                     8   T →S           →I, 2–7
+
+  4. U → I , ¬(U ∧ ¬I )
+
+      1   U →I                       1   ¬(U ∧ ¬I )
+      2       U ∧ ¬I                 2     U
+      3       U           ∧E, 2      3         ¬I
+      4       ¬I          ∧E, 2      4         U ∧ ¬I     ∧I, 2, 3
+      5       I           →E, 1, 3   5         ⊥          ¬E, 4, 1
+      6       ⊥           ¬E, 5, 4   6     ¬¬I            ¬I, 3–5
+      7   ¬(U ∧ ¬I )      ¬I, 2–6    7     I              DNE, 6
+                                     8   U →I             →I, 2–7
+
+  5. ¬(C → D),C ∧ ¬D
+CHAPTER 19. ADDITIONAL RULES FOR TFL                            62
+
+
+        1    C ∧ ¬D                    1    ¬(C → D)
+        2    C              ∧E, 1      2        D
+        3    ¬D             ∧E, 1      3            C
+        4        C →D                  4            D   R, 2
+        5        D          →E, 4, 2   5        C →D    →I, 3–4
+        6        ⊥          ¬E, 5, 3   6        ⊥       ¬E, 5, 1
+        7    ¬(C → D)       ¬I, 4–6    7    ¬D          ¬I, 2–6
+                                       8        ¬C
+                                       9            C
+                                       10           ⊥   ¬E, 9, 8
+                                       11           D   X, 10
+                                       12       C →D    →I, 9–11
+                                       13       ⊥       ¬E, 12, 1
+                                       14   ¬¬C         ¬I, 8–13
+                                       15   C           DNE, 14
+                                       16   C ∧ ¬D      ∧I, 15, 7
+
+     6. ¬G ↔ H , ¬(G ↔ H )
+
+ 1      ¬G ↔ H
+ 2          G ↔H
+ 3           G
+ 4           H          ↔E, 2, 3
+ 5           ¬G         ↔E, 1, 4
+ 6           ⊥          ¬E, 3, 5
+ 7           ¬G
+CHAPTER 19. ADDITIONAL RULES FOR TFL   63
+
+
+ 8          H       ↔E, 1, 7
+ 9          G       ↔E, 2, 8
+ 10         ⊥       ¬E, 9, 7
+ 11     ⊥           LEM, 3–6, 7–10
+ 12   ¬(G ↔ H )     ¬I, 2–11
+
+
+
+
+ 1    ¬(G ↔ H )
+ 2      ¬G
+ 3          ¬H
+ 4              G
+ 5              ⊥    ¬E, 4, 2
+ 6              H    X, 5
+ 7              H
+ 8              ⊥    ¬E, 7, 3
+ 9              G    X, 8
+ 10         G ↔H     ↔I, 4–6, 7–9
+ 11         ⊥        ¬E, 10, 1
+ 12     H            IP, 3–11
+ 13     H
+ 14         G
+ 15             G
+ 16             H    R, 13
+ 17             H
+CHAPTER 19. ADDITIONAL RULES FOR TFL                                    64
+
+
+ 18             G       R, 14
+ 19         G ↔H        ↔I, 15–16, 17–18
+ 20         ⊥           ¬E, 19, 1
+ 21      ¬G             ¬I, 14–20
+ 22    ¬G ↔ H           ↔I, 2–12, 13–21
+
+
+
+
+D. If you know that A ⊢ B, what can you say about (A∧ C) ⊢ B? What
+about (A∨ C) ⊢ B? Explain your answers.
+If A ⊢ B, then (A∧ C) ⊢ B. After all, if A ⊢ B, then there is some proof
+with assumption A that ends with B, and no undischarged assumptions
+other than A. Now, if we start a proof with assumption (A∧ C), we can
+obtain A by ∧E. We can now copy and paste the original proof of B
+from A, adding 1 to every line number and line number citation. The
+result will be a proof of B from assumption A∧ C.
+    However, we cannot prove much from (A ∨ C). After all, it might
+be impossible to prove B from C.
+
+E. In this chapter, we claimed that it is just as hard to show that two
+sentences are not interderivable, as it is to show that a sentence is not a
+theorem. Why did we claim this? (Hint: think of a sentence that would
+be a theorem iff A and B were interderivable.)
+Consider the sentence A ↔ B. Suppose we can show that this is a
+theorem. So we can prove it, with no assumptions, in m lines, say. Then
+if we assume A and copy and paste the proof of A ↔ B (changing the
+line numbering), we will have a deduction of this shape:
+
+
+ 1        A
+ m+1      A↔ B
+ m+2      B           ↔E, m + 1, 1
+CHAPTER 19. ADDITIONAL RULES FOR TFL                                 65
+
+This will show that A ⊢ B. In exactly the same way, we can show that
+B ⊢ A. So if we can show that A ↔ B is a theorem, we can show that
+A and B are interderivable.
+   Conversely, suppose we can show that A and B are interderivable.
+Then we can prove B from the assumption of A in m lines, say, and
+prove A from the assumption of B in n lines, say. Copying and pasting
+these proofs together (changing the line numbering where appropriate),
+we obtain:
+
+ 1              A
+ m              B
+ m+1            B
+ m +n           A
+ m +n +1      A↔ B       ↔I, 1–m, m + 1–m + n
+
+
+
+
+This shows that A ↔ B is a theorem.
+    There was nothing special about Aand B in this. So what this shows
+is that the problem of showing that two sentences are interderivable is,
+essentially, the same problem as showing that a certain kind of sentence
+(a biconditional) is a theorem.
+CHAPTER 21
+
+
+Derived rules
+A. Provide proof schemes that justify the addition of the third and
+fourth De Morgan rules as derived rules.
+
+Third rule:
+
+ m       ¬A∧ ¬B
+ k       ¬A            ∧E, m
+ k +1    ¬B            ∧E, m
+ k +2          A∨ B
+ k +3              A
+ k +4              ⊥   ¬E, k + 3, k
+ k +5              B
+ k +6              ⊥   ¬E, k + 5, k + 1
+ k +7          ⊥       ∨E, k + 2, k + 3–k + 4, k + 5–k + 6
+ k +8    ¬(A∨ B)       ¬I, k + 2–k + 7
+
+
+
+
+Fourth rule:
+
+
+                                  66
+CHAPTER 21. DERIVED RULES                                             67
+
+
+ m       ¬(A∨ B)
+ k          A
+ k +1       A∨ B       ∨I, k
+ k +2       ⊥          ¬E, k + 1, m
+ k +3    ¬A            ¬I, k –k + 2
+ k +4       B
+ k +5       A∨ B       ∨I, k + 4
+ k +6       ⊥          ¬E, k + 5, m
+ k +7    ¬B            ¬I, k + 4–k + 6
+ k +8    ¬A∧ ¬B        ∧I, k + 3, k + 7
+
+
+
+
+B. The proofs you offered in response to the practice exercises of chap-
+ters 19 to 20 used derived rules. Replace the use of derived rules, in
+such proofs, with only basic rules. You will find some ‘repetition’ in
+the resulting proofs; in such cases, offer a streamlined proof using only
+basic rules. (This will give you a sense, both of the power of derived
+rules, and of how all the rules interact.)
+CHAPTER 22
+
+
+Soundness
+and
+completeness
+Practice exercises
+A. Use either a derivation or a truth table for each of the following.
+  1. Show that A → [((B ∧ C ) ∨ D) → A] is a theorem..
+  2. Show that A → (A → B) is not a theorem.
+  3. Show that the sentence A → ¬A is not a contradiction.
+  4. Show that the sentence A ↔ ¬A is a contradiction.
+  5. Show that the sentence ¬(W → ( J ∨ J )) is contingent.
+  6. Show that the sentence ¬(X ∨ (Y ∨ Z )) ∨ (X ∨ (Y ∨ Z )) is not
+     contingent.
+  7. Show that the sentence B → ¬S is equivalent to the sentence
+     ¬¬B → ¬S .
+  8. Show that the sentence ¬(X ∨O ) is not equivalent to the sentence
+     X ∧O
+  9. Show that the sentences ¬(A ∨ B), C , C → A are jointly inconsis-
+     tent.
+ 10. Show that the sentences ¬(A ∨ B), ¬B, B → A are jointly consis-
+     tent
+ 11. Show that ¬(A ∨ (B ∨ C )) ∴¬C is valid.
+
+                                  68
+CHAPTER 22. SOUNDNESS AND COMPLETENESS                                   69
+
+ 12. Show that ¬(A ∧ (B ∨ C )) ∴¬C is invalid.
+
+B. Use either a derivation or a truth table for each of the following.
+  1. Show that A → (B → A) is a theorem.
+  2. Show that ¬(((N ↔ Q ) ∨ Q ) ∨ N ) is not a theorem.
+  3. Show that Z ∨ (¬Z ↔ Z ) is contingent.
+  4. show that (L ↔ ((N → N ) → L)) ∨ H is not contingent.
+  5. Show that (A ↔ A) ∧ (B ∧ ¬B) is a contradiction.
+  6. Show that (B ↔ (C ∨ B)) is not a contradiction.
+  7. Show that ((¬X ↔ X ) ∨ X ) is equivalent to X .
+  8. Show that F ∧ (K ∧ R) is not equivalent to (F ↔ (K ↔ R)).
+  9. Show that the sentences ¬(W → W ), (W ↔ W ) ∧W , E ∨ (W →
+     ¬(E ∧ W )) are jointly inconsistent.
+ 10. Show that the sentences ¬R ∨C , (C ∧ R) → ¬R, (¬(R ∨C ) → R)
+     are jointly consistent.
+ 11. Show that ¬¬(C ↔ ¬C ), ((G ∨C ) ∨G ) ∴ ((G → C ) ∧G ) is valid.
+ 12. Show that ¬¬L, (C → ¬L) → C ) ∴ ¬C is invalid.
+CHAPTER 24
+
+
+Sentences with
+one quantifier
+A. Here are the syllogistic figures identified by Aristotle and his suc-
+cessors, along with their medieval names:
+  1. Barbara. All G are F. All H are G. So: All H are F
+     ∀x (G (x) → F (x)),∀x (H (x) → G (x)) ∴ ∀x (H (x) → F (x))
+  2. Celarent. No G are F. All H are G. So: No H are F
+     ∀x (G (x) → ¬F (x)),∀x (H (x) → G (x)) ∴ ∀x (H (x) → ¬F (x))
+  3. Ferio. No G are F. Some H is G. So: Some H is not F
+     ∀x (G (x) → ¬F (x)), ∃x (H (x) ∧ G (x)) ∴ ∃x (H (x) ∧ ¬F (x))
+  4. Darii. All G are H. Some H is G. So: Some H is F.
+     ∀x (G (x) → F (x)), ∃x (H (x) ∧ G (x)) ∴ ∃x (H (x) ∧ F (x))
+  5. Camestres. All F are G. No H are G. So: No H are F.
+     ∀x (F (x) → G (x)),∀x (H (x) → ¬G (x)) ∴ ∀x (H (x) → ¬F (x))
+  6. Cesare. No F are G. All H are G. So: No H are F.
+     ∀x (F (x) → ¬G (x)),∀x (H (x) → G (x)) ∴ ∀x (H (x) → ¬F (x))
+  7. Baroko. All F are G. Some H is not G. So: Some H is not F.
+     ∀x (F (x) → G (x)), ∃x (H (x) ∧ ¬G (x)) ∴ ∃x (H (x) ∧ ¬F (x))
+  8. Festino. No F are G. Some H are G. So: Some H is not F.
+     ∀x (F (x) → ¬G (x)), ∃x (H (x) ∧ G (x)) ∴ ∃x (H (x) ∧ ¬F (x))
+  9. Datisi. All G are F. Some G is H. So: Some H is F.
+     ∀x (G (x) → F (x)), ∃x (G (x) ∧ H (x)) ∴ ∃x (H (x) ∧ F (x))
+ 10. Disamis. Some G is F. All G are H. So: Some H is F.
+     ∃x (G (x) ∧ F (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧ F (x))
+ 11. Ferison. No G are F. Some G is H. So: Some H is not F.
+
+                                  70
+CHAPTER 24. SENTENCES WITH ONE QUANTIFIER                        71
+
+     ∀x (G (x) → ¬F (x)), ∃x (G (x) ∧ H (x)) ∴ ∃x (H (x) ∧ ¬F (x))
+ 12. Bokardo. Some G is not F. All G are H. So: Some H is not F.
+     ∃x (G (x) ∧ ¬F (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧ ¬F (x))
+ 13. Camenes. All F are G. No G are H So: No H is F.
+     ∀x (F (x) → G (x)),∀x (G (x) → ¬H (x)) ∴ ∀x (H (x) → ¬F (x))
+ 14. Dimaris. Some F is G. All G are H. So: Some H is F.
+     ∃x (F (x) ∧ G (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧ F (x))
+ 15. Fresison. No F are G. Some G is H. So: Some H is not F.
+     ∀x (F (x) → ¬G (x)), ∃x (G (x) ∧ H (x)) ∴ ∃(H (x) ∧ ¬F (x))
+
+Symbolize each argument in FOL.
+
+B. Using the following symbolization key:
+
+ domain: people
+   K (x):      x knows the combination to the safe
+   S (x):      x is a spy
+   V (x):      x is a vegetarian
+       h: Hofthor
+       i : Ingmar
+
+symbolize the following sentences in FOL:
+  1. Neither Hofthor nor Ingmar is a vegetarian.
+     ¬V (h) ∧ ¬V (i )
+  2. No spy knows the combination to the safe.
+     ∀x (S (x) → ¬K (x))
+  3. No one knows the combination to the safe unless Ingmar does.
+     ∀x¬K (x) ∨ K (i )
+  4. Hofthor is a spy, but no vegetarian is a spy.
+     S (h) ∧ ∀x (V (x) → ¬S (x))
+C. Using this symbolization key:
+
+ domain: all animals
+   A(x):        x is an alligator
+   M (x):       x is a monkey
+   R (x):       x is a reptile
+   Z (x):       x lives at the zoo
+       a: Amos
+       b: Bouncer
+       c : Cleo
+CHAPTER 24. SENTENCES WITH ONE QUANTIFIER                             72
+
+symbolize each of the following sentences in FOL:
+
+  1. Amos, Bouncer, and Cleo all live at the zoo.
+     Z (a) ∧ Z (b) ∧ Z (c )
+  2. Bouncer is a reptile, but not an alligator.
+     R (b) ∧ ¬A(b)
+  3. Some reptile lives at the zoo.
+     ∃x (R (x) ∧ Z (x))
+  4. Every alligator is a reptile.
+     ∀x (A(x) → R (x))
+  5. Any animal that lives at the zoo is either a monkey or an alligator.
+     ∀x (Z (x) → (M (x) ∨ A(x)))
+  6. There are reptiles which are not alligators.
+     ∃x (R (x) ∧ ¬A(x))
+  7. If any animal is an reptile, then Amos is.
+     ∃x R (x) → R (a)
+  8. If any animal is an alligator, then it is a reptile.
+     ∀x (A(x) → R (x))
+
+D. For each argument, write a symbolization key and symbolize the
+argument in FOL.
+
+  1. Willard is a logician. All logicians wear funny hats. So Willard
+     wears a funny hat
+      domain: people
+        L(x):         x is a logician
+        H (x):        x wears a funny hat
+            i : Willard
+     L(i ),∀x (L(x) → H (x)) ∴ H (i )
+  2. Nothing on my desk escapes my attention. There is a computer
+     on my desk. As such, there is a computer that does not escape
+     my attention.
+      domain: physical things
+        D (x):      x is on my desk
+        E (x):      x escapes my attention
+        C (x):      x is a computer
+     ∀x (D (x) → ¬E (x)), ∃x (D (x) ∧ C (x)) ∴ ∃x (C (x) ∧ ¬E (x))
+  3. All my dreams are black and white. Old TV shows are in black
+     and white. Therefore, some of my dreams are old TV shows.
+      domain: episodes (psychological and televised)
+CHAPTER 24. SENTENCES WITH ONE QUANTIFIER                          73
+
+        D (x):       x is one of my dreams
+        B (x):       x is in black and white
+        O (x):       x is an old TV show
+     ∀x (D (x) → B (x)),∀x (O (x) → B (x)) ∴ ∃x (D (x) ∧ O (x)).
+     Comment: generic statements are tricky to deal with. Does the
+     second sentence mean that all old TV shows are in black and
+     white; or that most of them are; or that most of the things which
+     are in black and white are old TV shows? I have gone with the
+     former, but it is not clear that FOL deals with these well.
+  4. Neither Holmes nor Watson has been to Australia. A person
+     could see a kangaroo only if they had been to Australia or to
+     a zoo. Although Watson has not seen a kangaroo, Holmes has.
+     Therefore, Holmes has been to a zoo.
+      domain: people
+        A(x):       x has been to Australia
+        K (x):      x has seen a kangaroo
+        Z (x):      x has been to a zoo
+            h: Holmes
+            a: Watson
+     ¬A(h) ∧ ¬A(a),∀x (K (x) → (A(x) ∨ Z (x))), ¬K (a) ∧ K (h) ∴ Z (h)
+  5. No one expects the Spanish Inquisition. No one knows the trou-
+     bles I’ve seen. Therefore, anyone who expects the Spanish Inqui-
+     sition knows the troubles I’ve seen.
+      domain: people
+        S (x):     x expects the Spanish Inquisition
+        T (x):     x knows the troubles I’ve seen
+     ∀x¬S (x),∀x¬T (x) ∴ ∀x (S (x) → T (x))
+  6. All babies are illogical. Nobody who is illogical can manage a
+     crocodile. Berthold is a baby. Therefore, Berthold is unable to
+     manage a crocodile.
+      domain: people
+        B (x):      x is a baby
+        I (x):      x is illogical
+        C (x):      x can manage a crocodile
+            b: Berthold
+    ∀x (B (x) → I (x)),∀x (I (x) → ¬C (x)),B (b) ∴ ¬C (b)
+CHAPTER 25
+
+
+Multiple
+generality
+A. Using this symbolization key:
+
+ domain: all animals
+   A(x):         x is an alligator
+   M (x):        x is a monkey
+   R (x):        x is a reptile
+   Z (x):        x lives at the zoo
+  L(x, y):       x loves        y
+        a: Amos
+        b: Bouncer
+        c : Cleo
+
+symbolize each of the following sentences in FOL:
+
+  1. If Cleo loves Bouncer, then Bouncer is a monkey.
+     L(c ,b) → M (b)
+  2. If both Bouncer and Cleo are alligators, then Amos loves them
+     both.
+     (A(b) ∧ A(c )) → (L(a,b) ∧ L(a,c ))
+  3. Cleo loves a reptile.
+     ∃x (R (x) ∧ L(c ,x))
+     Comment: this English expression is ambiguous; in some con-
+     texts, it can be read as a generic, along the lines of ‘Cleo loves
+     reptiles’. (Compare ‘I do love a good pint’.)
+
+
+                                      74
+CHAPTER 25. MULTIPLE GENERALITY                                       75
+
+  4. Bouncer loves all the monkeys that live at the zoo.
+     ∀x ((M (x) ∧ Z (x)) → L(b,x))
+  5. All the monkeys that Amos loves love him back.
+     ∀x ((M (x) ∧ L(a,x)) → L(x,a))
+  6. Every monkey that Cleo loves is also loved by Amos.
+     ∀x ((M (x) ∧ L(c ,x)) → L(a,x))
+  7. There is a monkey that loves Bouncer, but sadly Bouncer does
+     not reciprocate this love.
+     ∃x (M (x) ∧ L(x,b) ∧ ¬L(b,x))
+
+B. Using the following symbolization key:
+
+ domain: all animals
+   D (x):         x is a dog
+   S (x):         x likes samurai movies
+  L(x, y):        x is larger than     y
+        r : Rave
+        h: Shane
+        d : Daisy
+
+symbolize the following sentences in FOL:
+  1. Rave is a dog who likes samurai movies.
+     D (r ) ∧ S (r )
+  2. Rave, Shane, and Daisy are all dogs.
+     D (r ) ∧ D (h) ∧ D (d )
+  3. Shane is larger than Rave, and Daisy is larger than Shane.
+     L(h,r ) ∧ L(d ,h)
+  4. All dogs like samurai movies.
+     ∀x (D (x) → S (x))
+  5. Only dogs like samurai movies.
+     ∀x (S (x) → D (x))
+     Comment: the FOL sentence just written does not require that
+     anyone likes samurai movies. The English sentence might suggest
+     that at least some dogs do like samurai movies?
+  6. There is a dog that is larger than Shane.
+     ∃x (D (x) ∧ L(x,h))
+  7. If there is a dog larger than Daisy, then there is a dog larger than
+     Shane.
+     ∃x (D (x) ∧ L(x,d )) → ∃x (D (x) ∧ L(x,h))
+  8. No animal that likes samurai movies is larger than Shane.
+     ∀x (S (x) → ¬L(x,h))
+CHAPTER 25. MULTIPLE GENERALITY                                      76
+
+  9. No dog is larger than Daisy.
+     ∀x (D (x) → ¬L(x,d ))
+ 10. Any animal that dislikes samurai movies is larger than Rave.
+     ∀x (¬S (x) → L(x,r ))
+     Comment: this is very poor, though! For ‘dislikes’ does not mean
+     the same as ‘does not like’.
+ 11. There is an animal that is between Rave and Shane in size.
+     ∃x ((L(r,x) ∧ L(x,h)) ∨ (L(h,x) ∧ L(x,r )))
+ 12. There is no dog  that is between Rave and Shane in size.
+                                                            
+     ∀x D (x) → ¬ (L(b,x) ∧ L(x,h)) ∨ (L(h,x) ∧ L(x,r ))
+ 13. No dog is larger than itself.
+     ∀x (D (x) → ¬L(x,x))
+ 14. Every dog is larger than some dog.
+     ∀x (D (x) → ∃y (D (y) ∧ L(x, y)))
+     Comment: the English sentence is potentially ambiguous here.
+     I have resolved the ambiguity by assuming it should be para-
+     phrased by ‘for every dog, there is a dog smaller than it’.
+ 15. There is an animal that is smaller than every dog.
+     ∃x∀y (D (y) → L(y,x))
+ 16. If there is an animal that is larger than any dog, then that animal
+     does not like samurai movies.
+     ∀x (∀y (D (y) → L(x, y)) → ¬S (x))
+     Comment: I have assumed that ‘larger than any dog’ here means
+     ‘larger than every dog’.
+C. Using the symbolization key given, translate each English-language
+sentence into FOL.
+ domain: candies
+    C (x):       x has chocolate in it
+   M (x):        x has marzipan in it
+    S (x):       x has sugar in it
+    T (x): Boris has tried        x
+  B (x, y):      x is better than      y
+
+  1. Boris has never tried any candy.
+  2. Marzipan is always made with sugar.
+  3. Some candy is sugar-free.
+  4. The very best candy is chocolate.
+  5. No candy is better than itself.
+  6. Boris has never tried sugar-free chocolate.
+  7. Boris has tried marzipan and chocolate, but never together.
+CHAPTER 25. MULTIPLE GENERALITY                                       77
+
+  8. Any candy with chocolate is better than any candy without it.
+  9. Any candy with chocolate and marzipan is better than any candy
+     that lacks both.
+
+D. Using the following symbolization key:
+ domain: people and dishes at a potluck
+   R (x):         x has run out
+   T (x):         x is on the table
+   F (x):         x is food
+   P (x):         x is a person
+  L(x, y):        x likes       y
+        e : Eli
+        f : Francesca
+        g : the guacamole
+symbolize the following English sentences in FOL:
+  1. All the food is on the table.
+     ∀x (F (x) → T (x))
+  2. If the guacamole has not run out, then it is on the table.
+     ¬R (g ) → T (g )
+  3. Everyone likes the guacamole.
+     ∀x (P (x) → L(x, g ))
+  4. If anyone likes the guacamole, then Eli does.
+     ∃x (P (x) ∧ L(x, g )) → L(e , g )
+  5. Francesca
+                only likes the dishes
+                                      that have run out.
+     ∀x (L( f ,x) ∧ F (x)) → R (x)
+  6. Francesca
+                likes no one, and no one likes Francesca.
+     ∀x P (x) → (¬L( f ,x) ∧ ¬L(x, f ))
+  7. Eli likes anyone who likes the guacamole.
+     ∀x ((P (x) ∧ L(x, g )) → L(e ,x))
+  8. Elilikes anyone who likes the people that he likes. 
+     ∀x P (x) ∧ ∀y [(P (y) ∧ L(e , y)) → L(x, y)] → L(e ,x)
+  9. If there is a person on the table already, then all of the food must
+     have run out.
+     ∃x (P (x) ∧ T (x)) → ∀x (F (x) → R (x))
+E. Using the following symbolization key:
+ domain: people
+   D (x):     x dances ballet
+   F (x):     x is female
+CHAPTER 25. MULTIPLE GENERALITY                                     78
+
+  M (x):         x is male
+ C (x, y):       x is a child of     y
+ S (x, y):       x is a sibling of       y
+        e : Elmer
+        j : Jane
+        p: Patrick
+
+symbolize the following sentences in FOL:
+  1. All of Patrick’s children are ballet dancers.
+     ∀x (C (x, p) → D (x))
+  2. Jane is Patrick’s daughter.
+     C ( j, p) ∧ F ( j )
+  3. Patrick has a daughter.
+     ∃x (C (x, p) ∧ F (x))
+  4. Jane is an only child.
+     ¬∃xS (x, j )
+  5. All of Patrick’s sons dance ballet.
+                                        
+     ∀x (C (x, p) ∧ M (x)) → D (x)
+  6. Patrick has no sons.
+     ¬∃x (C (x, p) ∧ M (x))
+  7. Jane is Elmer’s niece.
+     ∃x (S (x,e ) ∧ C ( j,x) ∧ F ( j ))
+  8. Patrick is Elmer’s brother.
+     S (p,e ) ∧ M (p)
+  9. Patrick’s brothers have no children.
+        
+     ∀x (S (p,x) ∧ M (x)) → ¬∃y C (y,x)
+ 10. Jane is an aunt.
+     F ( j ) ∧ ∃x (S (x, j ) ∧ ∃yC (y,x))
+ 11. Everyone
+                who dances ballet has a brother
+                                               who also dances ballet.
+     ∀x D (x) → ∃y (M (y) ∧ S (y,x) ∧ D (y))
+ 12. Every woman who dances ballet is the child of someone who
+     dances
+              ballet.                          
+     ∀x (F (x) ∧ D (x)) → ∃y (C (x, y) ∧ D (y))
+CHAPTER 26
+
+
+Identity
+A. Consider the sentence,
+ 19. Every officer except Pavel owes money to Hikaru.
+Symbolize this sentence, using ‘F (x)’ for ‘     x is an officer’. Are you
+confident that your symbolization is true if, and only if, sentence 19 is
+true? What happens if every officer owes money to Hikaru, Pavel does
+not, but Pavel isn’t an officer? Most people, including most linguists
+thinking about ‘except’, read sentence 19 as entailing all three of the
+following:
+ 20. Every officer who is not Pavel owes money to Hikaru.
+ 21. Pavel does not owe money to Hikaru.
+ 22. Pavel is an officer.
+So it can be symbolized as ‘∀x ((F (x) ∧ ¬x = p) → O (x,h)) ∧ ¬O (p,h) ∧
+F (p)’.
+B. Explain why:
+   1. ‘∃x∀y (A(y) ↔ x = y)’ is a good symbolization of ‘there is exactly
+      one apple’.
+      We might naturally read this in English thus:
+         ⊲ There is something, x, such that, if you choose any object at
+           all, if you chose an apple then you chose x itself, and if you
+           chose x itself then you chose an apple.
+      The x in question must therefore be the one and only thing which
+      is an apple.
+                                                
+   2. ‘∃x∃y ¬x = y ∧ ∀z (A(z ) ↔ (x = z ∨ y = z ) ’ is a good symboliza-
+      tion of ‘there are exactly two apples’.
+
+                                   79
+CHAPTER 26. IDENTITY                                              80
+
+    Similarly to the above, we might naturally read this in English
+    thus:
+       ⊲ There are two distinct things, x and y, such that if you
+         choose any object at all, if you chose an apple then you
+         either chose x or y, and if you chose either x or y then you
+         chose an apple.
+    The x and y in question must therefore be the only things which
+    are apples, and since they are distinct, there are two of them.
+CHAPTER 27
+
+
+Sentences of
+FOL
+A. Identify which variables are bound and which are free. We under-
+line the bound variables, and overline the free variables.
+  1. ∃x L(x, y) ∧ ∀y L(y,x)
+  2. ∀x A(x) ∧ B (x)
+  3. ∀x (A(x) ∧ B (x)) ∧ ∀y (C (x) ∧ D (y))
+  4. ∀x∃y [R (x, y) → ( J (z ) ∧ K (x))] ∨ R (y,x)
+  5. ∀x 1 (M (x 2 ) ↔ L(x 2 ,x 1 )) ∧ ∃x 2 L(x 3 ,x 2 )
+
+
+
+
+                                       81
+CHAPTER 28
+
+
+Definite
+descriptions
+A. Using the following symbolization key:
+
+ domain: people
+   K (x):       x knows the combination to the safe
+   S (x):       x is a spy
+   V (x):       x is a vegetarian
+ T (x, y):      x trusts       y
+        h: Hofthor
+        i : Ingmar
+
+symbolize the following sentences in FOL:
+
+  1. Hofthor trusts a vegetarian.
+     ∃x (V (x) ∧ T (h,x))
+  2. Everyone
+               who trusts Ingmar trusts  a vegetarian.
+     ∀x T (x,i ) → ∃y (T (x, y) ∧ V (y))
+  3. Everyone who trusts Ingmar trusts someone who trusts a vegetar-
+     ian.                                               
+     ∀x T (x,i ) → ∃y T (x, y) ∧ ∃z (T (y, z ) ∧ V (z ))
+  4. Only Ingmar knows the combination to the safe.
+     ∀x (K (x) → x = i )
+     Comment: does the English claim entail that Ingmar does know
+     the combination to the safe? If so, then we should formalize this
+     with a ‘↔’.
+
+
+                                 82
+CHAPTER 28. DEFINITE DESCRIPTIONS                                       83
+
+  5. Ingmar trusts Hofthor, but no one else.
+     ∀x (T (i ,x) ↔ x = h)
+  6. The person who knows the combination  to the safe is a vegetarian.
+     ∃x K (x) ∧ ∀y (K (y) → x = y) ∧ V (x)
+  7. The person who knows the combination   to the safe is not a spy.
+     ∃x K (x) ∧ ∀y (K (y) → x = y) ∧ ¬S (x)
+     Comment: the scope of negation is potentially ambiguous here;
+     I have read it as inner negation.
+
+B. Using the following symbolization key:
+
+ domain: cards in a standard deck
+   B (x):      x is black
+   C (x):      x is a club
+   D (x):      x is a deuce
+    J (x):     x is a jack
+   M (x):      x is a man with an axe
+   O (x):      x is one-eyed
+  W (x):       x is wild
+
+symbolize each sentence in FOL:
+  1. All clubs are black cards.
+     ∀x (C (x) → B (x))
+  2. There are no wild cards.
+     ¬∃x W (x)
+  3. There are at least two clubs.
+     ∃x∃y (¬x = y ∧ C (x) ∧ C (y))
+  4. There is more than one one-eyed jack.
+     ∃x∃y (¬x = y ∧ J (x) ∧ O (x) ∧ J (y) ∧ O (y))
+  5. There are
+              at most two one-eyed jacks.
+     ∀x∀y∀z ( J (x) ∧O (x) ∧ J (y) ∧O (y) ∧ J (z ) ∧O (z )) → (x = y ∨ x =
+                
+     z ∨ y = z)
+  6. There are two black jacks.
+     ∃x∃y (¬x = y ∧ B (x) ∧ J (x) ∧ B (y) ∧ J (y))
+     Comment: I am reading this as ‘there are at least two. . . ’. If the
+     suggestion was that there are exactly two, then a different FOL
+     sentence would be required, namely:
+     ∃x∃y ¬x = y ∧ B (x) ∧ J (x) ∧ B (y) ∧ J (y) ∧ ∀z [(B (z ) ∧ J (z )) →
+     (x = z ∨ y = z )]
+  7. There are four deuces.
+CHAPTER 28. DEFINITE DESCRIPTIONS                                       84
+
+     ∃w∃x∃y∃z (¬w = x ∧ ¬w = y ∧ ¬w = z ∧ ¬x = y ∧ ¬x = z ∧ ¬y =
+     z ∧ D (w) ∧ D (x) ∧ D (y) ∧ D (z ))
+     Comment: I am reading this as ‘there are at least four. . . ’. If
+     the suggestion is that there are exactly four, then we should offer
+     instead:
+     ∃w∃x∃y∃z ¬w = x ∧ ¬w = y ∧ ¬w = z ∧ ¬x = y ∧ ¬x = z ∧ ¬y =
+     z ∧ D (w) ∧D (x) ∧ D (y) ∧ D (z ) ∧ ∀v [D (v ) → (v = w ∨ v = x ∨ v =
+     y ∨ v = z )]
+  8. The  deuce of clubs is a black card.                    
+     ∃x D (x) ∧ C (x) ∧ ∀y (D (y) ∧ C (y)) → x = y ∧ B (x)
+  9. One-eyed
+                jacks and the man with the
+                                            axe are wild.
+     ∀x ( J (x) ∧ O (x)) → W (x) ∧ ∃x M (x) ∧ ∀y (M (y) → x = y) ∧
+            
+     W (x)
+ 10. If the deuce of clubs is wild, then there is exactly one
+                                                             wild card.
+                                                                      
+     ∃x D (x) ∧ C (x) ∧ ∀y (D (y) ∧ C (y)) → x = y ∧ W (x) →
+     ∃x W (x) ∧ ∀y (W (y) → x = y)
+     Comment: if there is not exactly one deuce of clubs, then the
+     above sentence is true. Maybe that’s the wrong verdict. Perhaps
+     the sentence should definitely be taken to imply that there is one
+     and only one deuce of clubs, and then express a conditional about
+     wildness. If so, then we might symbolize it thus:         
+     ∃x D (x) ∧ C (x) ∧ ∀y (D (y) ∧ C (y)) → x = y ∧ W (x) →
+                         
+     ∀y (W (y) → x = y)
+ 11. The  man with the axe is not a jack.       
+     ∃x M (x) ∧ ∀y (M (y) → x = y) ∧ ¬ J (x)
+ 12. The deuce of clubs is not the man with the axe.
+     ∃x∃y D (x) ∧ C (x) ∧ ∀z [(D (z ) ∧ C (z )) → x = z ] ∧ M (y) ∧
+     ∀z (M (z ) → y = z ) ∧ ¬x = y
+
+
+C. Using the following symbolization key:
+
+ domain: animals in the world
+   B (x):     x is in Farmer Brown’s field
+   H (x):     x is a horse
+   P (x):     x is a Pegasus
+  W (x):      x has wings
+
+symbolize the following sentences in FOL:
+
+  1. There are at least three horses in the world.
+     ∃x∃y∃z (¬x = y ∧ ¬x = z ∧ ¬y = z ∧ H (x) ∧ H (y) ∧ H (z ))
+CHAPTER 28. DEFINITE DESCRIPTIONS                                      85
+
+  2. There are at least three animals in the world.
+     ∃x∃y∃z (¬x = y ∧ ¬x = z ∧ ¬y = z )
+  3. There is more than one horse in Farmer Brown’s field.
+     ∃x∃y (¬x = y ∧ H (x) ∧ H (y) ∧ B (x) ∧ B (y))
+  4. There are three horses in Farmer Brown’s field.
+     ∃x∃y∃z (¬x = y ∧ ¬x = z ∧ ¬y = z ∧ H (x) ∧ H (y) ∧ H (z ) ∧ B (x) ∧
+     B (y) ∧ B (z ))
+     Comment: I have read this as ‘there are at least three. . . ’. If the
+     suggestion was that there are exactly three, then a different FOL
+     sentence would be required.
+  5. There is a single winged creature in Farmer Brown’s field; any
+     other
+         creatures in the field must be wingless. 
+     ∃x W (x) ∧ B (x) ∧ ∀y (W (y) ∧ B (y)) → x = y)
+  6. The Pegasus is a winged horse.               
+     ∃x P (x) ∧ ∀y (P (y) → x = y) ∧ W (x) ∧ H (x)
+  7. The animal in Farmer Brown’s field is
+                                           not a horse.
+     ∃x Bx ∧ ∀y (B (y) → x = y) ∧ ¬H (x)
+     Comment: the scope of negation might be ambiguous here; I have
+     read it as inner negation.
+  8. The horse in Farmer Brown’s field does not have
+                                                     wings. 
+     ∃x H (x) ∧ B (x) ∧ ∀y (H (y) ∧ B (y)) → x = y ∧ ¬W (x)
+     Comment: the scope of negation might be ambiguous here; I have
+     read it as inner negation.
+
+D. In this chapter, we symbolized ‘Nick is the traitor’ by ‘∃x (T (x) ∧
+∀y (T (y) → x = y) ∧ x = n)’. Explain why these would be equally good
+symbolisations:
+
+   ⊲ T (n) ∧ ∀y (T (y) → n = y)
+     This sentence requires that Nick is a traitor, and that Nick alone
+     is a traitor. Otherwise put, there is one and only one traitor,
+     namely, Nick. Otherwise put: Nick is the traitor.
+   ⊲ ∀y (T (y) ↔ y = n)
+     This sentence can be understood thus: Take anything you like;
+     now, if you chose a traitor, you chose Nick, and if you chose
+     Nick, you chose a traitor. So there is one and only one traitor,
+     namely, Nick, as required.
+CHAPTER 29
+
+
+Ambiguity
+Practice exercises
+A. Each of the following sentences is ambiguous. Provide a symboliza-
+tion key for each, and symbolize all readings.
+  1. No one likes a quitter.
+      domain: people
+        Q (x):     x is a quitter
+       L(x, y):    x likes        y
+     ∀x (Q (x) → ∀y ¬L(y,x)) (all quitters are disliked by everyone)
+     ∃x (Q (x) ∧ ∀y ¬L(y,x)) (A specific quitter is disliked by everyone)
+  2. CSI found only red hair at the scene.
+      domain: items of evidence
+         R (x):       x is red
+        H (x):        x is hair
+       F (x, y):      x found         y (at the scene)
+              c : CSI
+     ∀x (F (c ,x) → (R (x) ∧ H (x))) (only hair was found, and it’s all
+     red)
+     ∀x ((F (c ,x) ∧ H (x)) → R (x)) (only red hair was found, but pos-
+     sibly other things that aren’t hair)
+  3. Smith’s murderer hasn’t been arrested.
+      domain: people
+        A(x):       x has been arrested
+      M (x, y):     x murdered        y
+            m: Smith
+
+                                  86
+CHAPTER 29. AMBIGUITY                                             87
+
+    ∃x (∀y (M (y,m) ↔ y = x) ∧ ¬A(x)) (Smith’s murderer has: not
+    been arrested)
+    ¬∃x (∀y (M (y,m) ↔ y = x) ∧ A(x)) (It’s not the case that Smith’s
+    murderer has been arrested; in fact there may not be a “Smith’s
+    murderer”.)
+CHAPTER 31
+
+
+Truth in FOL
+A. Consider the following interpretation:
+   ⊲ The domain comprises only Corwin and Benedict
+   ⊲ ‘A(x)’ is to be true of both Corwin and Benedict
+   ⊲ ‘B (x)’ is to be true of Benedict only
+   ⊲ ‘N (x)’ is to be true of no one
+   ⊲ ‘c ’ is to refer to Corwin
+
+Determine whether each of the following sentences is true or false in
+that interpretation:
+
+  1. B (c )                                                     False
+  2. A(c ) ↔ ¬N (c )                                            True
+  3. N (c ) → (A(c ) ∨ B (c ))                                  True
+  4. ∀x A(x)                                                    True
+  5. ∀x¬B (x)                                                   False
+  6. ∃x (A(x) ∧ B (x))                                          True
+  7. ∃x (A(x) → N (x))                                          False
+  8. ∀x (N (x) ∨ ¬N (x))                                        True
+  9. ∃x B (x) → ∀x A(x)                                         True
+
+B. Consider the following interpretation:
+
+   ⊲ The domain comprises only Lemmy, Courtney and Eddy
+   ⊲ ‘G (x)’ is to be true of Lemmy, Courtney and Eddy.
+   ⊲ ‘H (x)’ is to be true of and only of Courtney
+   ⊲ ‘M (x)’ is to be true of and only of Lemmy and Eddy
+   ⊲ ‘c ’ is to refer to Courtney
+   ⊲ ‘e ’ is to refer to Eddy
+
+                                 88
+CHAPTER 31. TRUTH IN FOL                                          89
+
+Determine whether each of the following sentences is true or false in
+that interpretation:
+  1. H (c )                                                     True
+  2. H (e )                                                     False
+  3. M (c ) ∨ M (e )                                            True
+  4. G (c ) ∨ ¬G (c )                                           True
+  5. M (c ) → G (c )                                            True
+  6. ∃x H (x)                                                   True
+  7. ∀x H (x)                                                   False
+  8. ∃x¬M (x)                                                   True
+  9. ∃x (H (x) ∧ G (x))                                         True
+ 10. ∃x (M (x) ∧ G (x))                                         True
+ 11. ∀x (H (x) ∨ M (x))                                         True
+ 12. ∃x H (x) ∧ ∃x M (x)                                        True
+ 13. ∀x (H (x) ↔ ¬M (x))                                        True
+ 14. ∃x G (x) ∧ ∃x¬G (x)                                        False
+ 15. ∀x∃y (G (x) ∧ H (y))                                       True
+C. Following the diagram conventions introduced at the end of §23,
+consider the following interpretation:
+
+                      1              2
+
+
+
+
+                      3              4             5
+
+Determine whether each of the following sentences is true or false in
+that interpretation:
+  1. ∃x R (x,x)                                                 True
+  2. ∀x R (x,x)                                                 False
+  3. ∃x∀y R (x, y)                                              True
+  4. ∃x∀y R (y,x)                                               False
+  5. ∀x∀y∀z ((R (x, y) ∧ R (y, z )) → R (x, z ))                False
+  6. ∀x∀y∀z ((R (x, y) ∧ R (x, z )) → R (y, z ))                False
+  7. ∃x∀y¬R (x, y)                                              True
+  8. ∀x (∃y R (x, y) → ∃y R (y,x))                              True
+  9. ∃x∃y (¬x = y ∧ R (x, y) ∧ R (y,x))                         True
+ 10. ∃x∀y (R (x, y) ↔ x = y)                                    True
+CHAPTER 31. TRUTH IN FOL                                   90
+
+ 11. ∃x∀y (R (y,x) ↔ x = y)                              False
+ 12. ∃x∃y (¬x = y ∧ R (x, y) ∧ ∀z (R (z ,x) ↔ y = z ))   True
+CHAPTER 32
+
+
+Semantic
+concepts
+A. Given the following interpretation:
+
+ domain: people
+   W (x):         x is a woman (or girl)
+   M (x):         x is a man (or boy)
+ Y (x, y):        x is younger than            y
+  O (x, y):       x is an offspring of             y
+         d : Dana
+         a: Alex
+
+express the following relations:
+
+   1.         x is older than         y                                   Y (y,x)
+   2.         x is      y ’s mother                              O (y,x) ∧ W (x)
+   3.         x and         y are siblings (note that you can’t be your own
+        sibling)                              ∃z (O (x, z ) ∧ O (y, z )) ∧ ¬x = y
+   4.         x is      y ’s brother ∃z (O (x, z ) ∧ O (y, z )) ∧ ¬x = y ∧ M (x)
+
+B. Using the symbolization key from the previous exercise, symbolize
+the following sentences:
+
+   1. Alex and Dana are sisters.           ∃z (O (a, z ) ∧ O (d , z )) ∧ ¬a =
+      d ∧ W (a) ∧ W (d )
+   2. Fathers are older than their children. ∀x∀y ((O (x, y) ∧ M (y)) →
+      Y (x, y))
+
+                                          91
+CHAPTER 32. SEMANTIC CONCEPTS                                   92
+
+  3. Alex’s parents are the same age.   ∀x∀y ((O (x,a) ∧ O (y,a)) →
+     ¬Y (x, y))
+CHAPTER 33
+
+
+Using Inter-
+pretations
+A. Show that each of the following is neither a validity nor a contra-
+diction:
+  1. D (a) ∧ D (b)
+     The sentence is true in this model:
+       domain: Stan
+         D (x): Stan
+             a: Stan
+             b: Stan
+     And it is false in this model:
+       domain: Stan
+         D (x):
+             a: Stan
+             b: Stan
+  2. ∃x T (x,h)
+     The sentence is true in this model:
+       domain: Stan
+       T (x, y): ⟨Stan, Stan⟩
+              h: Stan
+     And it is false in this model:
+       domain: Stan
+
+
+                                  93
+CHAPTER 33. USING INTERPRETATIONS                                   94
+
+       T (x, y):
+              h: Stan
+  3. P (m) ∧ ¬∀x P (x)
+     The sentence is true in this model:
+       domain: Stan, Ollie
+         P (x): Stan
+            m: Stan
+     And it is false in this model:
+       domain: Stan
+         P (x):
+            m: Stan
+  4. ∀z J (z ) ↔ ∃y J (y)
+  5. ∀x (W (x,m,n) ∨ ∃y L(x, y))
+  6. ∃x (G (x) → ∀y M (y))
+  7. ∃x (x = h ∧ x = i )
+B. Show that the following pairs of sentences are not logically equiva-
+lent.
+  1. J (a), K (a)
+     Making the first sentence true and the second false:
+       domain: 0
+         J (x): 0
+         K (x):
+             a: 0
+  2. ∃x J (x), J (m)
+     Making the first sentence true and the second false:
+       domain: 0, 1
+         J (x): 0
+            m: 1
+  3. ∀x R (x,x), ∃x R (x,x)
+     Making the first sentence false and the second true:
+       domain: 0, 1
+        R (x, y): ⟨0,0⟩
+  4. ∃x P (x) → Q (c ), ∃x (P (x) → Q (c ))
+     Making the first sentence false and the second true:
+       domain: 0, 1
+         P (x): 0
+CHAPTER 33. USING INTERPRETATIONS                               95
+
+          Q (x):
+              c: 0
+   5. ∀x (P (x) → ¬Q (x)), ∃x (P (x) ∧ ¬Q (x))
+      Making the first sentence true and the second false:
+       domain: 0
+         P (x):
+         Q (x):
+   6. ∃x (P (x) ∧ Q (x)), ∃x (P (x) → Q (x))
+      Making the first sentence false and the second true:
+       domain: 0
+         P (x):
+         Q (x): 0
+   7. ∀x (P (x) → Q (x)), ∀x (P (x) ∧ Q (x))
+      Making the first sentence true and the second false:
+       domain: 0
+         P (x):
+         Q (x): 0
+   8. ∀x∃y R (x, y), ∃x∀y R (x, y)
+      Making the first sentence true and the second false:
+       domain: 0, 1
+        R (x, y): ⟨0, 1⟩, ⟨1, 0⟩
+   9. ∀x∃y R (x, y), ∀x∃y R (y,x)
+      Making the first sentence false and the second true:
+       domain: 0, 1
+        R (x, y): ⟨0, 0⟩, ⟨0, 1⟩
+
+C. Show that the following sentences are jointly satisfiable:
+  1. M (a), ¬N (a),P a, ¬Q (a)
+  2. L(e ,e ),L(e , g ), ¬L(g ,e ), ¬L(g , g )
+  3. ¬(M (a) ∧ ∃x A(x)),M a ∨ F (a),∀x (F (x) → A(x))
+  4. M (a) ∨ M (b),M (a) → ∀x¬M (x)
+  5. ∀y G (y),∀x (G (x) → H (x)), ∃y¬I      (y)          
+  6. ∃x (B (x) ∨ A(x)),∀x¬C (x),∀x (A(x) ∧ B (x)) → C (x)
+  7. ∃x X (x), ∃x Y (x),∀x (X (x) ↔ ¬Y (x))
+  8. ∀x (P (x) ∨ Q (x)), ∃x¬(Q (x) ∧ P (x))
+  9. ∃z (N (z ) ∧ O (z , z )),∀x∀y (O (x, y) → O (y,x))
+ 10. ¬∃x∀y R (x, y),∀x∃y R (x, y)
+CHAPTER 33. USING INTERPRETATIONS                                       96
+
+ 11. ¬R (a,a), ∀x (x = a ∨ R (x,a))
+     The sentences are both true in this interpretation:
+      domain: Harry, Sally
+       R (x, y): ⟨Sally, Harry⟩
+              a: Harry
+ 12. ∀x∀y∀z [(x = y ∨ y = z ) ∨ x = z ], ∃x∃y ¬x = y
+     There are no predicates or constants, so we only need to give a
+     domain. Any domain with 2 elements will do.
+ 13. ∃x∃y ((Z (x) ∧ Z (y)) ∧ x = y), ¬Z (d ), d = e
+D. Show that the following arguments are invalid:
+
+  1. ∀x (A(x) → B (x)) ∴ ∃x B (x)
+  2. ∀x (R (x) → D (x)),∀x (R (x) → F (x)) ∴ ∃x (D (x) ∧ F (x))
+  3. ∃x (P (x) → Q (x)) ∴ ∃x P (x)
+  4. N (a) ∧ N (b) ∧ N (c ) ∴ ∀x N (x)
+  5. R (d ,e ), ∃x R (xd ) ∴ R (e ,d )
+  6. ∃x (E (x) ∧ F (x)), ∃x F (x) → ∃x G (x) ∴ ∃x (E (x) ∧ G (x))
+  7. ∀x O (x,c ),∀x O (c ,x) ∴ ∀x O (x,x)
+  8. ∃x ( J (x) ∧ K (x)), ∃x¬K (x), ∃x¬ J (x) ∴ ∃x (¬ J (x) ∧ ¬K (x))
+  9. L(a,b) → ∀x L(x,b), ∃x L(x,b) ∴ L(b,b)
+ 10. ∀x (D (x) → ∃y T (y,x)) ∴ ∃y∃z ¬y = z
+CHAPTER 35
+
+
+Properties of
+relations
+A. Give examples of relations with the following properties:
+
+   1. Reflexive but not symmetric              x is no older than          y
+   2. Symmetric but not transitive           x is within 1 km of           y
+   3. Transitive, symmetric, but not reflexive        x is a full (i.e., not
+      half) sibling of     y
+
+B. Show that a relation can be both symmetric and anti-symmetric by
+giving an interpretation that makes both of the following sentences true:
+
+                     ∀x∀y (R (x, y) → R (y,x))
+                     ∀x∀y ((R (x, y) ∧ R (y,x)) → x = y)
+
+
+
+ domain: 0
+  R (x, y): ⟨0, 0⟩
+
+
+
+
+                                     97
+CHAPTER 36
+
+
+Basic rules for
+FOL
+A. Explain why these two ‘proofs’ are incorrect. Also, provide inter-
+pretations which would invalidate the fallacious argument forms the
+‘proofs’ enshrine:
+
+ 1   ∀x R (x,x)                           1    ∀x∃y R (x, y)
+ 2   R (a,a)         ∀E, 1                2    ∃y R (a, y)      ∀E, 1
+ 3   ∀y R (a, y)     ∀I, 2                3      R (a,a)
+ 4   ∀x∀y R (x, y)   ∀I, 3                4      ∃x R (x,x)     ∃I, 3
+                                          5    ∃x R (x,x)       ∃E, 2, 3–4
+
+When using ∀I, you must replace          The instantiating constant, ‘a’,
+all names with the new variable.         occurs in the line (line 2) to
+So line 3 is bogus. As a counter-        which ∃E is to be applied on line
+interpretation, consider the fol-        5. So the use of ∃E on line 5 is bo-
+lowing:                                  gus. As a counterinterpretation,
+                                         consider the following:
+         1            2                            1             2
+
+
+
+
+                                    98
+CHAPTER 36. BASIC RULES FOR FOL                                      99
+
+B. The following three proofs are missing their citations (rule and line
+numbers). Add them, to turn them into bona fide proofs.
+
+     1.
+
+ 1        ∀x∃y (R (x, y) ∨ R (y,x))
+ 2        ∀x¬R (m,x)
+ 3        ∃y (R (m, y) ∨ R (y,m))      ∀E, 1
+ 4          R (m,a) ∨ R (a,m)
+ 5          ¬R (m,a)                   ∀E, 2
+ 6          R (a,m)                    DS, 4, 5
+ 7          ∃x R (x,m)                 ∃I, 6
+ 8        ∃x R (x,m)                   ∃E, 3, 4–7
+
+
+
+     2.
+
+ 1         ∀x (∃y L(x, y) → ∀z L(z ,x))
+ 2         L(a,b)
+ 3         ∃y L(a, y) → ∀z L(z ,a)         ∀E, 1
+ 4         ∃y L(a, y)                          ∃I, 2
+ 5         ∀z L(z ,a)                          →E, 3, 4
+ 6         L(c ,a)                         ∀E, 5
+ 7         ∃y L(c , y) → ∀z L(z ,c )       ∀E, 1
+ 8         ∃y L(c , y)                         ∃I, 6
+ 9         ∀z L(z ,c )                         →E, 7, 8
+ 10        L(c ,c )                        ∀E, 9
+ 11        ∀x L(x,x)                       ∀I, 10
+CHAPTER 36. BASIC RULES FOR FOL                                   100
+
+
+
+     3.
+
+ 1         ∀x ( J (x) → K (x))
+ 2         ∃x∀y L(x, y)
+ 3         ∀x J (x)
+ 4           ∀y L(a, y)
+ 5           L(a,a)                 ∀E, 4
+ 6            J (a)                 ∀E, 3
+ 7            J (a) → K (a)         ∀E, 1
+ 8           K (a)                  →E, 7, 6
+ 9           K (a) ∧ L(a,a)         ∧I, 8, 5
+ 10          ∃x (K (x) ∧ L(x,x))    ∃I, 9
+ 11        ∃x (K (x) ∧ L(x,x))      ∃E, 2, 4–10
+
+
+
+
+C. In exercise 24A, we considered fifteen syllogistic figures of Aris-
+totelian logic. Provide proofs for each of the argument forms. NB: You
+will find it much easier if you symbolize (for example) ‘No F is G’ as
+‘∀x (F (x) → ¬G (x))’.
+We prove the four Figure I syllogisms; the rest are extremely similar.
+
+     1. Barbara
+
+ 1        ∀x (G (x) → F (x))
+ 2        ∀x (H (x) → G (x))
+ 3        G (a) → F (a)          ∀E, 1
+ 4        H (a) → G (a)          ∀E, 2
+ 5          H (a)
+CHAPTER 36. BASIC RULES FOR FOL                                        101
+
+
+ 6        G (a)               →E, 4, 5
+ 7        F (a)               →E, 3, 6
+ 8     H (a) → F (a)          →I, 5–7
+ 9     ∀x (H (x) → F (x))     ∀I, 8
+
+
+
+     2. Celerant is exactly as Barbara, replacing ‘F ’ with ‘¬F ’ through-
+        out.
+     3. Ferio
+
+ 1      ∀x (G (x) → ¬F (x))
+ 2      ∃x (H (x) ∧ G (x))
+ 3         H (a) ∧ G (a)
+ 4         H (a)                  ∧E, 3
+ 5         G (a)                  ∧E, 3
+ 6         G (a) → ¬F (a)         ∀E, 1
+ 7         ¬F (a)                 →E, 6, 5
+ 8         H (a) ∧ ¬F (a)         ∧I, 4, 7
+ 9         ∃x (H (x) ∧ ¬F (x))    ∃I, 8
+ 10     ∃x (H (x) ∧ ¬F (x))       ∃E, 2, 3–9
+
+
+
+     4. Darii is exactly as Ferio, replacing ‘¬F ’ with ‘F ’ throughout.
+
+
+D. Aristotle and his successors identified other syllogistic forms which
+depended upon ‘existential import’. Symbolize each of the following
+argument forms in FOL and offer proofs.
+CHAPTER 36. BASIC RULES FOR FOL                                          102
+
+     1. Barbari. Something is H. All G are F. All H are G. So: Some H
+        is F
+        ∃x H (x),∀x (G (x) → F (x)),∀x (H (x) → G (x)) ∴ ∃x (H (x) ∧
+        F (x))
+
+ 1       ∃x H (x)
+ 2       ∀x (G (x) → F (x))
+ 3       ∀x (H (x) → G (x))
+ 4         H (a)
+ 5         H (a) → G (a)          ∀E, 3
+ 6         G (a)                  →E, 5, 4
+ 7         G (a) → F (a)          ∀E, 2
+ 8         F (a)                  →E, 7, 6
+ 9         H (a) ∧ F (a)          ∧I, 4, 8
+ 10        ∃x (H (x) ∧ F (x))     ∃I, 9
+ 11      ∃x (H (x) ∧ F (x))       ∃E, 1, 4–10
+
+
+
+     2. Celaront. Something is H. No G are F. All H are G. So: Some H
+        is not F
+        ∃x H (x),∀x (G (x) → ¬F (x)),∀x (H (x) → G (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+        Proof is exactly as for Barbari, replacing ‘F ’ with ‘¬F ’ throughout.
+     3. Cesaro. Something is H. No F are G. All H are G. So: Some H
+        is not F.
+        ∃x H (x),∀x (F (x) → ¬G (x)),∀x (H (x) → G (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+
+ 1       ∃x H (x)
+ 2       ∀x (F (x) → ¬G (x))
+ 3       ∀x (H (x) → G (x))
+CHAPTER 36. BASIC RULES FOR FOL             103
+
+
+ 4      H (a)
+ 5      H (a) → G (a)         ∀E, 3
+ 6      G (a)                 →E, 5, 4
+ 7      F (a) → ¬G (a)        ∀E, 2
+ 8         F (a)
+ 9         ¬G (a)             →E, 7, 8
+ 10        ⊥                  ¬E, 6, 9
+ 11     ¬F (a)                ¬I, 8–10
+ 12     H (a) ∧ ¬F (a)        ∧I, 4, 11
+ 13     ∃x (H (x) ∧ ¬F (x))   ∃I, 12
+ 14   ∃x (H (x) ∧ ¬F (x))     ∃E, 1, 4–13
+CHAPTER 36. BASIC RULES FOR FOL                                  104
+
+     4. Camestros. Something is H. All F are G. No H are G. So: Some
+        H is not F.
+        ∃x H (x),∀x (F (x) → G (x)),∀x (H (x) → ¬G (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+
+ 1      ∃x H (x)
+ 2      ∀x (F (x) → G (x))
+ 3      ∀x (H (x) → ¬G (x))
+ 4        H (a)
+ 5        H (a) → ¬G (a)        ∀E, 3
+ 6        ¬G (a)                →E, 5, 4
+ 7        F (a) → G (a)         ∀E, 2
+ 8        ¬F (a)                MT, 7, 6
+ 9        H (a) ∧ ¬F (a)        ∧I, 4, 8
+ 10       ∃x (H (x) ∧ ¬F (x))   ∃I, 9
+ 11     ∃x (H (x) ∧ ¬F (x))     ∃E, 1, 4–10
+
+
+
+     5. Felapton. Something is G. No G are F. All G are H. So: Some H
+        is not F.
+        ∃x G (x),∀x (G (x) → ¬F (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+
+ 1      ∃x G (x)
+ 2      ∀x (G (x) → ¬F (x))
+ 3      ∀x (G (x) → H (x))
+ 4        G (a)
+ 5        G (a) → H (a)         ∀E, 3
+ 6        H (a)                 →E, 5, 4
+CHAPTER 36. BASIC RULES FOR FOL                                        105
+
+
+ 7         G (a) → ¬F (a)         ∀E, 2
+ 8         ¬F (a)                 →E, 7, 4
+ 9         H (a) ∧ ¬F (a)         ∧I, 6, 8
+ 10        ∃x (H (x) ∧ ¬F (x))    ∃I, 9
+ 11     ∃x (H (x) ∧ F (x))        ∃E, 1, 4–10
+
+
+
+     6. Darapti. Something is G. All G are F. All G are H. So: Some H
+        is F.
+        ∃x G (x),∀x (G (x) → F (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧
+        F (x))
+        Proof is exactly as for Felapton, replacing ‘¬F ’ with ‘F ’ through-
+        out.
+CHAPTER 36. BASIC RULES FOR FOL                                  106
+
+     7. Calemos. Something is H. All F are G. No G are H. So: Some
+        H is not F.
+        ∃x H (x),∀x (F (x) → G (x)),∀x (G (x) → ¬H (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+
+ 1      ∃x H (x)
+ 2      ∀x (F (x) → G (x))
+ 3      ∀x (G (x) → ¬H (x))
+ 4        H (a)
+ 5        G (a) → ¬H (a)       ∀E, 3
+ 6           G (a)
+ 7           ¬H (a)            →E, 5, 6
+ 8           ⊥                 ¬E, 4, 7
+ 9        ¬G (a)               ¬I, 6–8
+ 10       F (a) → G (a)        ∀E, 2
+ 11       ¬F (a)               MT, 10, 9
+ 12       H (a) ∧ ¬F (a)       ∧I, 4, 11
+ 13       ∃x (H (x) ∧ F (x))   ∃I, 12
+ 14     ∃x (H (x) ∧ F (x))     ∃E, 1, 4–13
+
+
+
+     8. Fesapo. Something is G. No F is G. All G are H. So: Some H is
+        not F.
+        ∃x G (x),∀x (F (x) → ¬G (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧
+        ¬F (x))
+
+ 1      ∃x G (x)
+ 2      ∀x (F (x) → ¬G (x))
+ 3      ∀x (G (x) → H (x))
+CHAPTER 36. BASIC RULES FOR FOL             107
+
+
+ 4      G (a)
+ 5      G (a) → H (a)         ∀E, 3
+ 6      H (a)                 →E, 5, 4
+ 7      F (a) → ¬G (a)        ∀E, 2
+ 8         F (a)
+ 9         ¬G (a)             →E, 7, 8
+ 10        ⊥                  ¬E, 4, 9
+ 11     ¬F (a)                ¬I, 8–10
+ 12     H (a) ∧ ¬F (a)        ∧I, 6, 11
+ 13     ∃x (H (x) ∧ ¬F (x))   ∃I, 12
+ 14   ∃x (H (x) ∧ ¬F (x))     ∃E, 1, 4–13
+CHAPTER 36. BASIC RULES FOR FOL                                  108
+
+     9. Bamalip. Something is F. All F are G. All G are H. So: Some H
+        are F.
+        ∃x F (x),∀x (F (x) → G (x)),∀x (G (x) → H (x)) ∴ ∃x (H (x) ∧
+        F (x))
+
+ 1      ∃x F (x)
+ 2      ∀x (F (x) → G (x))
+ 3      ∀x (G (x) → H (x))
+ 4         F (a)
+ 5         F (a) → G (a)         ∀E, 2
+ 6         G (a)                 →E, 5, 4
+ 7         G (a) → H (a)         ∀E, 3
+ 8         H (a)                 →E, 7, 6
+ 9         H (a) ∧ F (a)         ∧I, 8, 4
+ 10        ∃x (H (x) ∧ F (x))    ∃I, 9
+ 11     ∃x (H (x) ∧ F (x))       ∃E, 1, 4–10
+
+
+
+
+E. For each of the following claims, provide an FOL proof that shows
+it is true.
+     1. ⊢ ∀x F (x) → ∀y (F (y) ∧ F (y))
+
+ 1        ∀x F (x)
+ 2        F (a)                           ∀E, 1
+ 3        F (a) ∧ F (a)                   ∧I, 2, 2
+ 4        ∀y (F (y) ∧ F (y))              ∀I, 3
+ 5     ∀x F (x) → ∀y (F (x) ∧ F (x))      →I, 1–4
+CHAPTER 36. BASIC RULES FOR FOL               109
+
+     2. ∀x (Ax → B (x)), ∃x A(x) ⊢ ∃x B (x)
+
+ 1     ∀x (A(x) → B (x))
+ 2     ∃x A(x)
+ 3        A(a)
+ 4        A(a) → B (a)       ∀E, 1
+ 5        B (a)              →E, 4, 3
+ 6        ∃x B (x)           ∃I, 5
+ 7     ∃x B (x)              ∃E, 2, 3–6
+CHAPTER 36. BASIC RULES FOR FOL                            110
+
+     3. ∀x (M (x) ↔ N (x)),M (a) ∧ ∃x R (x,a) ⊢ ∃x N (x)
+
+ 1     ∀x (M (x) ↔ N (x))
+ 2     M (a) ∧ ∃x R (x,a)
+ 3     M (a)                      ∧E, 2
+ 4     M (a) ↔ N (a)              ∀E, 1
+ 5     N (a)                      ↔E, 4, 3
+ 6     ∃x N (x)                   ∃I, 5
+
+
+
+     4. ∀x∀y G (x, y) ⊢ ∃x G (x,x)
+
+ 1     ∀x∀y G (x, y)
+ 2     ∀y G (a, y)        ∀E, 1
+ 3     G (a,a)            ∀E, 2
+ 4     ∃x G (x,x)         ∃I, 3
+
+
+
+     5. ⊢ ∀x R (x,x) → ∃x∃y R (x, y)
+
+ 1        ∀x R (x,x)
+ 2        R (a,a)                         ∀E, 1
+ 3        ∃y R (a, y)                     ∃I, 2
+ 4        ∃x∃y R (x, y)                   ∃I, 3
+ 5     ∀x R (x,x) → ∃x∃y R (x, y)         →I, 1–4
+
+
+
+     6. ⊢ ∀y∃x (Q (y) → Q (x))
+CHAPTER 36. BASIC RULES FOR FOL                             111
+
+
+ 1       Q (a)
+ 2       Q (a)                R, 1
+ 3     Q (a) → Q (a)          →I, 1–2
+ 4     ∃x (Q (a) → Q (x))     ∃I, 3
+ 5     ∀y∃x (Q (y) → Q (x))   ∀I, 4
+
+
+
+     7. N (a) → ∀x (M (x) ↔ M (a)),M (a), ¬M (b) ⊢ ¬N (a)
+
+ 1     N (a) → ∀x (M (x) ↔ M (a))
+ 2     M (a)
+ 3     ¬M (b)
+ 4       N (a)
+ 5       ∀x (M (x) ↔ M (a))           →E, 1, 4
+ 6       M (b) ↔ M (a)                ∀E, 5
+ 7       M (b)                        ↔E, 6, 2
+ 8       ⊥                            ¬E, 7, 3
+ 9     ¬N (a)                         ¬I, 4–8
+CHAPTER 36. BASIC RULES FOR FOL                                    112
+
+     8. ∀x∀y (G (x, y) → G (y,x)) ⊢ ∀x∀y (G (x, y) ↔ G (y,x))
+
+ 1      ∀x∀y (G (x, y) → G (y,x))
+ 2         G (a,b)
+ 3         ∀y (G (a, y) → G (y,a))      ∀E, 1
+ 4         G (a,b) → G (b,a)            ∀E, 3
+ 5         G (b,a)                      →E, 4, 2
+ 6         G (b,a)
+ 7         ∀y (G (b, y) → G (y,b))      ∀E, 1
+ 8         G (b,a) → G (a,b)            ∀E, 7
+ 9         G (a,b)                      →E, 8, 6
+ 10     G (a,b) ↔ G (b,a)               ↔I, 2–5, 6–9
+ 11     ∀y (G (a, y) ↔ G (y,a))         ∀I, 10
+ 12     ∀x∀y (G (x, y) ↔ G (y,x))       ∀I, 11
+
+
+
+     9. ∀x (¬M (x) ∨ L( j,x)),∀x (B (x) → L( j,x)),∀x (M (x) ∨ B (x)) ⊢
+        ∀x L( j,x)
+
+ 1      ∀x (¬M (x) ∨ L( j,x))
+ 2      ∀x (B (x) → L( j,x))
+ 3      ∀x (M (x) ∨ B (x))
+ 4      ¬M (a) ∨ L( j,x)          ∀E, 1
+ 5      B (a) → L( j,a)           ∀E, 2
+ 6      M (a) ∨ B (a)             ∀E, 3
+ 7         ¬M (a)
+ 8         B (a)                     DS, 6, 7
+CHAPTER 36. BASIC RULES FOR FOL                                        113
+
+
+ 9        L( j,a)                    →E, 5, 8
+ 10       L( j,a)
+ 11       L( j,a)                    R, 10
+ 12     L( j,a)                      ∨E, 4, 7–9, 10–11
+ 13     ∀x L( j,x)                   ∀I, 12
+
+
+
+
+F. Write a symbolization key for the following argument, symbolize it,
+and prove it:
+       There is someone who likes everyone who likes everyone that she
+       likes.
+     ∴ There is someone who likes herself.
+
+Symbolization key:
+ domain: all people
+  L(x, y):     x likes          y
+
+∃x∀y (∀z (L(x, z ) → L(y, z )) → L(x, y)) ∴ ∃x L(x,x)
+
+
+ 1      ∃x∀y (∀z (L(x, z ) → L(y, z )) → L(x, y))
+ 2        ∀y (∀z (L(a, z ) → L(y, z )) → L(a, y))
+ 3        ∀z (L(a, z ) → L(a, z )) → L(a,a)              ∀E, 2
+ 4           L(a,c )
+ 5           L(a,c )                                     R, 4
+ 6        L(a,c ) → L(a,c )                              →I, 4–5
+ 7        ∀z (L(a, z ) → L(a, z ))                       ∀I, 6
+ 8        L(a,a)                                         →E, 3, 7
+ 9        ∃x L(x,x)                                      ∃I, 8
+ 10     ∃x L(x,x)                                        ∃E, 1, 2––9
+CHAPTER 36. BASIC RULES FOR FOL                                              114
+
+
+
+G. Show that each pair of sentences is interderivable.
+   1. ∀x (A(x) → ¬B (x)), ¬∃x (A(x) ∧ B (x))
+   2. ∀x (¬A(x) → B (d )), ∀x A(x) ∨ B (d )
+   3. ∃x P (x) → Q (c ), ∀x (P (x) → Q (c ))
+H. For each of the following pairs of sentences: If they are interderiv-
+able, give proofs to show this. If they are not, construct an interpreta-
+tion to show that they are not logically equivalent.
+   1. ∀x P (x) → Q (c ),∀x (P (x) → Q (c ))         Not logically equivalent
+      Counter-interpretation: let the domain be the numbers 1 and 2.
+      Let ‘c ’ name 1. Let ‘P (x)’ be true of and only of 1. Let ‘Q (x)’ be
+      true of, and only of, 2.
+   2. ∀x∀y∀zB (x, y, z ),∀x B (x,x,x)               Not logically equivalent
+      Counter-interpretation: let the domain be the numbers 1 and 2.
+      Let ‘B (x, y, z )’ be true of, and only of, ⟨1,1,1⟩ and ⟨2,2,2⟩.
+   3. ∀x∀y D (x, y),∀y∀x D (x, y)                             interderivable
+
+       1    ∀x∀y D (x, y)                    1       ∀y∀x D (x, y)
+       2    ∀y D (a, y)      ∀E, 1           2       ∀x D (x,a)      ∀E, 1
+       3    D (a,b)          ∀E, 2           3       D (b,a)         ∀E, 2
+       4    ∀x D (x,b)       ∀I, 3           4       ∀y D (b, y)     ∀I, 3
+       5    ∀y∀x D (x, y)    ∀I, 4           5       ∀x∀y D (x, y)   ∀I, 4
+
+   4. ∃x∀y D (x, y),∀y∃x D (x, y)             Not logically equivalent
+      Counter-interpretation: let the domain be the numbers 1 and 2.
+      Let ‘Dxy’ hold of and only of ⟨1,2⟩ and ⟨2,1⟩. This is depicted
+      thus:
+                                 1               2
+
+   5. ∀x (R (c ,a) ↔ R (x,a)),R (c ,a) ↔ ∀x R (x,a)       Not logically
+      equivalent
+      Counter-interpretation: consider the following diagram, allowing
+      ‘a’ to name 1 and ‘c ’ to name 2:
+
+                                     1               2
+CHAPTER 36. BASIC RULES FOR FOL                                        115
+
+I. For each of the following arguments: If it is valid in FOL, give a
+proof. If it is invalid, construct an interpretation to show that it is
+invalid.
+
+     1. ∃y∀x R (x, y) ∴ ∀x∃y R (x, y)                                 Valid
+
+ 1     ∃y∀x R (x, y)
+ 2        ∀x R (x,a)
+ 3        R (b,a)       ∀E, 2
+ 4        ∃y R (b, y)   ∃I, 3
+ 5     ∃y R (b, y)      ∃E, 1, 2–4
+ 6     ∀x∃y R (x, y)    ∀I, 5
+
+
+
+     2. ∀x∃y R (x, y) ∴ ∃y∀x R (x, y)                             Not valid
+        Counter interpretation: let the domain be the numbers 1 and 2.
+        Let ‘Rxy’ be true of 1 and 2, and of 2 and 1 (but not 1 and itself
+        or 2 and itself).
+     3. ∃x (P (x) ∧ ¬Q (x)) ∴ ∀x (P (x) → ¬Q (x))                 Not valid
+        Counter interpretation: let the domain be the numbers 1 and 2.
+        Let ‘P x’ be true of everything in the domain. Let ‘Q x’ be true of,
+        and only of, 2.
+     4. ∀x (S (x) → T (a)),S (d ) ∴ T (a)                             Valid
+
+ 1     ∀x (S (x) → T (a))
+ 2     S (d )
+ 3     S (d ) → T (a)           ∀E, 1
+ 4     T (a)                    →E, 3, 2
+
+
+
+     5. ∀x (Ax → B (x)),∀x (B (x) → C (x)) ∴ ∀x (A(x) → C (x))        Valid
+CHAPTER 36. BASIC RULES FOR FOL                                      116
+
+
+ 1     ∀x (A(x) → B (x))
+ 2     ∀x (B (x) → C (x))
+ 3     A(a) → B (a)                 ∀E, 1
+ 4     B (a) → C (a)                ∀E, 2
+ 5        A(a)
+ 6        B (a)                     →E, 3, 5
+ 7        C (a)                     →E, 4, 6
+ 8     A(a) → C (a)                 →I, 5–7
+ 9     ∀x (A(x) → C (x))            ∀I, 8
+
+
+
+     6. ∃x (D (x) ∨ E (x)),∀x (D (x) → F (x)) ∴ ∃x (D (x) ∧ F (x)) Invalid
+        Counter-interpretation: let the domain be the number 1 . Let ‘Dx’
+        hold of nothing. Let both ‘Ex’ and ‘F x’ hold of everything.
+     7. ∀x∀y (R (x, y) ∨ R (y,x)) ∴ R ( j, j )                       Valid
+
+ 1     ∀x∀y (R (x, y) ∨ R (y,x))
+ 2     ∀y (R ( j, y) ∨ R (y, j ))           ∀E, 1
+ 3     R ( j, j ) ∨ R ( j, j )              ∀E, 2
+ 4        R ( j, j )
+ 5        R ( j, j )                        R, 4
+ 6        R ( j, j )
+ 7        R ( j, j )                        R, 6
+ 8     R ( j, j )                           ∨E, 3, 4–5, 6–7
+
+
+
+     8. ∃x∃y (R (x, y) ∨ R (y,x)) ∴ R ( j, j )                   Invalid
+        Counter-interpretation: consider the following diagram, allowing
+        ‘ j ’ to name 2.
+CHAPTER 36. BASIC RULES FOR FOL                                     117
+
+
+                                 1             2
+
+  9. ∀x P (x) → ∀x Q (x), ∃x¬P (x) ∴ ∃x¬Q (x)                    Invalid
+     Counter-interpretation: let the domain be the number 1. Let
+     ‘P (x)’ be true of nothing. Let ‘Q (x)’ be true of everything.
+ 10. ∃x M (x) → ∃x N (x), ¬∃x N (x) ∴ ∀x¬M (x)                      Valid
+
+
+ 1   ∃x M (x) → ∃x N (x)
+ 2   ¬∃x N (x)
+ 3     M (a)
+ 4     ∃x M (x)               ∃I, 3
+ 5     ∃x N (x)               →E, 1, 4
+ 6     ⊥                      ¬E, 5, 2
+ 7   ¬M (a)                   ¬I, 3–6
+ 8   ∀x¬M (x)                 ∀I, 7
+CHAPTER 38
+
+
+Conversion of
+quantifiers
+A. Show in each case that the sentences are inconsistent:
+
+     1. S a → T (m),T (m) → S (a),T (m) ∧ ¬S (a)
+
+ 1     S (a) → T (m)
+ 2     T (m) → S (a)
+ 3     T (m) ∧ ¬S (a)
+ 4     T (m)             ∧E, 3
+ 5     ¬S (a)            ∧E, 3
+ 6     S (a)             →E, 2, 4
+ 7     ⊥                 ¬E, 5, 6
+
+
+
+     2. ¬∃x R (x,a),∀x∀y R (y,x)
+
+ 1     ¬∃x R (x,a)
+ 2     ∀x∀y R (y,x)
+
+
+                                    118
+CHAPTER 36. BASIC RULES FOR FOL                                             119
+
+
+ 3     ∀x¬R (x,a)        CQ, 1
+ 4     ¬R (b,a)          ∀E, 3
+ 5     ∀y R (y,a)        ∀E, 2
+ 6     R (b,a)           ∀E, 5
+ 7     ⊥                 ¬E, 6, 4
+
+
+
+     3. ¬∃x∃y L(x, y),L(a,a)
+
+ 1     ¬∃x∃y L(x, y)
+ 2     L(a,a)
+ 3     ∀x¬∃y L(x, y)      CQ, 1
+ 4     ¬∃y L(a, y)        ∀E, 3
+ 5     ∀y¬L(a, y)         CQ, 4
+ 6     ¬L(a,a)            ∀E, 5
+ 7     ⊥                  ¬E, 2, 6
+
+
+
+     4. ∀x (P (x) → Q (x)),∀z (P (z ) → R (z )),∀y P (y), ¬Q (a) ∧ ¬R (b)
+
+ 1     ∀x (P (x) → Q (x))
+ 2     ∀z (P (z ) → R (z ))
+ 3     ∀y P (y)
+ 4     ¬Q (a) ∧ ¬R (b)
+ 5     ¬Q (a)                    ∧E, 4
+ 6     P (a) → Q (a)             ∀E, 1
+ 7     ¬P (a)                    MT, 6, 5
+CHAPTER 36. BASIC RULES FOR FOL                          120
+
+
+ 8     P (a)                   ∀E, 3
+ 9     ⊥                       ¬E, 8, 7
+
+
+
+
+B. Show that each pair of sentences is interderivable:
+
+     1. ∀x (A(x) → ¬B (x)), ¬∃x (A(x) ∧ B (x))
+
+ 1      ∀x (A(x) → ¬B (x))
+ 2         ∃x (A(x) ∧ B (x))
+ 3             A(a) ∧ B (a)
+ 4             A(a)               ∧E, 3
+ 5             B (a)              ∧E, 3
+ 6             A(a) → ¬B (a)      ∀E, 1
+ 7             ¬B (a)             →E, 6, 4
+ 8             ⊥                  ¬E, 5, 7
+ 9         ⊥                      ∃E, 2, 3–8
+ 10     ¬∃x (A(x) ∧ B (x))        ¬I, 2–9
+
+
+
+
+ 1      ¬∃x (A(x) ∧ B (x))
+ 2      ∀x¬(A(x) ∧ B (x))        CQ, 1
+ 3      ¬(A(a) ∧ B (a))          ∀E, 2
+ 4         A(a)
+ 5             B (a)
+ 6             A(a) ∧ B (a)      ∧I, 4, 5
+CHAPTER 36. BASIC RULES FOR FOL                 121
+
+
+ 7            ⊥                 ¬E, 6, 3
+ 8         ¬B (a)               ¬I, 5–7
+ 9      A(a) → ¬B (a)           →I, 4–8
+ 10     ∀x (A(x) → ¬B (x))      ∀I, 9
+
+
+
+
+     2. ∀x (¬A(x) → B (d )),∀x A(x) ∨ B (d )
+
+ 1      ∀x (¬A(x) → B (d ))
+ 2      ¬A(a) → B (d )          ∀E, 1
+ 3         B (d )
+ 4         ∀x A(x) ∨ B (d )     ∨I, 6
+ 5         ¬B (d )
+ 6         ¬¬A(a)               MT, 2, 5
+ 7         A(a)                 DNE, 6
+ 8         ∀x A(x)              ∀E, 7
+ 9         ∀x A(x) ∨ B (d )     ∨I, 8
+ 10     ∀x A(x) ∨ B (d )        LEM, 3–4, 5–9
+
+
+
+
+ 1     ∀x A(x) ∨ B (d )
+ 2        ¬A(a)
+ 3          ∀x A(x)
+ 4          A(a)              ∀E, 3
+ 5          ⊥                 ¬E, 4, 2
+CHAPTER 36. BASIC RULES FOR FOL                                      122
+
+
+ 6        ¬∀x A(x)            ¬I, 3–5
+ 7        B (d )              DS, 1, 6
+ 8     ¬A(a) → B (d )         →I, 2–7
+ 9     ∀x (A(x) → B (d ))     ∀I, 8
+
+
+
+
+C. In chapter 24, we considered what happens when we move quanti-
+fiers ‘across’ various logical operators. Show that each pair of sentences
+is interderivable:
+     1. ∀x (F (x) ∧ G (a)),∀x F (x) ∧ G (a)
+
+ 1     ∀x (F (x) ∧ G (a))
+ 2     F (b) ∧ G (a)         ∀E, 1
+ 3     F (b)                 ∧E, 2
+ 4     G (a)                 ∧E, 6
+ 5     ∀x F (x)              ∀I, 3
+ 6     ∀x F (x) ∧ G (a)      ∧I, 5, 4
+
+
+
+
+ 1     ∀x F (x) ∧ G (a)
+ 2     ∀x F (x)              ∧E, 1
+ 3     G (a)                 ∧E, 1
+ 4     F (b)                 ∀E, 2
+ 5     F (b) ∧ G (a)         ∧I, 4, 3
+ 6     ∀x (F (x) ∧ G (a))    ∀I, 5
+CHAPTER 36. BASIC RULES FOR FOL                        123
+
+     2. ∃x (F (x) ∨ G (a)), ∃x F (x) ∨ G (a)
+
+ 1     ∃x (F (x) ∨ G (a))
+ 2        F (b) ∨ G (a)
+ 3           F (b)
+ 4           ∃x F (x)              ∃I, 3
+ 5           ∃x F (x) ∨ G (a)      ∨I, 4
+ 6           G (a)
+ 7           ∃x F (x) ∨ G (a)      ∨I, 6
+ 8        ∃x F (x) ∨ G (a)         ∨E, 2, 3–5, 6–7
+ 9     ∃x F (x) ∨ G (a)            ∃E, 1, 2–8
+
+
+
+
+ 1       ∃x F (x) ∨ G (a)
+ 2         ∃x F (x)
+ 3            F (b)
+ 4            F (b) ∨ G (a)          ∨I, 3
+ 5            ∃x (F (x) ∨ G (a))     ∃I, 4
+ 6         ∃x (F (x) ∨ G (a))        ∃E, 2, 3–5
+ 7         G (a)
+ 8         F (b) ∨ G (a)             ∨I, 7
+ 9         ∃x (F (x) ∨ G (a))        ∃I, 8
+ 10      ∃x (F (x) ∨ G (a))          ∨E, 1, 2–6, 7–9
+
+
+
+
+     3. ∀x (G (a) → F (x)),G (a) → ∀x F (x)
+CHAPTER 36. BASIC RULES FOR FOL                124
+
+
+ 1     ∀x (G (a) → F (x))
+ 2     G (a) → F (b)         ∀E, 1
+ 3        G (a)
+ 4        F (b)              →E, 2, 3
+ 5        ∀x F (x)           ∀I, 4
+ 6     G (a) → ∀x F (x)      →I, 3–5
+
+
+
+
+ 1     G (a) → ∀x F (x)
+ 2        G (a)
+ 3        ∀x F (x)           →E, 1, 2
+ 4        F (b)              ∀E, 3
+ 5     G (a) → F (b)         →I, 2–4
+ 6     ∀x (G (a) → F (x))    ∀I, 5
+
+
+
+     4. ∀x (F (x) → G (a)), ∃x F (x) → G (a)
+
+ 1     ∀x (F (x) → G (a))
+ 2        ∃x F (x)
+ 3          F (b)
+ 4          F (b) → G (a)     ∀E, 1
+ 5          G (a)             →E, 4, 3
+ 6        G (a)               ∃E, 2, 3–5
+ 7     ∃x F (x) → G (a)       →I, 2–6
+CHAPTER 36. BASIC RULES FOR FOL               125
+
+
+ 1     ∃x F (x) → G (a)
+ 2        F (b)
+ 3        ∃x F (x)          ∃I, 2
+ 4       G (a)              →E, 1, 3
+ 5     F (b) → G (a)        →I, 2–4
+ 6     ∀x (F (x) → G (a))   ∀I, 5
+
+
+
+
+     5. ∃x (G (a) → F (x)),G (a) → ∃x F (x)
+
+ 1     ∃x (G (a) → F (x))
+ 2       G (a)
+ 3          G (a) → F (b)
+ 4          F (b)            →E, 3, 2
+ 5          ∃x F (x)         ∃I, 4
+ 6        ∃x F (x)           ∃E, 1, 3–5
+ 7     G (a) → ∃x F (x)      →I, 2–6
+
+
+
+
+ 1      G (a) → ∃x F (x)
+ 2         G (a)
+ 3         ∃x F (x)
+ 4           F (b)
+ 5                G (a)
+ 6                 F (b)             R, 4
+CHAPTER 36. BASIC RULES FOR FOL                           126
+
+
+ 7           G (a) → F (b)              →I, 5–6
+ 8           ∃x (G (a) → F (x))         ∃I, 7
+ 9         ∃x (G (a) → F (x))           ∃E, 3, 4–8
+ 10        ¬G (a)
+ 11          G (a)
+ 12          ⊥                          ¬E, 11, 10
+ 13          F (b)                      X, 12
+ 14        G (a) → F (b)                →E, 11–13
+ 15        ∃x (G (a) → F (x))           ∃I, 14
+ 16     ∃x (G (a) → F (x))              LEM, 2–9, 10–15
+
+
+
+
+     6. ∃x (F (x) → G (a)),∀x F (x) → G (a)
+
+ 1     ∃x (F (x) → G (a))
+ 2        ∀x F (x)
+ 3          F (b) → G (a)
+ 4          F (b)               ∀E, 2
+ 5          G (a)               →E, 3, 4
+ 6       G (a)                  ∃E, 1, 3–5
+ 7     ∀x F (x) → G (a)         →I, 2–6
+
+
+
+
+ 1      ∀x F (x) → G (a)
+ 2         ∀x F (x)
+CHAPTER 36. BASIC RULES FOR FOL                 127
+
+
+ 3      G (a)                  →E, 1, 2
+ 4        F (b)
+ 5        G (a)                R, 3
+ 6      F (b) → G (a)          →I, 4–5
+ 7      ∃x (F (x) → G (a))     ∃I, 6
+ 8      ¬∀x F (x)
+ 9      ∃x¬F (x)               CQ, 8
+ 10       ¬F (b)
+ 11             F (b)
+ 12             ⊥              ¬E, 11, 10
+ 13          G (a)             X, 12
+ 14       F (b) → G (a)        →I, 11–13
+ 15       ∃x (F (x) → G (a))   ∃I, 14
+ 16     ∃x (F (x) → G (a))     ∃E, 9, 10–15
+ 17   ∃x (F (x) → G (a))       LEM, 2–7, 8–16
+CHAPTER 39
+
+
+Rules for
+identity
+A. For each of the following claims, provide an FOL proof that shows
+it is true.
+     1. P (a) ∨ Q (b),Q (b) → b = c , ¬P (a) ⊢ Q (c )
+
+ 1     P (a) ∨ Q (b)
+ 2     Q (b) → b = c
+ 3     ¬P (a)
+ 4     Q (b)              DS, 1, 3
+ 5     b =c               →E, 2, 4
+ 6     Q (c )             =E, 5, 4
+
+
+
+     2. m = n ∨ n = o,A(n) ⊢ A(m) ∨ A(o)
+
+ 1     m =n ∨n =o
+ 2     A(n)
+
+
+
+                                      128
+CHAPTER 36. BASIC RULES FOR FOL                       129
+
+
+ 3        m=n
+ 4        A(m)               =E, 3, 2
+ 5        A(m) ∨ A(o)        ∨I, 4
+ 6        n =o
+ 7        A(o)               =E, 6, 7
+ 8        A(m) ∨ A(o)        ∨I, 7
+ 9     A(m) ∨ A(o)           ∨E, 1, 3–5, 6–8
+
+
+
+     3. ∀x x = m,R (m,a) ⊢ ∃x R (x,x)
+
+ 1     ∀x x = m
+ 2     R (m,a)
+ 3     a=m           ∀E, 1
+ 4     R (a,a)       =E, 3, 2
+ 5     ∃x R (x,x)    ∃I, 4
+
+
+
+     4. ∀x∀y (R (x, y) → x = y) ⊢ R (a,b) → R (b,a)
+
+ 1     ∀x∀y (R (x, y) → x = y)
+ 2        R (a,b)
+ 3        ∀y (R (a, y) → a = y)      ∀E, 1
+ 4        R (a,b) → a = b            ∀E, 3
+ 5        a =b                       →E, 4, 2
+ 6        R (a,a)                    =E, 5, 2
+ 7        R (b,a)                    =E, 5, 6
+CHAPTER 36. BASIC RULES FOR FOL              130
+
+
+ 8     R (a,b) → R (b,a)           →I, 2–7
+
+
+
+     5. ¬∃x¬x = m ⊢ ∀x∀y (P (x) → P (y))
+
+ 1      ¬∃x¬x = m
+ 2      ∀x¬¬x = m                 CQ, 1
+ 3      ¬¬a = m                   ∀E, 2
+ 4      a=m                       DNE, 3
+ 5      ¬¬b = m                   ∀E, 2
+ 6      b =m                      DNE, 5
+ 7         P (a)
+ 8         P (m)                  =E, 3, 7
+ 9         P (b)                  =E, 5, 8
+ 10     P (a) → P (b)             →I, 7–9
+ 11     ∀y (P (a) → P (y))        ∀I, 10
+ 12     ∀x∀y (P (x) → P (y))      ∀I, 11
+
+
+
+     6. ∃x J (x), ∃x¬ J (x) ⊢ ∃x∃y ¬x = y
+
+ 1      ∃x J (x)
+ 2      ∃x¬ J (x)
+ 3         J (a)
+ 4           ¬ J (b)
+ 5                 a =b
+ 6                 J (b)       =E, 5, 3
+CHAPTER 36. BASIC RULES FOR FOL                          131
+
+
+ 7                ⊥           ¬E, 6, 4
+ 8              ¬a = b        ¬I, 5–7
+ 9              ∃y¬a = y      ∃I, 8
+ 10             ∃x∃y¬x = y    ∃I, 9
+ 11        ∃x∃y¬x = y         ∃E, 2, 4–10
+ 12     ∃x∃y¬x = y            ∃E, 1, 3–11
+
+
+
+     7. ∀x (x = n ↔ M (x)),∀x (O (x) ∨ ¬M (x)) ⊢ O (n)
+
+ 1      ∀x (x = n ↔ M (x))
+ 2      ∀x (O (x) ∨ ¬M (x))
+ 3      n = n ↔ M (n)           ∀E, 1
+ 4      n=n                     =I
+ 5      M (n)                   ↔E, 3, 4
+ 6      O (n) ∨ ¬M (n)          ∀E, 2
+ 7         ¬O (n)
+ 8         ¬M (n)               DS, 6, 7
+ 9         ⊥                    ¬E, 5, 8
+ 10     ¬¬O (n)                 ¬I, 7–9
+ 11     O (n)                   DNE, 10
+
+
+
+     8. ∃x D (x),∀x (x = p ↔ D (x)) ⊢ D (p)
+
+ 1     ∃x D (x)
+ 2     ∀x (x = p ↔ D (x))
+CHAPTER 36. BASIC RULES FOR FOL                                     132
+
+
+ 3        D (c )
+ 4        c = p ↔ D (c )        ∀E, 2
+ 5        c =p                  ↔E, 4, 3
+ 6        D (p)                 =E, 5, 3
+ 7     D (p)                    ∃E, 1, 3–6
+
+
+                                              
+     9. ∃x (K (x) ∧ ∀y (K (y) → x = y)) ∧ B (x) ,K (d ) ⊢ B (d )
+
+                                              
+ 1      ∃x (K (x) ∧ ∀y (K (y) → x = y) ∧ B (x)
+ 2      K (d )
+ 3         (K (a) ∧ ∀y (K (y) → a = y)) ∧ B (a)
+ 4         K (a) ∧ ∀y (K (y) → a = y)                 ∧E, 3
+ 5         K (a)                                      ∧E, 4
+ 6         ∀y (K (y) → a = y)                         ∧E, 4
+ 7         K (d ) → a = d                             ∀E, 6
+ 8         a =d                                       →E, 7, 2
+ 9         B (a)                                      ∧E, 3
+ 10        B (d )                                     =E, 8, 9
+ 11     B (d )                                        ∃E, 1, 3–10
+
+
+
+ 10. ⊢ P (a) → ∀x (P (x) ∨ ¬x = a)
+
+ 1        P (a)
+ 2             b =a
+ 3             P (b)                       =E, 2, 1
+CHAPTER 36. BASIC RULES FOR FOL                                   133
+
+
+ 4        P (b) ∨ ¬b = a              ∨I, 3
+ 5        ¬b = a
+ 6        P (b) ∨ ¬b = a              ∨I, 5
+ 7      P (b) ∨ ¬b = a                LEM, 2–4, 5–6
+ 8      ∀x (P (x) ∨ ¬x = a)           ∀I, 7
+ 9    P (a) → ∀x (P (x) ∨ ¬x = a)     →I, 1–8
+
+
+
+
+B. Show that the following are interderivable:
+                                              
+    ⊲ ∃x [F (x) ∧ ∀y (F (y) → x = y)] ∧ x = n
+    ⊲ F (n) ∧ ∀y (F (y) → n = y)
+
+And hence that both have a decent claim to symbolize the English sen-
+tence ‘Nick is the F’.
+In one direction:
+
+                                                 
+ 1     ∃x [F (x) ∧ ∀y (F (y) → x = y)] ∧ x = n
+ 2       [F (a) ∧ ∀y (F (y) → a = y)] ∧ a = n
+ 3       a=n                                         ∧E, 2
+ 4       F (a) ∧ ∀y (F (y) → a = y)                  ∧E, 2
+ 5       F (a)                                       ∧E, 4
+ 6       F (n)                                       =E, 3, 5
+ 7       ∀y (F (y) → a = y)                          ∧E, 4
+ 8       ∀y (F (y) → n = y)                          =E, 3, 7
+ 9       F (n) ∧ ∀y (F (y) → n = y)                  ∧I, 6, 8
+ 10    F (n) ∧ ∀y (F (y) → n = y)                    ∃E, 1, 2–9
+CHAPTER 36. BASIC RULES FOR FOL                                      134
+
+     And now in the other:
+
+ 1    F (n) ∧ ∀y (F (y) → n = y)
+ 2    n=n                                           =I
+ 3     [F (n) ∧ ∀y (F (y) → n = y)] ∧ n = n         ∧I, 1, 2
+                                                
+ 4    ∃x [F (x) ∧ ∀y (F (y) → x = y)] ∧ x = n       ∃I, 3
+
+
+
+
+C. In chapter 26, we claimed that the following are logically equivalent
+symbolizations of the English sentence ‘there is exactly one F’:
+                                             
+    ⊲ ∃x F (x) ∧ ∀x∀y (F (x) ∧ F (y)) → x = y
+                                   
+    ⊲ ∃x F (x) ∧ ∀y (F (y) → x = y)
+    ⊲ ∃x∀y (F (y) ↔ x = y)
+
+Show that they are all interderivable. (Hint: to show that three claims
+are interderivable, it suffices to show that the first proves the second,
+the second proves the third and the third proves the first; think about
+why.)
+It suffices to show that the first proves the second, the second proves
+the third and the third proves the first, for we can then show that any of
+them prove any others, just by chaining the proofs together (numbering
+lines, where necessary. Armed with this, we start on the first proof:
+
+                                               
+ 1      ∃x F (x) ∧ ∀x∀y (F (x) ∧ F (y)) → x = y
+ 2      ∃x F (x)                                      ∧E, 1
+                                    
+ 3      ∀x∀y (F (x) ∧ F (y)) → x = y                  ∧E, 1
+ 4        F (a)
+                                    
+ 5        ∀y (F (a) ∧ F (y)) → a = y                 ∀E, 3
+ 6        (F (a) ∧ F (b)) → a = b                    ∀E, 5
+ 7           F (b)
+CHAPTER 36. BASIC RULES FOR FOL                                    135
+
+
+ 8         F (a) ∧ F (b)                             ∧I, 4, 7
+ 9         a =b                                      →E, 6, 8
+ 10     F (b) → a = b                                →I, 7–9
+ 11     ∀y (F (y) → a = y)                           ∀I, 10
+ 12     F (a) ∧ ∀y (F (y) → a = y))                  ∧I, 4, 11
+                                     
+ 13     ∃x F (x) ∧ ∀y (F (y) → x = y)                ∃I, 12
+                                   
+ 14   ∃x F (x) ∧ ∀y (F (y) → x = y)                  ∃E, 2, 4–13
+
+
+
+
+Now for the second proof:
+
+                                   
+ 1    ∃x F (x) ∧ ∀y (F (y) → x = y)
+ 2      F (a) ∧ ∀y (F (y) → a = y)
+ 3      F (a)                             ∧E, 2
+ 4      ∀y (F (y) → a = y)                ∧E, 2
+ 5         F (b)
+ 6         F (b) → a = b                  ∀E, 4
+ 7         a =b                           →E, 6, 5
+ 8         a =b
+ 9         F (b)                          =E, 8, 3
+ 10     F (b) ↔ a = b                     ↔I, 5–7, 8–9
+ 11     ∀y (F (y) ↔ a = y)                ∀I, 10
+ 12     ∃x∀y (F (y) ↔ x = y)              ∃I, 11
+ 13   ∃x∀y (F (y) ↔ x = y)                ∃E, 1, 2–12
+CHAPTER 36. BASIC RULES FOR FOL                                    136
+
+And finally, the third proof:
+
+
+ 1     ∃x∀y (F (y) ↔ x = y)
+ 2       ∀y (F (y) ↔ a = y)
+ 3       F (a) ↔ a = a                               ∀E, 2
+ 4       a=a                                         =I
+ 5       F (a)                                       ↔E, 3, 4
+ 6       ∃x F (x)                                    ∃I, 5
+ 7          F (b) ∧ F (c )
+ 8          F (b)                                    ∧E, 7
+ 9          F (b) ↔ a = b                            ∀E, 2
+ 10         a =b                                     ↔E, 9, 8
+ 11         F (c )                                   ∧E, 7
+ 12         F (c ) ↔ a = c                           ∀E, 2
+ 13         a =c                                     ↔E, 12, 11
+ 14         b =c                                     =E, 10, 13
+ 15      (F (b) ∧ F (c )) → b = c                    →I, 8–14
+                                   
+ 16      ∀y (F (b) ∧ F (y)) → b = y                  ∀I, 15
+                                      
+ 17      ∀x∀y (F (x) ∧ F (y)) → x = y                ∀I, 16
+                                                
+ 18      ∃x F (x) ∧ ∀x∀y (F (x) ∧ F (y)) → x = y     ∧I, 6, 17
+                                              
+ 19    ∃x F (x) ∧ ∀x∀y (F (x) ∧ F (y)) → x = y       ∃E, 1, 2–18
+
+
+
+
+D. Symbolize the following argument
+      There is exactly one F.
+      There is exactly one G.
+CHAPTER 36. BASIC RULES FOR FOL                                    137
+
+       Nothing is both F and G.
+     ∴ There are exactly two things that are either F or G.
+
+And offer a proof of it.
+
+                                    
+       ∃x F (x) ∧ ∀y (F (y) → x = y)
+                                    
+       ∃x G (x) ∧ ∀y (G (y) → x = y)
+       ∀x (¬F (x) ∨ ¬G (x)) ∴                                 
+     ∴ ∃x∃y ¬x = y ∧ ∀z ((F (z ) ∨ G (z )) → (x = z ∨ y = z ))
+
+
+
+                                     
+ 1      ∃x F (x) ∧ ∀y (F (y) → x = y)
+                                     
+ 2      ∃x G (x) ∧ ∀y (G (y) → x = y)
+ 3      ∀x (¬F (x) ∨ ¬G (x))
+ 4         F (a) ∧ ∀y (F (y) → a = y)
+ 5         F (a)                                                    ∧E, 4
+ 6         ∀y (F (y) → a = y)                                       ∧E, 4
+ 7         ¬F (a) ∨ ¬G (a)                                          ∀E, 3
+ 8         ¬G (a)                                                   DS, 7, 5
+ 9           G (b) ∧ ∀y (G (y) → b = y)
+ 10          G (b)                                                  ∧E, 9
+ 11          ∀y (G (y) → b = y)                                     ∧E, 9
+ 12                a =b
+ 13                G (a)                                            =E, 12, 1
+ 14                ⊥                                                ¬E, 13, 8
+ 15           ¬a = b                                                ¬I, 12–14
+ 16                F (c ) ∨ G (c )
+ 17                    F (c )
+CHAPTER 36. BASIC RULES FOR FOL                                       138
+
+
+ 18             F (c ) → a = c                                         ∀E, 6
+ 19             a =c                                                   →E, 18,
+ 20             a = c ∨b = c                                           ∨I, 19
+ 21             G (c )
+ 22             G (c ) → b = c                                         ∀E, 11
+ 23             b =c                                                   →E, 22,
+ 24             a = c ∨b = c                                           ∨I, 23
+ 25          a = c ∨b = c                                              ∨E, 16, 1
+ 26        (F (c ) ∨ G (c )) → (a = c ∨ b = c )                        →I, 16–2
+ 27        ∀z ((F (z ) ∨ G (z )) → (a = z ∨ b = z ))                   ∀I, 26
+ 28       ¬a = b ∧ ∀z ((F (z ) ∨ G (z )) → (a = z ∨ b = z ))           ∧I, 15, 27
+                                                               
+ 29       ∃y ¬a = y ∧ ∀z ((F (z ) ∨ G (z )) → (a = z ∨ y = z ))        ∃I, 28
+                                                                 
+ 30       ∃x∃y ¬x = y ∧ ∀z ((F (z ) ∨ G (z )) → (x = z ∨ y = z ))      ∃I, 29
+                                                               
+ 31     ∃x∃y ¬x = y ∧ ∀z ((F (z ) ∨ G (z )) → (x = z ∨ y = z ))        ∃E, 2, 9–
+                                                             
+ 32   ∃x∃y ¬x = y ∧ ∀z ((F (z ) ∨ G (z )) → (x = z ∨ y = z ))          ∃E, 1, 4–
+CHAPTER 40
+
+
+Derived rules
+A. Offer proofs which justify the addition of the second and fourth CQ
+rules as derived rules.
+Justification for the second rule:
+
+
+ 1   ¬∃x A(x)
+ 2      A(a)
+ 3      ∃x A(x)      ∃I, 2
+ 4      ⊥            ¬E, 3, 1
+ 5   ¬A(a)           ¬I, 2–4
+ 6   ∀x¬A(x)         ∀I, 5
+
+
+
+
+The fourth rule is harder to justify. Here is a proof that is relatively
+straightforward, but uses the derived rule DNE:
+
+
+ 1    ¬∀x A(x)
+ 2       ¬∃x¬A(x)
+ 3           ¬A(a)
+ 4           ∃x¬A(x)         ∃I, 3
+
+
+                                     139
+CHAPTER 36. BASIC RULES FOR FOL                            140
+
+
+ 5           ⊥             ¬E, 4, 2
+ 6       ¬¬A(a)            ¬I, 3–5
+ 7       A(a)              DNE, 6
+ 8       ∀x A(x)           ∀I, 7
+ 9       ⊥                 ¬E, 8, 1
+ 10   ¬¬∃x¬A(x)            ¬I, 2–9
+ 11   ∃x¬A(x)              DNE, 10
+
+
+
+
+And here is a proof that does not use any derived rules:
+
+
+ 1    ¬∀x A(x)
+ 2       ∃x¬A(x)
+ 3       ∃x¬A(x) ∧ ∃x¬A(x)            ∧I, 2
+ 4       ∃x¬A(x)                      ∧E, 3
+ 5       ¬∃x¬A(x)
+ 6           A(b)
+ 7           A(b) ∧ A(b)              ∧I, 6
+ 8           A(b)                     ∧E, 7
+ 9           ¬A(b)
+ 10          ∃x¬A(x)                  ∃I, 9
+ 11          ⊥                        ¬E, 10, 5
+ 12          A(b)                     X, 11
+ 13      A(b)                         LEM, 6–8, 9–12
+ 14      ∀x A(x)                      ∀I, 13
+CHAPTER 36. BASIC RULES FOR FOL            141
+
+
+ 15    ⊥                  ¬E, 14, 1
+ 16    ∃x¬A(x)            X, 15
+ 17   ∃x¬A(x)             LEM, 2–4, 5–16
+CHAPTER 43
+
+
+Natural
+deduction for
+ML
+A. Provide proofs for all of the following:
+
+     1. □(A ∧ B) ⊢K □A ∧ □B
+
+
+ 1      □(A ∧ B)
+ 2        □
+ 3        A∧B       □E, 1
+ 4        A         ∧E, 3
+ 5      □A          □I, 3–4
+ 6        □
+ 7        A∧B       □E, 1
+ 8        B         ∧E, 7
+ 9      □B          □I, 6–8
+
+
+                                  142
+CHAPTER 36. BASIC RULES FOR FOL    143
+
+
+ 10     □A ∧ □B        ∧I, 5, 9
+
+
+
+     2. □A ∧ □B ⊢K □(A ∧ B)
+
+
+ 1     □A ∧ □B
+ 2     □A           ∧E, 1
+ 3     □B           ∧E, 1
+ 4       □
+ 5       A          □E, 2
+ 6       B          □E, 3
+ 7       A∧B        ∧I, 5, 6
+ 8     □(A ∧ B)     □I, 4–7
+
+
+
+     3. □A ∨ □B ⊢K □(A ∨ B)
+
+
+ 1      □A ∨ □B
+ 2          □A
+ 3            □
+ 4            A          □E, 2
+ 5            A∨B        ∨I, 4
+ 6          □(A ∨ B)     □I, 3–5
+ 7          □B
+ 8            □
+ 9            B          □E, 7
+CHAPTER 36. BASIC RULES FOR FOL                                   144
+
+
+ 10         A∨B      ∨I, 9
+ 11       □(A ∨ B)   □I, 8–10
+ 12     □(A ∨ B)     ∨E, 1, 2–6, 7–11
+
+
+
+     4. □(A ↔ B) ⊢K □A ↔ □B
+
+ 1      □(A ↔ B)
+ 2        □A
+ 3          □
+ 4          A↔B      □E, 1
+ 5          A        □E, 2
+ 6          B        ↔E, 4, 5
+ 7        □B         □I, 3–6
+ 8        □B
+ 9          □
+ 10         A↔B      □E, 1
+ 11         B        □E, 8
+ 12         A        ↔E, 10, 11
+ 13       □A         □I, 9–12
+ 14     □A ↔ □B      ↔I, 2–7, 8–13
+
+
+
+
+B. Provide proofs for the following (without using Modal Conversion!):
+
+     1. ¬□A ⊢K ^¬A
+CHAPTER 36. BASIC RULES FOR FOL     145
+
+
+ 1     ¬□A
+ 2       □¬¬A
+ 3           □
+ 4           ¬¬A       □E, 2
+ 5           A         DNE, 4
+ 6       □A            □I, 3–5
+ 7       ⊥             ¬E, 1, 6
+ 8     ¬□¬¬A           ¬I, 2–6
+ 9     ^¬A             Def^, 8
+
+
+
+     2. ^¬A ⊢K ¬□A
+
+ 1      ^¬A
+ 2      ¬□¬¬A            Def^, 1
+ 3       □A
+ 4            □
+ 5                ¬A
+ 6                A      □E, 3
+ 7                ⊥      ¬E, 5, 6
+ 8            ¬¬A        ¬I, 5–7
+ 9       □¬¬A            □I, 4–8
+ 10      ⊥               ¬E, 2, 9
+ 11     ¬□A              ¬I, 3–10
+CHAPTER 36. BASIC RULES FOR FOL                               146
+
+     3. ¬^A ⊢K □¬A
+
+
+ 1     ¬^A
+ 2       ¬□¬A
+ 3       ^A        Def^, 2
+ 4       ⊥         ¬E, 1, 3
+ 5     ¬¬□¬A       ¬I, 2–4
+ 6     □¬A         DNE, 5
+
+
+
+     4. □¬A ⊢K ¬^A
+
+ 1     □¬A
+ 2       ^A
+ 3       ¬□¬A      Def^, 2
+ 4       ⊥         ¬E, 1, 3
+ 5     ¬^A         ¬I, 2–4
+
+
+
+
+C. Provide proofs of the following (and now feel free to use Modal
+Conversion!):
+
+     1. □(A → B), ^A ⊢K ^B
+
+ 1      □(A → B)
+ 2      ^A
+ 3      ¬□¬A           Def^, 2
+ 4        □¬B
+CHAPTER 36. BASIC RULES FOR FOL         147
+
+
+ 5              □
+ 6              A→B          □E, 1
+ 7              ¬B           □E, 4
+ 8              ¬A           MT, 5, 6
+ 9          □¬A              □I, 5–8
+ 10         ⊥                ¬E, 3, 9
+ 11     ¬□¬B                 ¬I, 4–10
+ 12     ^B                   Def^, 11
+
+
+
+     2. □A ⊢K ¬^¬A
+
+ 1     □A
+ 2       ^¬A
+ 3       ¬□A         MC, 2
+ 4       ⊥           ¬E, 1, 3
+ 5     ¬^¬A          ¬I, 2–4
+
+
+
+     3. ¬^¬A ⊢K □A
+
+ 1     ¬^¬A
+ 2     □¬¬A          MC, 1
+ 3       □
+ 4       ¬¬A         □E, 2
+ 5       A           DNE, 4
+ 6     □A            □I, 3–5
+CHAPTER 36. BASIC RULES FOR FOL                         148
+
+
+
+
+D. Provide proofs for the following:
+     1. P ⊢T ^P
+
+ 1     P
+ 2         □¬P
+ 3         ¬P     RT, 2
+ 4         ⊥      ¬E, 1, 3
+ 5     ¬□¬P       ¬I, 2–4
+ 6     ^P         Def^, 5
+
+
+
+     2. ⊢T (A ∧ B) ∨ (¬□A ∨ ¬□B)
+
+ 1          □A ∧ □B
+ 2          □A                         ∧E, 1
+ 3          □B                         ∧E, 1
+ 4          A                          RT, 2
+ 5          B                          RT, 3
+ 6          A∧B                        ∧I, 4, 5
+ 7          (A ∧ B) ∨ (¬□A ∨ ¬□B)      ∨I, 6
+ 8          ¬(□A ∧ □B)
+ 9          ¬□A ∨ ¬□B                  DeM, 8
+ 10         (A ∧ B) ∨ (¬□A ∨ ¬□B)      ∨I, 9
+ 11     (A ∧ B) ∨ (¬□A ∨ ¬□B)          LEM, 1–7, 8–10
+CHAPTER 36. BASIC RULES FOR FOL             149
+
+E. Provide proofs for the following:
+
+     1. □(□A → B), □(□B → C ), □A ⊢S4 □□C
+
+
+ 1      □(□A → B)
+ 2      □(□B → C )
+ 3      □A
+ 4        □
+ 5        □A               R4, 3
+ 6        □(□A → B)        R4, 1
+ 7        □(□B → C )       R4, 2
+ 8            □
+ 9            □A           R4, 5
+ 10           □(□A → B)    R4, 6
+ 11               □
+ 12               □A       R4, 9
+ 13               □A → B   □E, 10
+ 14               B        →E, 12, 13
+ 15           □B           □I, 11–14
+ 16           □B → C       □E, 7
+ 17           C            →E, 15, 16
+ 18       □C               □I, 8–17
+ 19     □□C                □I, 4–18
+
+
+
+     2. □A ⊢S4 □(□A ∨ B)
+CHAPTER 36. BASIC RULES FOR FOL        150
+
+
+ 1     □A
+ 2       □
+ 3       □A           R4, 1
+ 4       □A ∨ B       ∨I, 4
+ 5     □(□A ∨ B)      □I, 2–4
+
+
+
+     3. ^^A ⊢S4 ^A
+
+ 1      ^^A
+ 2          □¬A
+ 3          ¬□¬^A     Def^, 1
+ 4              □
+ 5              □¬A   R4, 2
+ 6              ¬^A   MC, 5
+ 7          □¬^A      □I, 4–6
+ 8          ⊥         ¬E, 3, 7
+ 9      ¬□¬A          ¬I, 2–8
+ 10     ^A            Def^, 9
+
+
+
+
+F. Provide proofs for the following:
+
+     1. ¬□¬A, ^B ⊢S5 □(^A ∧ ^B)
+
+ 1      ¬□¬A
+ 2      ^B
+CHAPTER 36. BASIC RULES FOR FOL          151
+
+
+ 3      ¬□¬B                Def^, 2
+ 4         □
+ 5         ¬□¬A             R5, 1
+ 6         ^A               Def^, 5
+ 7         ¬□¬B             R5, 3
+ 8         ^B               Def^, 7
+ 9         ^A ∧ ^B          ∧I, 6, 8
+ 10     □(^A ∧ ^B)          □I, 4–9
+
+
+
+     2. A ⊢S5 □^A
+
+ 1     A
+ 2         □¬A
+ 3         ¬A       RT, 2
+ 4         ⊥        ¬E, 1, 3
+ 5     ¬□¬A
+ 6         □
+ 7         ¬□¬A     R5, 5
+ 8         ^A       Def^, 7
+ 9     □^A          □I, 6–8
+
+
+
+     3. ^^A ⊢S5 ^A
+
+ 1      ^^A
+ 2      ¬□¬^A                  Def^, 1
+CHAPTER 36. BASIC RULES FOR FOL         152
+
+
+ 3     □
+ 4          □¬A
+ 5              □
+ 6                  ^A
+ 7                  ¬□¬A   Def^, 6
+ 8                  □¬A    R4, 4
+ 9                  ⊥      ¬E, 7, 8
+ 10             ¬^A        ¬I, 5–9
+ 11         □¬^A           □I, 5–10
+ 12         ¬□¬^A          R5, 2
+ 13         ⊥              ¬E, 11, 12
+ 14    ¬□¬A                ¬I, 4–13
+ 15    ^A                  Def^, 14
+ 16   □^A                  □I, 3–15
+ 17   ^A                   RT, 16
+CHAPTER 44
+
+
+Semantics for
+ML
+We have presented all of the counter-interpretations diagrammatically.
+If you would prefer to write them out explicitly, then that would be fine
+too!
+A. Present counter-interpretations to the following:
+
+   1. ¬P ⊨K ¬^P
+                               1                  2
+
+                          ¬P                     P
+
+
+   2. □(P ∨ Q ) ⊨K □P ∨ □Q
+
+                               1                  2
+
+                           P                    ¬P
+                          ¬Q                     Q
+
+
+   3. ⊨K ¬□(A ∧ ¬A)
+
+
+
+
+                                   153
+CHAPTER 44. SEMANTICS FOR ML                           154
+
+                                      1
+
+                                     ¬A
+
+
+   4. □A ⊨K A
+                              1                  2
+
+                          ¬A                     A
+
+
+
+B. Present counter-interpretations to the following:
+
+   1. □(M → O ), ^M ⊨T O
+
+                              1                 2
+
+                         ¬M                     M
+                         ¬O                     O
+
+
+   2. □A ⊨T □□A
+
+                          A                     A
+
+                              1                 2
+
+
+
+                                      3
+
+
+                                     ¬A
+
+
+C. Present counter-interpretations to the following:
+
+   1. ^A ⊨S4 □^A
+CHAPTER 44. SEMANTICS FOR ML        155
+
+
+                         1     2
+
+                     A         ¬A
+
+
+  2. ^A, □(^A → B) ⊨S4 □B
+
+
+                         1     2
+
+                     A         ¬A
+                     B         ¬B
+CHAPTER 45
+
+
+Normal forms
+A. Consider the following sentences:
+  1. (A → ¬B)
+  2. ¬(A ↔ B)
+  3. (¬A ∨ ¬(A ∧ B))
+  4. (¬(A → B) ∧ (A → C ))
+  5. (¬(A ∨ B) ↔ ((¬C ∧ ¬A) → ¬B))
+  6. ((¬(A ∧ ¬B) → C ) ∧ ¬(A ∧ D))
+
+For each sentence, find an equivalent sentence in DNF and one in CNF.
+We give a solution for (2). The truth table for ¬(A ↔ B) is:
+
+                         A   B   ¬(A ↔ B)
+                         T   T   F
+                         T   F   T
+                         F   T   T
+                         F   F   F
+A sentence in DNF can be read off from lines 2 and 3:
+
+                        (A ∧ ¬B) ∨ (¬A ∧ B)
+
+and one in CNF from lines 1 and 4:
+
+                        (¬A ∨ ¬B) ∧ (A ∨ B).
+
+
+
+
+                                 156
+CHAPTER 47
+
+
+Proving
+equivalences
+A. Consider the following sentences:
+
+  1. (A → ¬B)
+  2. ¬(A ↔ B)
+  3. (¬A ∨ ¬(A ∧ B))
+  4. (¬(A → B) ∧ (A → C ))
+  5. (¬(A ∨ B) ↔ ((¬C ∧ ¬A) → ¬B))
+  6. ((¬(A ∧ ¬B) → C ) ∧ ¬(A ∧ D))
+
+For each sentence, find an equivalent sentence in DNF and one inCNF
+by giving a chain of equivalences. Use (Id), (Absorp), and (Simp) to
+simplify your sentences as much as possible. We give a solution for (2).
+Removing ‘↔’ and pushing negations inward is common to both:
+
+     ¬(A ↔ B)
+     ¬((A → B) ∧ (B → A))                                  Bicond
+     ¬((¬A ∨ B) ∧ (B → A))                                 Cond
+     ¬((¬A ∨ B) ∧ (¬B ∨ A))                                Cond
+     ¬(¬A ∨ B) ∨ ¬(¬B ∨ A)                                 DeM
+     (¬¬A ∧ ¬B) ∨ (¬¬B ∧ ¬A)                               DeM
+     (A ∧ ¬B) ∨ (¬¬B ∧ ¬A)                                 DN
+     (A ∧ ¬B) ∨ (B ∧ ¬A)                                   DN
+
+
+                                  157
+CHAPTER 47. PROVING EQUIVALENCES                            158
+
+The result is now in DNF. To obtain a CNF, we keep going, using
+(Comm) and (Dist):
+
+     ((A ∧ ¬B) ∨ B) ∧ ((A ∧ ¬B) ∨ ¬A)                Dist
+     (B ∨ (A ∧ ¬B)) ∧ ((A ∧ ¬B) ∨ ¬A)                Comm
+     ((B ∨ A) ∧ (B ∨ ¬B)) ∧ ((A ∧ ¬B) ∨ ¬A)          Dist
+     ((B ∨ A) ∧ (B ∨ ¬B)) ∧ (¬A ∨ (A ∧ ¬B))          Comm
+     ((B ∨ A) ∧ (B ∨ ¬B)) ∧ ((¬A ∨ A) ∧ (¬A ∨ ¬B))   Dist
+
+The result can be simplified using (Simp):
+
+     (B ∨ A) ∧ ((¬A ∨ A) ∧ (¬A ∨ ¬B))                Simp
+     (B ∨ A) ∧ (¬A ∨ ¬B)                             Simp
+

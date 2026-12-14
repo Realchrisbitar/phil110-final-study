@@ -1,0 +1,36 @@
+1. Our goal today is to rigorously define our formal language SL. In general, to specify a language, we need to provide:
+(a) A vocabulary for the language;
+(b) A grammar for the language; and
+(c) A way to interpret the meaning of every grammatical sentence of the language
+Thefirsttwotasksarethetasksofspecifyingasyntaxforthelanguage. Thefinaltaskisthetaskofspecifyingasemantics
+for the language.
+Syntax for SL
+2. The vocabulary of SL includes the following symbols:
+(a) An infinite number of statement letters (uppercase letters, with subscripts, if desired):
+A,B,C,...,Y,Z,A1,B1,C1,. ..,Z1,A2,. . .
+(b) Our five logical operators:
+¬,∧,∨,→,↔
+(c) Parentheses:
+( , )
+Nothing else is included in the vocabulary of SL.
+3. Any sequence of the symbols from the vocabulary of SL is an expression. However, not all expressions are grammatical
+sentences. We define a sentence of SL with the following rules:
+Rules for Sentences
+SL) Any statement letter is, by itself, a sentence.
+¬) If ‘A’ is a sentence, then ‘¬A’ is a sentence.
+∧) If ‘A’ and ‘B’ are sentences, then ‘(A∧ B)’ is a sentence.
+∨) If ‘A’ and ‘B’ are sentences, then ‘(A∨ B)’ is a sentence.
+→) If ‘A’ and ‘B’ are sentences, then ‘(A→ B)’ is a sentence.
+↔) If ‘A’ and ‘B’ are sentences, then ‘(A↔ B)’ is a sentence.
+−) Nothing else is a sentence.
+4. We build sentences of SL up by progressively appealing to these rules, one after the other. With the rules, we can define
+some other important syntactic notions.
+(a) A non-atomic sentence’s main operator is just the operator associated with the last rule which would have to be
+appealed to, were we building the sentence up by appealing to the rules in this way.
+(b) ‘B’ is a subsentence of ‘A’ iff, in the course of building up ‘A’ by applying the rules for sentences, we would first
+have to build up the sentence ‘B’.
+(c) The scope of a logical operator (in a sentence) is the sub-sentence for which that operator is the main operator.
+5. A convention: we allow ourselves to drop the outermost parenthases, and to use square brackets, ‘[, ]’, to improve
+readability.
+23
+6. Syntax for SL 1 · phil 110 · 9/8/2026

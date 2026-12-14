@@ -1,0 +1,52 @@
+     H17 / Predicate Logic: Translation / PHIL 110
+
+     Four Important Statement Forms
+1. Here are four important statement forms, and their translation into PL:
+
+                                    (A)     All Fs (in the domain) are Gs              :   ∀x( Fx → Gx)
+                                    (E)     No Fs (in the domain) are Gs               :   ∀x( Fx → ¬ Gx)
+                                     (I)    Some Fs (in the domain )are Gs             :   ∃x( Fx ∧ Gx)
+                                    (O)     Some Fs (in the domain) are not Gs         :   ∃x( Fx ∧ ¬ Gx)
+
+     (a)   Remember: any quantified claim in PL (a sentence of the form ∀x Ax or ∃x Ax) is made relative to a domain.
+             ◃   ‘∀x Ax’ says that everything in the domain makes Ax true.
+             ◃   ‘∃x Ax’ says that something in the domain makes Ax true.
+
+2. A general strategy for translating English claims into PL: find a statement which means the same thing as the statement
+   you want to translate, but which has one of the four forms above. Then, use the translations provided above, making
+   the appropriate substitutions for ‘ F’ and ‘ G’.
+       ◃   Note: F and G might be complex properties/relations.
+3.   Consider this symbolization key:
+
+                                            domain : all people
+                                            F      :        is funny          S    :       is shy
+                                            T      :        is tall           Q    :       is quirky
+
+     Then, using the procedure above, we can get the following translations:
+       ◃   Everyone tall is shy : ∀x(T x → S x)
+                 (The statement has the form (A), with Fx = x is tall, and Gx = x is shy)
+       ◃   No quirky people are funny : ∀y(Q y → ¬F y)
+                 (The statement has the form (E), with Fx = x is quirky, and Gx = x is funny)
+       ◃   Any shy quirky person is funny : ∀x[(S x ∧ Q x) → F x]
+                 (The statement has the form (A), with Fx = x is shy and quirky, and Gx = x is funny)
+       ◃   Some tall people are shy : ∃w(T w ∧ S w)
+                 (The statement has the form (I), with Fx = x is tall, and Gx = x is shy)
+       ◃   No tall people are either funny or quirky : ∀x[T x → ¬(F x ∨ Q x)]
+                 (The statement has the form (E), with Fx = x is tall, and Gx = x is either funny or quirky)
+       ◃   Some tall people are neither funny nor shy : ∃z [T z ∧ ¬(F z ∨ S z )]
+                 (The statement has the form (I), with Fx = x is tall, and Gx = x is neither funny nor shy)
+       ◃   Some tall people are funny and some are not : ∃x(T x ∧ F x) ∧ ∃x(T x ∧ ¬F x)
+                 (The statement is a conjunction of a statement of the form (I) and a statement of the form (O), where in both
+                 cases Fx = x is tall and Gx = x is funny)
+       ◃   If every quirky person is funny, then no quirky person is shy : ∀x(Q x → F x) → ∀y(Q y → ¬S y)
+                 (The statement is a conditional whose antecedent has the form (A) and whose consequent has the form (E))
+       ◃   There are unfunny tall people if and only if some tall person is shy : ∃x(T x ∧ ¬F x) ←
+                                                                                                 → ∃y(T y ∧ S y)
+                 (The statement is a biconditional whose left-hand-side has the form (O) and whose right-hand-side has the
+                 form (I))
+
+
+                                                                           109
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 109
+

@@ -1,0 +1,239 @@
+Additional Exercises 1 / PL Translation / PHIL 110
+
+A. Using this symbolization key:
+
+                                                   domain : all American politicians
+                                                      Dx :         x is a Democrat
+                                                      Rx :         x is a Republican
+                                                      Cx :         x is conservative
+                                                      Lx :         x is liberal
+                                                      Px :         x is President
+                                                        e : Elizabeth Warren
+                                                        j : Joe Biden
+                                                        d : Donald Trump
+                                                       m : Mike Pence
+
+translate the following sentences into PL:
+
+    1. Donald Trump is a conservative Republican
+
+
+
+    2. Elizabeth Warren is liberal if Biden is
+
+
+    3. Joe Biden is a liberal Democrat only if Elizabeth Warren is.
+
+
+
+   4. Joe Biden is a Democrat, unless he’s a Republican
+
+
+    5. Mike Pence is neither liberal nor President.
+
+
+
+   6. If Donald Trump isn’t President, then Mike Pence is.
+
+
+    7. Neither Joe Biden nor Elizabeth Warren are Republicans.
+
+
+
+    8. Some Democrat politicians are conservative
+
+
+
+   9. Some Republican politicians are liberal
+
+
+  10. Some politicians are neither liberal nor conservative
+
+
+
+
+                                                                      111
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 111
+Additional Exercises 1 / PL Translation / PHIL 110
+
+
+
+B. Using the following symbolization key:
+
+                                                       domain : all jellybeans
+                                                          Bx :           x is black
+                                                          Rx :           x is red.
+
+
+translate these sentences of English into PL:
+
+    1. All jellybeans are black
+
+
+    2. Some jellybeans are black
+
+
+    3. No jellybean is black
+
+
+   4. Some jellybeans are black and some are red
+
+
+    5. If all jellybeans are black, then none are red
+
+
+
+C. Using the following symbolization key:
+
+                                                    domain : all foods
+                                                       Jx :          x is a jellybean
+                                                       Bx :          x is black
+                                                       Rx :          x is red.
+
+
+translate these sentences of English into PL:
+
+    1. All jellybeans are black
+
+
+    2. Some jellybeans are black
+
+
+    3. No jellybean is black
+
+
+   4. Some jellybeans are black and some are red
+
+
+    5. If all jellybeans are black, then none are red
+
+
+
+
+                                                                      112
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 112
+Additional Exercises 1 / PL Translation / PHIL 110
+
+
+
+D. Using the following symbolization key:
+
+                                                    domain : all people
+                                                       Dx :          x is at the door.
+                                                       Hx :          x is honest.
+                                                       Lx :          x is likable
+                                                       Px :          x is a politician
+                                                         h : Harrington
+
+translate these sentences of English into PL:
+
+    1. All politicians are honest
+
+
+    2. No politicians are honest
+
+
+
+    3. Some politicians are honest
+
+
+   4. Some politicians are not honest
+
+
+
+    5. No honest politician is likable.
+
+
+
+   6. Some honest politician is at the door.
+
+
+    7. There are no honest politicians.
+
+
+
+    8. A politician is likeable only if they’re not honest.
+
+
+   9. Harrington’s dishonest if anyone is.
+
+
+
+  10. If every politician is likable, then no politician is honest.
+
+
+   11. Some politicians are honest, but none are likable.
+
+
+
+   12. A likable politician is not honest.
+
+
+
+
+                                                                      113
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 113
+Additional Exercises 1 / PL Translation / PHIL 110
+
+
+
+E. Using this symbolization key:
+
+                                                   domain : all mammals
+                                                      Lx :         x is a lion.
+                                                      Fx :         x is ferocious.
+                                                      Tx :         x is a tiger
+                                                      Ax :         x is best avoided
+                                                        b : Bruce Willis
+                                                        d : Danny DeVito
+
+translate these sentences of English into PL:
+
+    1. Lions are ferocious
+
+
+
+    2. Lions are ferocious, but tigers are not.
+
+
+    3. Ferocious lions are best avoided.
+
+
+
+   4. Lions and tigers are ferocious.
+
+
+    5. An honest politician is not likable.
+
+
+
+   6. Some, but not all, tigers are ferocious.
+
+
+    7. Danny DeVito and ferocious lions are best avoided.
+
+
+
+    8. Bruce Willis is not ferocious, but he is best avoided.
+
+
+   9. No tigers are ferocious.
+
+
+
+  10. Danny DeVito is a ferocious lion, unless he’s a tiger.
+
+
+
+   11. Bruce Willis is neither a lion nor a tiger, but he is best avoided if he’s ferocious.
+
+
+
+
+                                                                      114
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 114
+

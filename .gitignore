@@ -1,0 +1,4 @@
+.DS_Store
+*.wav
+# The student's own handwritten submission scans carry her name; kept local only.
+canvas/her-submissions/*__submitted__*

@@ -1,0 +1,58 @@
+                                 summary of natural deduction rules
+
+
+
+         Assumption                    Conditional Introduction (→ I )     Negation Introduction (¬I )
+                                                      A                               A
+ ◃          A                                        ..                              ..
+                                                      .                               .
+                                                     B                               ⊥
+                                        ◃        A→ B                      ◃     ¬A
+Conjunction Introduction (∧I )
+       A
+                                       Conditional Elimination (→ E)       Negation Elimination (¬E)
+       B                                         A→ B                                ¬A
+ ◃     A∧ B                                      A                                   ..
+                                                                                      .
+                                        ◃        B                                   ⊥
+Conjunction Elimination (∧E)
+                                                                           ◃     A
+       A∧ B
+                                         Biconditional Introduction
+ ◃     A                                            → I)
+                                                   (←
+ ◃     B                                              A                  Contradiction Introduction (⊥I )
+                                                     ..                          A
+                                                      .
+Disjunction Introduction (∨I )                                                   ¬A
+                                                     B
+       A                                                                   ◃     ⊥
+                                                      B
+ ◃     A∨ B                                          ..
+                                                      .
+ ◃     B∨ A                                                              Contradiction Elimination (⊥E)
+                                                     A
+                                        ◃        A←
+                                                  →B                             ⊥
+Disjunction Elimination (∨E)                                               ◃     A
+       A∨ B
+                                            Biconditional Elimination
+             A
+                                                      → E)
+                                                     (←
+            ..
+             .                                   A←
+                                                  →B
+            C                                    A
+             B                          ◃        B
+            ..
+             .                                   A←
+                                                  →B
+            C                                    B
+ ◃      C                               ◃        A
+
+
+
+
+                                                          50
+

@@ -1,0 +1,653 @@
+Sentential Logic
+Complete Truth Tables
+
+
+
+
+phil 110
+September 18th, 2026
+Outline
+
+
+
+  Semantics for SL
+
+
+  Semantic Notions
+     Entailment
+     Satisfiability
+     Tautologies and Contradictions
+
+
+
+
+                                      3
+The Meaning of ‘¬’
+
+
+
+
+                     A ¬A
+                     T F
+                     F T
+
+
+
+
+                            4
+The Meaning of ‘∧’
+
+
+
+
+                     A   B A∧ B
+                     T   T  T
+                     T   F  F
+                     F   T  F
+                     F   F  F
+
+
+
+
+                                  5
+The Meaning of ‘∨’
+
+
+
+
+                     A   B A∨ B
+                     T   T  T
+                     T   F  T
+                     F   T  T
+                     F   F  F
+
+
+
+
+                                  6
+The Meaning of ‘→’
+
+
+
+
+                     A   B A→ B
+                     T   T  T
+                     T   F  F
+                     F   T  T
+                     F   F  T
+
+
+
+
+                                  7
+The Meaning of ‘↔’
+
+
+
+
+                     A   B A→ B
+                     T   T  T
+                     T   F  F
+                     F   T  F
+                     F   F  T
+
+
+
+
+                                  8
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+
+
+
+
+                                                  9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P      Q                        (P ∧ Q)
+
+             P                                P     Q
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P      Q[F]                     (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)[F]
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               9
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)[T]
+
+             ¬P[F] Q[F]                       (P ∧ Q)[F]
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               9
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+
+
+
+                                  10
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P Q       ¬ P ∧ Q
+
+
+
+
+                                            10
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬ P ∧ Q
+                        T   T
+                        T   F
+                        F   T
+                        F   F
+
+
+
+
+                                            11
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬ P ∧ Q
+                        T   T       T   T
+                        T   F       T   F
+                        F   T       F   T
+                        F   F       F   F
+
+
+
+
+                                            12
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬   P ∧ Q
+                        T   T     F   T   T
+                        T   F     F   T   F
+                        F   T     T   F   T
+                        F   F     T   F   F
+
+
+
+
+                                              13
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬   P   ∧   Q
+                        T   T     F   T   F   T
+                        T   F     F   T   F   F
+                        F   T     T   F   T   T
+                        F   F     T   F   F   F
+
+
+
+
+                                                  14
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                       P Q        ¬ P   ∧   Q
+                       T T        F T   F   T
+                       T F        F T   F   F
+                       F T        T F   T   T
+                       F F        T F   F   F
+
+
+
+
+                                                15
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+
+
+
+                                    16
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P Q          ¬ (P ∧ Q)
+
+
+
+
+                                                16
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T
+                       T   F
+                       F   T
+                       F   F
+
+
+
+
+                                                17
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T          T    T
+                       T   F          T    F
+                       F   T           F   T
+                       F   F           F   F
+
+
+
+
+                                                18
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P   ∧ Q)
+                       T   T          T    T T
+                       T   F          T    F F
+                       F   T           F   F T
+                       F   F           F   F F
+
+
+
+
+                                                  19
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T        F T T T
+                       T   F        T T F F
+                       F   T        T F F T
+                       F   F        T F F F
+
+
+
+
+                                                20
+Truth-functionality
+
+
+
+    • In SL, the truth-value of non-atomic sentences is a function
+      of the truth-values of the atomic sentences appearing
+      therein.
+
+
+
+
+                                                                     21
+Truth-functionality
+
+
+
+    • In SL, the truth-value of non-atomic sentences is a function
+      of the truth-values of the atomic sentences appearing
+      therein.
+    • That’s because the operators of SL are truth-functional.
+
+
+
+
+                                                                     21
+Truth-functionality
+
+
+
+    • In SL, the truth-value of non-atomic sentences is a function
+      of the truth-values of the atomic sentences appearing
+      therein.
+    • That’s because the operators of SL are truth-functional.
+    ◃ In order to know the truth-value of ‘¬ A’, you only need to
+      know the truth-value of ‘ A’. You don’t need to know what
+      ‘A’ means.
+
+
+
+
+                                                                     21
+Truth-functionality
+
+
+
+    • In SL, the truth-value of non-atomic sentences is a function
+      of the truth-values of the atomic sentences appearing
+      therein.
+    • That’s because the operators of SL are truth-functional.
+    ◃ In order to know the truth-value of ‘¬ A’, you only need to
+      know the truth-value of ‘ A’. You don’t need to know what
+      ‘A’ means.
+    • Not all sentential operators are truth-functional like this.
+
+
+
+                                                                     21
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+
+
+
+
+                                            22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B”
+
+
+
+
+                                            22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+
+
+
+
+                                            22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B”...
+
+
+
+
+                                            22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B”...
+    ◃ The tides come in because the moon exerts a gravitational
+      force on the ocean
+
+
+
+
+                                                                  22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B”...
+    ◃ The tides come in because the moon exerts a gravitational
+      force on the ocean
+
+
+
+
+                                                                  22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B”...
+    ◃ The tides come in because the moon exerts a gravitational
+      force on the ocean
+    ◃ Snow is white because grass is green
+
+
+
+
+                                                                  22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B”...
+    ◃ The tides come in because the moon exerts a gravitational
+      force on the ocean
+    ◃ Snow is white because grass is green
+
+
+
+
+                                                                  22
+Truth-functionality
+
+
+
+
+    • Suppose both ‘ A’ and ‘B’ are true.
+    • Then, “Both A and B” must be true.
+    • But: “ A because B” could be true and could be false.
+    ◃ The tides come in because the moon exerts a gravitational
+      force on the ocean
+    ◃ Snow is white because grass is green
+
+
+
+
+                                                                  22
+Valuations
+
+
+
+
+    • Because the operators of SL are truth-functional, all we
+      need in order to say whether the sentences of SL are true or
+      false is a valuation.
+
+
+
+
+                                                                     23
+Valuations
+
+
+
+
+    • Because the operators of SL are truth-functional, all we
+      need in order to say whether the sentences of SL are true or
+      false is a valuation.
+
+         A valuation is an assignment of truth-values (true
+         or false) to the statement letters of SL.
+
+
+
+
+                                                                     23
+

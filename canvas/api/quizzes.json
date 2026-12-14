@@ -1,0 +1,5 @@
+{
+ "error": 404,
+ "path": "/api/v1/courses/168701/quizzes?per_page=100",
+ "partial": []
+}

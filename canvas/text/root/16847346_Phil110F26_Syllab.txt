@@ -1,0 +1,183 @@
+                            PHIL 110: Introduction to Logic
+                                                            Fall 2026
+
+Meeting                            TTHF, 4:00-4:50 p.m.
+Course location                    Candler Library 121
+Instructor                         Abolfazl Jafari Khaneh
+Email                              Ajafar5@emory.edu
+Office hours                       Bowden Hall 313, TTHF, 5:00-6:00 p.m.
+
+
+Course Description
+Logic is the systematic study of correct reasoning. We make arguments whenever we offer reasons for accepting a claim, and
+logic asks whether a conclusion really follows from those reasons and why. Historically, logic has been associated both with
+logos - reason, discourse, or account - and with the idea of an organon, an instrument of inquiry. These associations point to
+broader questions behind formal logic: how are reasoning and the means for expressing our thoughts related? What is the
+relation between language and truth?
+We will study deductive reasoning through two formal systems, Sentence Logic and Predicate Logic. We will learn to
+represent ordinary-language statements and arguments in formal languages and to evaluate them using truth tables,
+interpretations, and natural-deduction proofs. The course is introductory and presupposes no previous study of logic or
+college-level mathematics.
+PHIL 110 satisfies Emory University's Mathematics and Quantitative Reasoning (MQR) requirement.
+
+Course Objectives
+Making Sense of Logic
+ • Distinguish form (necessity) from content (contingency) and understand how formal proofs investigate the relations
+   among language, truth, and inference.
+Learning the Logical Systems
+ • Translate ordinary-language statements and arguments into Sentence Logic and Predicate Logic.
+ • Use truth tables and interpretations to test validity and related logical properties.
+ • Work with predicates, relations, quantifiers, and overlapping quantifier structures.
+ • Construct natural-deduction proofs in Sentence Logic and Predicate Logic.
+ • Diagnose errors, revise unsuccessful attempts, and explain the reasoning behind a solution.
+
+Required Text and Course Materials
+Required text: forall x: An Introduction to Formal Logic - The Pitt Edition. Chapter numbers in this syllabus refer to the Pitt
+Edition. The textbook will be available as a PDF through Canvas.
+I prefer to keep the course as paperless as possible. Readings, Problem Sets, handouts, and other course materials will
+normally be provided electronically through Canvas. Students therefore need reliable access to an electronic device capable
+of opening Canvas and reading PDF files. If working electronically is not possible, you can write to me, and I will print them
+out for you. A closely related printed edition, forall x: Calgary, is also available from Amazon; because our official text is the
+Pitt Edition, the chapter assignments on Canvas remain authoritative. Printed forall x: Calgary on Amazon.
+Additional handouts and practice materials will be posted online throughout the semester.
+
+How the Course Works
+Students are expected to read the assigned material before each class and come prepared to work with it. Most meetings
+combine a brief explanation of the main concepts or rules, worked examples, and individual or collaborative problem solving.
+Handouts will regularly organize explanations, provide additional examples, and guide in-class practice. Logic is cumulative,
+so regular engagement with the readings, handouts, and exercises is much more effective than trying to learn the material
+shortly before an exam. Because learning logic requires trying out ideas and revising unsuccessful attempts, we should give
+one another room to make mistakes, ask questions, and work through difficulties without embarrassment.
+
+
+                                                                1
+                                                                                  PHIL 110 | INTRODUCTION TO LOGIC | FALL 2026
+
+
+
+Course Requirements and Assessment
+Problem Sets - 30%
+There will be seven Problem Sets, one corresponding to each major unit of the course. The main purpose of the sets is
+sustained engagement with the material. What I care about most is the effort you put into solving the problems and the
+seriousness with which you engage with them. Correct answers matter, but getting every problem right on the first attempt is
+not the point: working through difficult problems, showing your reasoning, and making a serious attempt are central parts of
+learning logic.
+Problem Sets are normally due Sunday at 11:59 p.m. through Canvas. You are encouraged to discuss problems and
+approaches with classmates, but each student must prepare and submit their own work and should be able to explain the
+reasoning behind it. Your lowest Problem Set grade will be dropped.
+Biweekly Quizzes - 25%
+There will be six short in-person quizzes, normally on Fridays. Quizzes are graded Pass/Fail. A Pass indicates satisfactory
+command of the central material assessed and receives full credit. One failed quiz will not be counted toward your final
+grade. Quizzes are regular checkpoints on your independent understanding; they complement the longer, collaborative
+engagement encouraged on Problem Sets. Quizzes are in person and on paper.
+Midterm and Final Examinations - 30%
+The in-person Midterm Examination is Friday, October 16 and counts for 10%. It covers the first half of the course through
+Natural Deduction for Sentence Logic. The in-person Final Examination is Tuesday, December 15 and counts for 20%. It
+emphasizes the second half of the course, although later material presupposes concepts and techniques introduced earlier.
+Practice and review sessions precede both examinations. Both exams are in person and on paper.
+Participation and In-Class Work - 15%
+Participation includes arriving prepared, working seriously on in-class exercises, active listening, asking or answering
+questions where appropriate, and contributing to collaborative work. Participation does not require speaking frequently in
+class; different ways of engaging with the material are welcome. Attendance is expected because much of the course consists
+of guided practice, but justified absences will not lower your participation grade.
+
+Absences, Deadlines, Make-Ups, and Retakes
+The course is intended to allow reasonable flexibility. If any justified situation affects attendance or a deadline, contact me as
+soon as reasonably possible. You do not need to disclose more personal information than is necessary. We can arrange an
+extension or resubmission for a Problem Set, or a make-up for a missed quiz or examination.
+
+AI and Academic Integrity
+AI tools may be used as supplements to your learning, but not as substitutes for understanding the material yourself. They
+may help clarify a difficult idea, generate examples, or check your understanding after you make your own attempt. If AI
+contributes substantially to submitted work, briefly acknowledge how you used it. You remain responsible for the correctness
+of what you submit and should be able to explain your reasoning. AI and other outside assistance cannot be used during
+quizzes or examinations.
+All work is governed by the Emory Undergraduate Academic Honor Code. Emory's general AI guidance is also available
+online.
+
+Accessibility
+Students seeking disability-related accommodations should register with Emory's Department of Accessibility Services and
+share their accommodation letter with me so that we can implement the approved accommodations. Department of
+Accessibility Services.
+This syllabus may be revised as needed to meet the learning goals of the course. Necessary changes will be announced in class and
+updated on Canvas.
+
+
+
+
+                                                                2
+                                                                                 PHIL 110 | INTRODUCTION TO LOGIC | FALL 2026
+
+
+
+Course Schedule
+Complete the assigned reading before the corresponding class meeting and come prepared to work with it. Chapter numbers
+refer to the Pitt Edition; additional material will be posted on Canvas.
+ #       Date      Topic                                                                  Reading / assignment
+                   UNIT I - KEY NOTIONS OF LOGIC                                          Chapters 1-3
+ 1      Th 8/27    Course Introduction                                                    Syllabus
+ 2       F 8/28    Basic Concepts of Logic: Arguments and Validity                        Chs. 1-2
+ 3       T 9/1     Basic Concepts of Logic: Other Logical Notions                         Ch. 3
+        Sun 9/6    Problem Set 1 due - Unit I                                             Canvas, 11:59 p.m.
+                   UNIT II - SENTENCE LOGIC                                               Chapters 4-7
+ 4       Th 9/3    Basic Concepts of Logic: Validity and Formal Validity                  Ch. 4
+ 5        F 9/4    Sentence Logic: Translation                                            Ch. 5
+ 6        T 9/8    Sentence Logic: Syntax 1                                               Ch. 6
+ 7       Th 9/10   Sentence Logic: Syntax 2                                               Ch. 7
+ 8       F 9/11    Review and Practice: Chs. 4-7                                          Quiz 1
+        Sun 9/13   Problem Set 2 due - Unit II
+                   UNIT III - SEMANTICS FOR SENTENCE LOGIC                                Chapters 8-11; supplementary
+                                                                                          material
+  9      T 9/15    Sentence Logic: Semantics 1                                            Ch. 8
+ 10      Th 9/17   Sentence Logic: Semantics 2                                            Ch. 9
+ 11      F 9/18    Sentence Logic: Validity 1                                             Ch. 10
+ 12      T 9/22    Sentence Logic: Validity 2                                             Ch. 11
+ 13      Th 9/24   Venn Diagrams                                                          Canvas handout
+ 14      F 9/25    Natural Deduction for Sentence Logic 1                                 Ch. 15; Quiz 2
+        Sun 9/27   Problem Set 3 due - Unit III
+                   UNIT IV - NATURAL DEDUCTION FOR SENTENCE LOGIC                         Chapters 16-20
+ 15     T 9/29     Natural Deduction for SL 2                                             Ch. 16
+ 16     Th 10/1    Natural Deduction for SL 3                                             Ch. 17
+ 17     F 10/2     Natural Deduction for SL 4                                             Ch. 18
+ 18     T 10/6     Natural Deduction for SL 5                                             Ch. 19
+ 19     Th 10/8    The Correctness and Completeness of Sentence Logic                     Ch. 20
+ 20     F 10/9     Review and Practice: Chs. 18-20                                        Quiz 3
+       Sun 10/11   Problem Set 4 due - Unit IV
+        T 10/13    No Class - Fall Break
+ 21     Th 10/15   Midterm Review and Practice: Chs. 1-11 and 15-20
+ 22     F 10/16    MIDTERM EXAMINATION                                                    In class
+                   UNIT V - PREDICATE LOGIC                                               Chapters 21-24
+ 23     T 10/20    Predicate Logic: Introduction                                          Ch. 21
+ 24     Th 10/22   Predicate Logic: Translation                                           Ch. 22
+ 25     F 10/23    Review and Practice: Chs. 21-22                                        Quiz 4
+ 26     T 10/27    Predicate Logic: Overlapping Quantifiers and Syntax 1                  Ch. 23
+ 27     Th 10/29   Predicate Logic: Overlapping Quantifiers and Syntax 2                  Ch. 24
+ 28     F 10/30    Review and Practice: Chs. 21-24
+        Sun 11/1   Problem Set 5 due - Unit V
+                   UNIT VI - SEMANTICS FOR PREDICATE LOGIC                                Chapters 25-29
+ 29      T 11/3    Predicate Logic: Syntax and Semantics                                  Ch. 25
+ 30     Th 11/5    Predicate Logic: Semantics                                             Ch. 26
+ 31      F 11/6    Predicate Logic: Validity 1                                            Ch. 27; Quiz 5
+ 32     T 11/10    Predicate Logic: Validity 2                                            Ch. 28
+ 33     Th 11/12   Predicate Logic: Validity 3                                            Ch. 29
+ 34     F 11/13    Review and Practice: Chs. 25-29
+       Sun 11/15   Problem Set 6 due - Unit VI
+                   UNIT VII - NATURAL DEDUCTION FOR PREDICATE LOGIC                       Chapters 30-34
+ 35      T 11/17   Natural Deduction for Predicate Logic 1                                Ch. 30
+ 36     Th 11/19   Natural Deduction for Predicate Logic 2                                Ch. 31
+ 37      F 11/20   Natural Deduction for Predicate Logic 3                                Ch. 32; Quiz 6
+ 38      T 11/24   Natural Deduction for Predicate Logic 4                                Ch. 33
+        Th 11/26   No Class - Thanksgiving Recess
+        F 11/27    No Class - Thanksgiving Recess
+ 39     T 12/1     Natural Deduction for Predicate Logic 5                                Ch. 34
+ 40     Th 12/3    TBA / Further Material                                                 Canvas
+ 41     F 12/4     Review and Practice: Chs. 30-34
+        Sun 12/6   Problem Set 7 due - Unit VII                                           Canvas, 11:59 p.m.
+ 42      T 12/8    Final Exam Practice and Comprehensive Review: Chs. 1-11 and 15-34
+       Tue 12/15   FINAL EXAMINATION
+
+
+
+
+                                                                     3
+

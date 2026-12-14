@@ -1,0 +1,189 @@
+     4. Validity and Formal Validity · phil 110 · 9/3/2026
+
+     Argument Forms
+1. Consider these arguments:
+
+
+     John went to the store unless it rained Tabitha will be late unless she hurries        The test is Friday unless I’m mistaken
+     It didn’t rain                             Tabitha won’t hurry                         I’m not mistaken
+∴    John went to the store                 ∴   Tabitha will be late                   ∴    The test is Friday
+
+     Each of these arguments is valid; and they appear to be valid for the same reason. Notice: they all share the following
+     form:
+
+                                                       A unless B
+                                                       It is not the case that B
+                                                  ∴    A
+2. Moreover, it seems like recognizing the form of these arguments is all that it takes to see that they are valid. Indeed, it
+   seems that we can tell that any argument with any of the following forms must be valid, no matter which sentences we
+   plug in for ‘ A’ and ‘B’:
+
+            If A, then B                               Either A or B                               Both A and B
+            A                                          It is not the case that A              ∴    A
+       ∴    B                                     ∴    B
+
+3.   Let’s think more carefully about argument forms.
+     (a)   A variable is just a place-holder for which you can substitute some kind of expression. For instance: we could use
+           ‘x’ as a variable for which you can substitute a number, as in: ‘f (x) = x 2 ’. Or we could use ‘x’ and ‘y’ as variables
+           for which you can substitute names, as in: ‘x loves y’. And, in this class, we will use calligraphic letters like ‘ A’ and
+           ‘B’ as variables for which you can substitute statements, as in: ‘If A, then B.’
+     (b)   Some things can take the place of a variable, and other things cannot. So, when we use a variable, we should be
+           clear about which kinds of things can take the place of that variable, and which cannot. For the calligraphic letters
+           ‘A’, ‘ B’, and ‘ C’, the only things that can take their place is statements. We say that the things which can take the
+           place of a variable are in its range—or, we say that the variable ranges over those things. So, as we’re using it in this
+           class, ‘ A’ ranges over statements.
+     (c)   A statement form is a string of words containing variables such that, if you replace the variable with something in
+           its range, then you get a statement. For instance, ‘It is both the case that A and B’ is a statement form, since, if we
+           replace ‘ A’ with ‘Eli is hungry’ and ‘ B’ with ‘Bob is sad’, we get the statement ‘It is both the case that Eli is hungry
+           and Bob is sad’, which is a statement. For another: if ‘x’ and ‘y’ are variables ranging over names, then ‘x loves y’
+           is a statement form, since, if we replace ‘x’ with ‘Sabeen’, and ‘y’ with ‘Matthew’, then we get the statement ‘Sabeen
+           loves Matthew’. However, if ‘x’ and ‘y’ range over names, then ‘It is both the case that x and y’ is not a statement
+           form, since ‘It is both the case that Bob and Mary’ is not a statement.
+     (d)   An argument form is just a collection of statement forms, at most one of which is labeled as the conclusion, and
+           the rest of which are labeled as the premises. For instance, each of the following are argument forms:
+
+                 x loves y                                 Either A or B                           x is the brother of y
+            ∴    y loves x                            ∴    Both A and B                        ∴   y is the brother of x
+
+
+
+                                                                    15
+     There’s something wrong with each of these argument forms. They are each invalid. We’ve defined validity for argu-
+     ments—but what does it mean to call an argument form valid or invalid?
+
+
+     Validity of Argument Forms
+4.   To define the notion of validity for argument forms, let’s first define the notion of a substitution instance.
+     (a)   Take a statement form, and uniformly replace its variables with anything in the range of those variables. What you
+           get is a substitution instance of that statement form. For instance: ‘If Eli is hungry, then Barcelona is in France’ is
+           a substitution instance of ‘If A, then B’.
+     (b)   Similarly, take an argument form, and uniformly replace its variables with anything in the range of those variables.
+           What you get is a substitution instance of that argument form. For instance, if ‘P ’ and ‘Q ’ are variables ranging
+           over kinds, and ‘S ’ is a variable ranging over people, then the argument on the left is a substitution instance of the
+           argument form in the center.
+
+                 All people are mortal                        All P s are Q                        All people are mortal
+                 Socrates is a person                         S is a P                             Socrates is a person
+             ∴   Socrates is mortal                       ∴   S is Q                          ∴    Aristotle is mortal
+
+           Notice that we have to replace each occurrence of the variable with the same thing. The argument on the right
+           above is not a substitution instance of the argument form in the center. For, in the second premise of that argument,
+           we replaced ‘S ’ with ‘Socrates’—but, in the conclusion, we replaced ‘S ’ with ‘Aristotle’.
+     (c)   Now, an argument form is valid if and only if there’s no substitution instance of it with all true premises and a false
+           conclusion. If there is a substitution instance of the argument form with all true premises and a false conclusion,
+           then the argument form is invalid.
+
+                                   An argument form is valid if and only if there is no substitution
+                                   instance of it with all true premises and a false conclusion.
+
+                                   An argument form is invalid if and only if there is some substitution
+                                   instance of it with all true premises and a false conclusion.
+
+5. To prove that an argument form is invalid, then, it is enough to provide a single substitution instance which has all true
+   premises and a false conclusion.
+
+
+     Validity of Arguments and Validity of Argument Forms
+6. The validity of argument forms is very different from the validity of arguments. What is the connection between them?
+     (a)   For now, I will assert—but not attempt to persuade you of—the following bold and provocative and completely
+           non-obvious claim: if an argument has a valid form, then it is a valid argument.
+     (b)   Note: distinguish this true claim from the following, false and pernicious claim: if an argument has an invalid
+           form, then it is an invalid argument. This is not true. Any two-premise argument has the following invalid form:
+           A, B ∴ C. But not every two-premise argument is invalid.
+7. If every argument with a valid form is valid, then this means that, if we can prove that an argument has a valid form, we
+   can prove that it is valid. But how can we prove that an argument form is valid? Doesn’t this require us to consider every
+   possible substitution instance? And aren’t there infinitely many possible substitution instances of an argument form?
+
+
+
+
+                                                                  16
+the validity of arguments and the validity of argument forms · exercises
+
+
+A. Which of the following are substitution instances of the statement form
+
+                                                   if x loves y, then y loves x
+
+where x and y range over names?
+
+     1. If Bob loves Mary, then John loves Suzy.
+     2. If Bob loves Bob, then Bob loves Bob.
+     3. If Janice loves Jeremy, then Janice loves Jeremy.
+     4. If Bob loves Mary, then nobody loves anybody else.
+
+     5. If Robin loves Zelda, then Zelda loves Robin.
+
+
+
+B. Which of the arguments below have the following form?
+
+                                               If A, then both B and C
+                                               It is not the case that both A and B
+                                          ∴    It is not the case that C.
+
+
+       If today is Sunday, then both tomorrow is Monday and yesterday is Saturday.
+       It is not the case that both today is Sunday and yesterday is Saturday.
+ ∴     It is not the case that yesterday is Saturday.
+
+
+       If Rand Paul is a Senator, then both Paul Ryan is a Senator and Marsha Brady is a Senator.
+       It is not the case that both Paul Ryan is a Senator and Marsha Brady is a Senator.
+ ∴     It is not the case that Rand Paul is a Senator.
+
+
+       If I will sleep in, then both I will miss my appointment and I will not have time to study.
+       It is not the case that both I will sleep in and I will miss my appointment.
+ ∴     It is not the case that I will not have time to study.
+
+
+       If I live in Manhattan, then both I live in New York City and I live in New York State.
+       It is not the case that both I live in Manhattan and I live in New York City.
+ ∴     It is not the case that I live in New York State.
+
+
+
+
+                                                                17
+C. Do any of the following show you that this argument form is invalid? (If so, which?) Do any show you that this
+argument form is valid? (If so, which?)
+
+                                                                      All F s are G .
+                                                                      Some G s are H .
+                                                                ∴     Some F s are H .
+
+
+
+   1.   All senators are citizens.
+        Some citizens are unemployed.
+        ∴ Some senators are unemployed.
+
+
+
+   2.   No penguins are carnivores.
+        Some carnivores are mammals.
+        ∴ No penguins are mammals.
+
+
+
+   3.   All rectangles are polygons.
+        Some polygons are equilateral.1
+        ∴ Some rectangles are equilateral.
+
+
+
+   4.   All cats are animals.
+        Some dogs are animals.
+        ∴ Some cats are dogs.
+
+
+
+
+  1 A polygon is equilateral if and only if all of its sides are of the same length.
+
+
+
+
+                                                                            18
+

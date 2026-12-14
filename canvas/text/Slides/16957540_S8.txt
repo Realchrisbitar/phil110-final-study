@@ -1,0 +1,888 @@
+Sentential Logic
+Semantics
+
+
+
+phil 110
+September 15th, 2026
+           (¬P ∧ Q)    ¬(P ∧ Q)
+
+           ¬P   Q      (P ∧ Q)
+
+            P           P   Q
+
+
+                                  1
+Outline
+
+
+
+
+  The Language SL
+     Syntax for SL
+     Semantics for SL
+
+
+
+
+                        22
+Meaning
+
+
+
+
+    • Our guiding assumption: what it is to understand the
+      meaning of an expression is just to understand the
+      circumstances in which it is true
+
+
+
+
+                                                             23
+Meaning
+
+
+
+
+    • Our guiding assumption: what it is to understand the
+      meaning of an expression is just to understand the
+      circumstances in which it is true
+    • Parenthases just make syntactic structure explicit. They do
+      not make any contribution to meaning beyond that.
+
+
+
+
+                                                                    23
+Meaning
+
+
+
+
+    • Our guiding assumption: what it is to understand the
+      meaning of an expression is just to understand the
+      circumstances in which it is true
+    • Parenthases just make syntactic structure explicit. They do
+      not make any contribution to meaning beyond that.
+    • So: we must say what the meanings of the statements letters
+      are and what the meanings of the logical operators are
+
+
+
+
+                                                                    23
+The Meaning of the Statement Letters
+
+
+
+
+    • Each statement letter represents a statement in English.
+
+
+
+
+                                                                 24
+The Meaning of the Statement Letters
+
+
+
+
+    • Each statement letter represents a statement in English.
+    • The statement letter is true if and only if the statement in
+      English is true.
+
+
+
+
+                                                                     24
+The Meaning of ‘¬’
+
+
+
+    • A sentence with ‘¬’ as its main operator is called a negation.
+
+
+
+
+                                                                       25
+The Meaning of ‘¬’
+
+
+
+    • A sentence with ‘¬’ as its main operator is called a negation.
+
+                                 A ¬A
+                                 T F
+                                 F T
+
+
+
+
+                                                                       25
+The Meaning of ‘¬’
+
+
+
+    • A sentence with ‘¬’ as its main operator is called a negation.
+
+                                 A ¬A
+                                 T F
+                                 F T
+    • Note: ‘ A’ is not a sentence of SL
+
+
+
+
+                                                                       25
+The Meaning of ‘¬’
+
+
+
+    • A sentence with ‘¬’ as its main operator is called a negation.
+
+                                  A ¬A
+                                  T F
+                                  F T
+    • Note: ‘ A’ is not a sentence of SL
+        • we are using ‘A’ and ‘ B’ as variables ranging over the
+           sentences of SL
+
+
+
+                                                                       25
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+
+
+
+                                                            26
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+                           A   B A∧ B
+                           T   T
+                           T   F
+                           F   T
+                           F   F
+
+
+
+
+                                                            26
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+                           A   B A∧ B
+                           T   T  T
+                           T   F
+                           F   T
+                           F   F
+
+
+
+
+                                                            26
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+                           A   B A∧ B
+                           T   T  T
+                           T   F  F
+                           F   T
+                           F   F
+
+
+
+
+                                                            26
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+                           A   B A∧ B
+                           T   T  T
+                           T   F  F
+                           F   T  F
+                           F   F
+
+
+
+
+                                                            26
+The Meaning of ‘∧’
+
+
+
+    • A sentence whose main operator is ‘∧’ is known as a
+      conjunction.
+
+                           A   B A∧ B
+                           T   T  T
+                           T   F  F
+                           F   T  F
+                           F   F  F
+
+
+
+
+                                                            26
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+
+
+
+                                                            27
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+                           A   B A∨ B
+                           T   T
+                           T   F
+                           F   T
+                           F   F
+
+
+
+                                                            27
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+                           A   B A∨ B
+                           T   T  T
+                           T   F
+                           F   T
+                           F   F
+
+
+
+                                                            27
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+                           A   B A∨ B
+                           T   T  T
+                           T   F  T
+                           F   T
+                           F   F
+
+
+
+                                                            27
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+                           A   B A∨ B
+                           T   T  T
+                           T   F  T
+                           F   T  T
+                           F   F
+
+
+
+                                                            27
+The Meaning of ‘∨’
+
+
+
+    • A sentence whose main operator is ‘∨’ is known as a
+      disjunction.
+
+                           A   B A∨ B
+                           T   T  T
+                           T   F  T
+                           F   T  T
+                           F   F  F
+
+
+
+                                                            27
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                          A   B A→ B
+                          T   T
+                          T   F
+                          F   T
+                          F   F
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F
+                          F   T
+                          F   F
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T
+                          F   F
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T  T
+                          F   F
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T  T
+                          F   F  T
+
+
+
+
+                                                          28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                            A   B A→ B
+                            T   T  T
+                            T   F  F
+                            F   T  T
+                            F   F  T
+    • Note: this is the only binary operator which is not
+      symmetric.
+
+
+                                                            28
+The Meaning of ‘→’
+
+    • A sentence whose main operator is → is known as a
+      conditional.
+
+                           A   B A→ B
+                           T   T  T
+                           T   F  F
+                           F   T  T
+                           F   F  T
+    • Note: this is the only binary operator which is not
+      symmetric.
+        • ‘ A → B’ does not have the same meaning as ‘ B → A’
+
+                                                                28
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+
+
+
+                                                            29
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+                          A   B A→ B
+                          T   T
+                          T   F
+                          F   T
+                          F   F
+
+
+
+                                                            29
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F
+                          F   T
+                          F   F
+
+
+
+                                                            29
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T
+                          F   F
+
+
+
+                                                            29
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T  F
+                          F   F
+
+
+
+                                                            29
+The Meaning of ‘↔’
+
+
+
+    • A sentence whose main operator is ‘↔’ is known as a
+      biconditional.
+
+                          A   B A→ B
+                          T   T  T
+                          T   F  F
+                          F   T  F
+                          F   F  T
+
+
+
+                                                            29
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+
+
+
+
+                                                  30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P      Q                        (P ∧ Q)
+
+             P                                P     Q
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P      Q[F]                     (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)                         ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P     Q
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)
+
+             ¬P[F] Q[F]                       (P ∧ Q)[F]
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               30
+Determining the truth-value of a sentence of SL
+
+
+
+
+     • Suppose ‘P’ is true and ‘Q’ is false
+     • What are the truth-values of ‘¬P ∧ Q’ and ‘¬(P ∧ Q)’?
+
+             (¬P ∧ Q)[F]                      ¬(P ∧ Q)[T]
+
+             ¬P[F] Q[F]                       (P ∧ Q)[F]
+
+             P[T]                             P[T] Q[F]
+
+
+
+                                                               30
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+
+
+
+                                  31
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P Q       ¬ P ∧ Q
+
+
+
+
+                                            31
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬ P ∧ Q
+                        T   T
+                        T   F
+                        F   T
+                        F   F
+
+
+
+
+                                            32
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬ P ∧ Q
+                        T   T       T   T
+                        T   F       T   F
+                        F   T       F   T
+                        F   F       F   F
+
+
+
+
+                                            33
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬   P ∧ Q
+                        T   T     F   T   T
+                        T   F     F   T   F
+                        F   T     T   F   T
+                        F   F     T   F   F
+
+
+
+
+                                              34
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                        P   Q     ¬   P   ∧   Q
+                        T   T     F   T   F   T
+                        T   F     F   T   F   F
+                        F   T     T   F   T   T
+                        F   F     T   F   F   F
+
+
+
+
+                                                  35
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬P ∧ Q’:
+
+                       P Q        ¬ P   ∧   Q
+                       T T        F T   F   T
+                       T F        F T   F   F
+                       F T        T F   T   T
+                       F F        T F   F   F
+
+
+
+
+                                                36
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+
+
+
+                                    37
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P Q          ¬ (P ∧ Q)
+
+
+
+
+                                                37
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T
+                       T   F
+                       F   T
+                       F   F
+
+
+
+
+                                                38
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T          T    T
+                       T   F          T    F
+                       F   T           F   T
+                       F   F           F   F
+
+
+
+
+                                                39
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P   ∧ Q)
+                       T   T          T    T T
+                       T   F          T    F F
+                       F   T           F   F T
+                       F   F           F   F F
+
+
+
+
+                                                  40
+Truth Tables
+
+
+
+
+    • Truth-table for ‘¬(P ∧ Q)’:
+
+                       P   Q        ¬ (P ∧ Q)
+                       T   T        F T T T
+                       T   F        T T F F
+                       F   T        T F F T
+                       F   F        T F F F
+
+
+
+
+                                                41
+

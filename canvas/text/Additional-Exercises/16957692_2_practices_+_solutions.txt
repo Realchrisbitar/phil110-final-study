@@ -1,0 +1,229 @@
+sentence logic syntax ·exercises
+a. sentences. Which of the following are sentences of SL? (For this exercise, suspend our normal conventions for
+parentheses.) If it is not a sentence of SL, write out a new expression, as similar to the given expression as you can
+manage, which is a sentence of SL.
+1. (P ∧Q) → R)
+Is it a sentence? If ‘no’, then this is a sentence:
+2. ((P ∨Q ∨ R) → S)
+Is it a sentence? If ‘no’, then this is a sentence:
+3. (P ↔ (S ↔ R))
+Is it a sentence? If ‘no’, then this is a sentence:
+4. (p → (q → r))
+Is it a sentence? If ‘no’, then this is a sentence:
+5. ((¬A) → A)
+Is it a sentence? If ‘no’, then this is a sentence:
+6. ¬¬¬¬¬((¬B → ¬A) → (A → B))
+Is it a sentence? If ‘no’, then this is a sentence:
+7. (A↔ ¬A)
+Is it a sentence? If ‘no’, then this is a sentence:
+b. main operators. What is the main operator of the following sentences of SL? What is (are) the subsentence(s) on
+which the main operator is operating?
+1. ¬A ↔ (B → C)
+Main Operator: Subsentence(s): (and )
+2. (C ↔ A) ∨ B
+Main Operator: Subsentence(s): (and )
+3. A → (B → C)
+Main Operator: Subsentence(s): (and )
+4. (A ∧ B) ∨C
+Main Operator: Subsentence(s): (and )
+25sentence logic: semantics and translation ·exercises
+a. truth-value of sl sentences. Suppose that A is false, B is true, andC is false. Then, are the following sentences
+of SL true or false?
+1. ¬A ↔ (B → C)
+2. ¬(A ↔ (B → C))
+3. (C ↔ A) ∨ B
+4. C ↔ (A ∨ B)
+5. A → (B → C)
+6. (A → B) → C
+b. truth-tables. Write out the full truth-table for the following sentences of SL.
+1. (A → Z) ∨ (Z → A)
+2. (¬P ∧ (Q → P)) → Q
+26c. translations. Let B = ‘Bob is hungry’, L = ‘Lucy is impatient’, and C = ‘Carl wears purple’. Then, translate the
+following sentences of SL into English.
+1. B ∧ ¬C
+2. ¬L → (¬B ∨ ¬C)
+3. ¬L → ¬(B ∧C)
+d. translations. Translate the following English sentences into SL, using the following symbolization key: A =
+‘AbelardlovedHeloise’,B =‘Abelardlovedphilosophy’,C =‘Heloiselovedphilosophy’,andD =‘HeloiselovedAbelard’.
+1. Abelard either loved Heloise or philosophy.
+2. If Abelard didn’t love philosophy, then he didn’t love Heloise, either.
+3. If Heloise didn’t love philosophy, then Abelard didn’t love her.
+4. Abelard loved Heloise only if she loved either philosophy or him.
+5. If Abelard loved Heloise, then she loved neither philosophy nor him.
+27problem set 2 ·phil 0500 · due: 9/23/2019
+Part 1: Invalidity of Argument Forms
+For each of the argument forms below, provide a substitution instance which proves that the argument form is invalid
+(thatis: provideasubstitutioninstancewithalltruepremisesandafalseconclusion). Note: yoursubstitutioninstances
+should only involve statements which your recitation leader should know to be true or false.
+1. Some Ps are R
+AllQs are R
+∴ Some Ps areQ
+2. Either Aor B
+If B, then C
+∴ C
+3. x is taller than y
+z is taller than y
+∴ x is taller than z
+4. AllQs are R
+No P isQ
+∴ No P is R
+Part 2: Sentences of SL
+5. WhichofthefollowingexpressionsaresentencesofSL?Foreachletter,write‘sentence’ifitisasentenceofSL,andwrite
+‘not a sentence’ if it is not a sentence of SL. (Note: for this exercise, suspend our informal convention of dropping the
+outermost parenthases).
+(a) (¬S)
+(b) (¬S) → (¬T )
+(c) (¬A ↔ ¬¬¬X)
+(d) ¬(A ∨ B ∨C)
+(e) (A ∧ (B ∨C) → (D ∧ E))
+(f) ¬(a ↔ ¬(b ↔ (c ↔ d)))
+(g) (X ∨ ¬¬¬(Y → (¬Z ∨ (W ∧ (X ∧Y )))))
+(h) ((A∨ ¬B) → (A↔ B))
+(i) (((A ∨ A) ∨ A) ∨ (A ∨ (A ∨ A)))
+(j) ¬(¬(C ∨ D) ↔ (¬A ∧ B))
+28Part 3: Translation into SL
+6. Using the following symbolization key, translate the English sentences below into SL.
+A : Albert jogs
+B : Bob swims
+C : Carol jogs
+H : Albert is healthy
+L : Bob is lazy
+M : Carol is a marathon runner
+(a) Bob swims, unless he’s lazy.
+(b) If Bob is not lazy, then he swims.
+(c) Carol is a marathon runner if and only if she jogs.
+(d) Albert isn’t healthy and he doesn’t jog.
+(e) Albert is healthy, but he doesn’t jog.
+(f) Carol isn’t a marathon runner if she doesn’t jog.
+(g) Carol is a marathon runner only if Albert and her both jog.
+(h) If Carol is a marathon runner and Albert is healthy, then Carol and Albert both jog.
+(i) Neither Albert nor Carol jog, though Bob isn’t lazy and swims.
+Part 4: Translation into English
+7. Using the following symbolization key, translate each of the following sentences of SL into idiomatic English.
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+P : Heloise loves Philosophy
+Q : Abelard loves Philosophy
+M : Abelard is a monk
+N : Heloise is a nun
+(a) A → P
+(b) H ↔ Q
+(c) M ∨ H
+(d) (P ∧Q) → (A ∧ H)
+(e) (M ∨ N ) → (P ∧Q)
+(f) P → ¬Q
+(g) ¬(P ∨Q)
+(h) ¬P ∧ ¬Q
+(i) ¬(P ∧Q)
+(j) ¬P ∨ ¬Q
+(k) (¬P ∧ ¬Q) → ¬(A ∨ H)
+29problem set 2 solutions ·phil 0500
+Part 1: Invalidity of Argument Forms
+For each of the argument forms below, provide a substitution instance which proves that the argument form is invalid
+(thatis: provideasubstitutioninstancewithalltruepremisesandafalseconclusion). Note: yoursubstitutioninstances
+should only involve statements which your recitation leader should know to be true or false.
+1. Some Ps are R
+AllQs are R
+∴ Some Ps areQ
+Some Republican Senators are Senators. [true]
+All Democratic Senators are Senators. [true]
+∴ Some Republican Senators are Democratic Senators. [false]
+2. Either Aor B
+If B, then C
+∴ C
+Either Trump won or Clinton won. [true]
+If Clinton won, then a Democrat won. [true]
+∴ A Democrat won. [false]
+3. x is taller than y
+z is taller than y
+∴ x is taller than z
+Trump is taller than a mouse. [true]
+The Empire State Building is taller than a mouse. [true]
+∴ Trump is taller than the Empire State Building. [false]
+4. AllQs are R
+No P isQ
+∴ No P is R
+All Democratic Senators are Senators. [true]
+No Republican Senator is a Democratic Senator. [true]
+∴ No Republican Senator is a Senator. [false]
+30Part 2: Sentences of SL
+5. WhichofthefollowingexpressionsaresentencesofSL?Foreachletter,write‘sentence’ifitisasentenceofSL,andwrite
+‘not a sentence’ if it is not a sentence of SL. (Note: for this exercise, suspend our informal convention of dropping the
+outermost parenthases).
+(a) (¬S)
+not a sentence (‘¬S’ is a sentence.)
+(b) (¬S) → (¬T )
+not a sentence (‘(¬S → ¬T )’ is a sentence.)
+(c) (¬A ↔ ¬¬¬X)
+sentence
+(d) ¬(A ∨ B ∨C)
+not a sentence (‘¬(A ∨ (B ∨C))’ is a sentence.)
+(e) (A ∧ (B ∨C) → (D ∧ E))
+not a sentence (‘((A ∧ (B ∨C)) → (D ∧ E))’ is a sentence.)
+(f) ¬(a ↔ ¬(b ↔ (c ↔ d)))
+not a sentence (‘¬(A ↔ ¬(B ↔ (C ↔ D)))’ is a sentence.)
+(g) (X ∨ ¬¬¬(Y → (¬Z ∨ (W ∧ (X ∧Y )))))
+sentence
+(h) ((A∨ ¬B) → (A↔ B))
+not a sentence (‘((A ∨ ¬B) → (A ↔ B))’ is a sentence.)
+(i) (((A ∨ A) ∨ A) ∨ (A ∨ (A ∨ A)))
+sentence
+(j) ¬(¬(C ∨ D) ↔ (¬A ∧ B))
+sentence
+Part 3: Translation into SL
+6. Using the following symbolization key, translate the English sentences below into SL.
+A : Albert jogs
+B : Bob swims
+C : Carol jogs
+H : Albert is healthy
+L : Bob is lazy
+M : Carol is a marathon runner
+(a) Bob swims, unless he’s lazy.
+B ∨ L
+(b) If Bob is not lazy, then he swims.
+¬L → B
+(c) Carol is a marathon runner if and only if she jogs.
+M ↔ C
+(d) Albert isn’t healthy and he doesn’t jog.
+¬H ∧ ¬A
+31(e) Albert is healthy, but he doesn’t jog.
+H ∧ ¬A
+(f) Carol isn’t a marathon runner if she doesn’t jog.
+¬C → ¬M
+(g) Carol is a marathon runner only if Albert and her both jog.
+M → (A ∧C)
+(h) If Carol is a marathon runner and Albert is healthy, then Carol and Albert both jog.
+(M ∧ H) → (C ∧ A)
+(i) Neither Albert nor Carol jog, though Bob isn’t lazy and swims.
+¬(A ∨C) ∧ (¬L ∧ B)
+Part 4: Translation into English
+7. Using the following symbolization key, translate each of the following sentences of SL into idiomatic English.
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+P : Heloise loves Philosophy
+Q : Abelard loves Philosophy
+M : Abelard is a monk
+N : Heloise is a nun
+(a) A → P
+Abelard loves Heloise only if she loves Philosophy.
+(b) H ↔ Q
+Heloise loves Abelard if and only if he loves Philosophy.
+(c) M ∨ H
+Heloise loves Abelard unless he’s a monk.
+(d) (P ∧Q) → (A ∧ H)
+If Abelard and Heloise both love Philosophy, then they love each other.
+(e) (M ∨ N ) → (P ∧Q)
+If either Abelard is a monk or Heloise is a nun, then they both love Philosophy
+(f) P → ¬Q
+If Heloise loves Philosophy, then Abelard doesn’t love Philosophy
+(g) ¬(P ∨Q)
+Neither Abelard nor Heloise loves Philosophy.
+(h) ¬P ∧ ¬Q
+Heloise doesn’t love Philosophy, and neither does Abelard.
+(i) ¬(P ∧Q)
+Not both Heloise and Abelard love Philosophy.
+(j) ¬P ∨ ¬Q
+Either Heloise doesn’t love Philosophy or Abelard doesn’t.
+(k) (¬P ∧ ¬Q) → ¬(A ∨ H)
+If both Abelard and Heloise don’t love Philosophy, then neither of them loves the other.
+32

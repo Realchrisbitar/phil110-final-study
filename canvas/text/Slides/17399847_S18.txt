@@ -1,0 +1,1523 @@
+      2-Place Predicates
+
+
+
+PHIL 110 / S18
+
+
+Source: J. Dmitri Gallow
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                        Tammy loves Sammy.
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                        Tammy loves Sammy.
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                        Tammy loves Sammy.
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                 loves Sammy.
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                 loves Sammy.
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves Sammy
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves Sammy
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves Sammy
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                         Tammy loves Sammy
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                  loves
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                  loves
+
+
+
+
+                                                                 15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                    loves
+    ◃ If a predicate has a single gap, then we’ll call it a 1-place
+      predicate
+
+
+
+
+                                                                      15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                    loves
+    ◃ If a predicate has a single gap, then we’ll call it a 1-place
+      predicate
+    ◃ If a predicate has two gaps, then we’ll call it a 2-place
+      predicate
+
+
+
+
+                                                                      15
+Predicates
+
+
+    • a predicate is a gappy statement—it’s a statement with a
+      name (or names) missing.
+                                    loves
+    ◃ If a predicate has a single gap, then we’ll call it a 1-place
+      predicate
+    ◃ If a predicate has two gaps, then we’ll call it a 2-place
+      predicate
+    ◃ If a predicate has N gaps, then we’ll call it an N-place
+      predicate
+
+
+                                                                      15
+2-Place Predicates
+
+
+
+                       domain : all people
+                     L        :     loves
+                            a : Abelard
+                            h : Heloise
+
+
+
+
+                                             16
+2-Place Predicates
+
+
+
+                       domain : all people
+                     L        :     loves
+                            a : Abelard
+                            h : Heloise
+
+
+      Abelard loves Heloise :
+
+
+
+
+                                             16
+2-Place Predicates
+
+
+
+                       domain : all people
+                     L        :     loves
+                            a : Abelard
+                            h : Heloise
+
+
+      Abelard loves Heloise :
+      Heloise loves Abelard :
+
+
+
+
+                                             16
+2-Place Predicates
+
+
+
+                       domain : all people
+                     L        :     loves
+                            a : Abelard
+                            h : Heloise
+
+
+      Abelard loves Heloise :
+      Heloise loves Abelard :
+    ◃ We need some way of saying which gap is which
+
+
+
+                                                      16
+2-Place Predicates
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+                        h : Heloise
+
+
+      Abelard loves Heloise :
+      Heloise loves Abelard :
+    ◃ We need some way of saying which gap is which
+
+
+
+                                                      16
+2-Place Predicates
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+                        h : Heloise
+
+
+      Abelard loves Heloise : Lah
+      Heloise loves Abelard :
+    ◃ We need some way of saying which gap is which
+
+
+
+                                                      16
+2-Place Predicates
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+                        h : Heloise
+
+
+      Abelard loves Heloise : Lah
+      Heloise loves Abelard : Lha
+    ◃ We need some way of saying which gap is which
+
+
+
+                                                      16
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves Abelard :
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves Abelard :
+
+                              ∀x Lxa
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Someone loves Heloise :
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Someone loves Heloise :
+
+                              ∃z Lzh
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves Heloise if anyone does :
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves Heloise if anyone does :
+
+                          ∃x Lxh → Lah
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone who loves Heloise loves Abelard, too. :
+
+
+
+
+                                                     17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone who loves Heloise loves Abelard, too. :
+
+                          ∀x ( Fx → Gx)
+
+
+
+
+                                                     17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone who loves Heloise loves Abelard, too. :
+
+                         ∀x (Lxh → Gx)
+
+
+
+
+                                                     17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone who loves Heloise loves Abelard, too. :
+
+                         ∀x (Lxh → Lxa)
+
+
+
+
+                                                     17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves himself :
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves himself :
+                               Laa
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves themselves.
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                        Lxy :     x loves   y
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves themselves.
+
+                               ∀z Lzz
+
+
+
+
+                                                17
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves Abelard :
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Everyone loves Abelard :
+
+                             ∀x Max
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Someone loves Heloise :
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Someone loves Heloise :
+
+                              ∃z Mhz
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves Heloise if anyone does :
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+
+                     domain : all people
+                       Mxy :      y loves   x
+                          a : Abelard
+                          h : Heloise
+
+  Abelard loves Heloise if anyone does :
+
+                         ∃x Mhx → Mha
+
+
+
+
+                                                18
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is easygoing :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is easygoing :
+
+                            ∀x( Fx → Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is easygoing :
+
+                            ∀x(Px → Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is easygoing :
+
+                            ∀x(Px → Ex)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one likes Michael :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one likes Michael :
+
+                           ∀x( Fx → ¬ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one likes Michael :
+
+                           ∀x(Px → ¬ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one likes Michael :
+
+                       ∀x(Px → ¬Lxm)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Michael likes everyone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is liked by Michael :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is liked by Michael :
+
+                          ∀x( Fx → Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is liked by Michael :
+
+                          ∀x(Px → Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone is liked by Michael :
+
+                         ∀x(Px → Lmx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Stanley doesn’t like anyone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one is liked by Stanley :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one is liked by Stanley :
+
+                          ∀x( Fx → ¬ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one is liked by Stanley :
+
+                          ∀x(Px → ¬ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one is liked by Stanley :
+
+                          ∀x(Px → ¬Lsx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes Pam :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes Pam :
+
+                         ∃x( Fx ∧ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes Pam :
+
+                         ∃x(Px ∧ Gx)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes Pam :
+
+                         ∃x(Px ∧ Lxp)
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Michael doesn’t like anyone taller than him :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one taller than Michael is liked by Michael :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one taller than Michael is liked by Michael :
+
+                          ∀x[ Fx → ¬ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one taller than Michael is liked by Michael :
+
+                     ∀x[(Px ∧ Txm) → ¬ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  No one taller than Michael is liked by Michael :
+
+                     ∀x[(Px ∧ Txm) → ¬Lmx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+                         ∀x[ Fx → Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+                          ∀x[Px → Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+                     ∀x[Px → ∀y( Fy → Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+                     ∀x[Px → ∀y(Py → Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes everyone :
+
+                     ∀x[Px → ∀y(Py → Lxy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+                         ∀x[ Fx → Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+                         ∀x[Px → Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+                     ∀x[Px → ∃y( Fy ∧ Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+                     ∀x[Px → ∃y(Py ∧ Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Everyone likes someone :
+
+                     ∀x[Px → ∃y(Py ∧ Lxy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+                         ∃x[ Fx ∧ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+                            ∃x[Px ∧ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+                     ∃x[Px ∧ ∃y( Fy ∧ Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+                     ∃x[Px ∧ ∃y(Py ∧ Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes someone :
+
+                     ∃x[Px ∧ ∃y(Py ∧ Lxy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+                         ∃x[ Fx ∧ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+                          ∃x[Px ∧ Gx]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+                     ∃x[Px ∧ ∀y( Fy → Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+                     ∃x[Px ∧ ∀y(Py → Gy)]
+
+
+
+                                                          19
+2-Place Predicates
+
+
+                      domain : everything in the office
+          j : Jim        Lxy :    x likes      y
+         m : Michael      Ex :    x is easy going
+         p : Pam         Txy :    x is taller than    y
+          s : Stanley     Px :    x is a person
+
+
+  Someone likes everyone :
+
+                     ∃x[Px ∧ ∀y(Py → Lxy)]
+
+
+
+                                                          19
+

@@ -1,0 +1,149 @@
+     Additional Exercises 2 / Translation / PHIL 110
+
+
+     Part A
+
+     Symbolize each of the following arguments in PL:4
+
+  Barbara All G are F. All H are G. So: All H are F
+ Celarent No G are F. All H are G. So: No H are F
+     Ferio No G are F. Some H is G. So: Some H is not F
+     Darii All G are F. Some H is G. So: Some H is F.
+Camestres All F are G. No H are G. So: No H are F.
+   Cesare No F are G. All H are G. So: No H are F.
+   Baroko All F are G. Some H is not G. So: Some H is not F.
+   Festino No F are G. Some H are G. So: Some H is not F.
+    Datisi All G are F. Some G is H. So: Some H is F.
+  Disamis Some G is F. All G are H. So: Some H is F.
+  Ferison No G are F. Some G is H. So: Some H is not F.
+ Bokardo Some G is not F. All G are H. So: Some H is not F.
+ Camenes All F are G. No G are H So: No H is F.
+  Dimaris Some F is G. All G are H. So: Some H is F.
+  Fresison No F are G. Some G is H. So: Some H is not F.
+
+
+     Part B
+
+     Using this symbolization key:
+
+                                             domain : people
+                                                Kx :      x knows the combination to the safe
+                                                Sx :      x is a spy
+                                                Vx :      x is a vegetarian
+                                                  h : Hofthor
+                                                  i : Ingmar
+
+     symbolize the following sentences in PL:
+
+         1. Neither Hofthor nor Ingmar is a vegetarian.
+         2. No spy knows the combination to the safe.
+         3. No one knows the combination to the safe unless Ingmar does.
+        4. Hofthor is a spy, but no vegetarian is a spy.
+        4 The exercises in parts A through D come from Forall x: An Introduction to Formal Logic, by P. D. Magnus and Tim Button.
+
+
+
+
+                                                                           115
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 115
+Additional Exercises 2 / Translation / PHIL 110
+
+
+
+Part C
+
+Using this symbolization key:
+
+                                                    domain : all animals
+                                                       Ax :        x is an alligator
+                                                       Mx :        x is a monkey
+                                                       Rx :        x is a reptile
+                                                       Zx :        x lives at the zoo
+                                                         a : Amos
+                                                         b : Bouncer
+                                                         c : Cleo
+
+symbolize the following sentences in PL:
+
+    1. Amos, Bouncer, and Cleo all live at the zoo.
+    2. Bouncer is a reptile, but not an alligator.
+    3. Some reptile lives at the zoo.
+
+   4. Every alligator is a reptile.
+    5. Any animal that lives at the zoo is either a monkey or an alligator.
+   6. There are reptiles which are not alligators.
+
+    7. If any animal is a reptile, then Amos is.
+    8. If any animal is an alligator, then it is a reptile.
+
+
+Part D
+
+For each argument, write out a symbolization key and symbolize the argument in PL.
+
+    1. Willard is a logician. All logicians wear funny hats. So Willard wears a funny hat
+    2. Nothing on my desk escapes my attention. There is a computer on my desk. As such, there is a computer that
+       does not escape my attention.
+    3. All my dreams are black and white. Old TV shows are in black and white. Therefore, some of my dreams are old
+       TV shows.
+   4. Neither Holmes nor Watson has been to Australia. A person could see a kangaroo only if they had been to
+      Australia or to a zoo. Although Watson has not seen a kangaroo, Holmes has. Therefore, Holmes has been to a
+      zoo.
+    5. No one expects the Spanish Inquisition. No one knows the troubles I’ve seen. Therefore, anyone who expects the
+       Spanish Inquisition knows the troubles I’ve seen.
+   6. All babies are illogical. Nobody who is illogical can manage a crocodile. Berthold is a baby. Therefore, Berthold
+      is unable to manage a crocodile.
+
+
+
+                                                                      116
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 116
+Additional Exercises 2 / Translation / PHIL 110
+
+
+
+Part E
+
+Using this symbolization key,
+
+                                                 domain : all people
+                                                    Ex :        x is a real estate agent
+                                                    Lx :        x is a lawyer
+                                                    Px :        x is a professor
+                                                    Nx :        x lives next door
+                                                    Rx :        x is rich
+                                                    Yx :        x is a yuppie
+                                                      f : Fred
+
+translate the following sentences of English into PL.5
+
+    1. If Fred is a yuppie, he’s not a professor, and if he’s a professor, he’s not rich.
+    2. All real estate agents are yuppies.
+    3. No professor is rich.
+
+   4. No real estate agent is a yuppie.
+    5. No rich lawyer lives next door.
+   6. Every rich lawyer is a yuppie.
+
+    7. Some rich lawyers are not yuppies.
+    8. If Fred is rich, then every professor is rich.
+   9. Some but not all real estate agents are yuppies.
+  10. If any real estate agent is a yuppie, then all lawyers are.
+
+   11. Any real estate agent who isn’t a yuppie isn’t rich.
+   12. Any yuppie who is either a real estate agent or a lawyer is rich.
+
+
+
+
+   5 Some but not all of these sentences are lifted from the fifth edition of The Logic Book, by Bergmann, Nelson, and Moor.
+
+
+
+
+                                                                        117
+
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 117
+

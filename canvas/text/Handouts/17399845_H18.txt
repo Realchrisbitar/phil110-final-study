@@ -1,0 +1,53 @@
+     H18 / Two-Place Predicates / PHIL 110
+
+
+
+     2-Place Predicates
+4.   Recall: a predicate is a gappy statement—it is a statement with some name or names missing.
+     (a)   If there is one name missing—if there is one gap—then we will call it a 1-place predicate
+     (b)   If there are two names missing—if there are two gaps—then we will call it a 2-place predicate
+     (c)   In general, if there are N names missing—if there are N gaps—then we will call it an N -place predicate
+5. When we have predicates with two or more places, we need some way of keeping track of which gaps are which. So
+   we’ll start writing out our symbolization keys like this:
+
+                                        domain : all people
+                                           Lxy :       x loves             y       M xy :     y loves         x
+                                             a : Abelard                              h : Heloise
+
+     Note the difference between the entry for ‘L’ and the entry for ‘M ’. ‘Lah’ translates ‘Abelard loves Heloise’, whereas
+     ‘M ah’ translates ‘Heloise loves Abelard’, or ‘Abelard is loved by Heloise’.
+6. With this symbolization key,
+
+                                 domain : everything in the office
+                                    Px :       x is a person                   Lxy :       x likes       y
+                                    Ex :       x is easy going                 T xy :      x is taller than       y
+                                     m : Michael                                  s : Stanley
+
+     some more translations:
+       ◃   No one likes Michael : ∀x(P x → ¬Lxm)
+                 (The statement has the form of (E), with Fx = x is a person, and Gx = x likes Michael.)
+       ◃   Michael likes everyone : ∀x(P x → Lmx)
+                 (The statement has the form of (A), with Fx = x is a person, and Gx = x is liked by Michael.)
+       ◃   Stanley doesn’t like anyone : ∀x(P x → ¬Ls x)
+                 (The statement has the form of (E), with Fx = x is a person, and Gx = Stanley likes x.)
+       ◃   Michael doesn’t like anyone taller than him : ∀x[(P x ∧ T xm) → ¬Lmx]
+                 (The statement has the form of (E), with Fx = x is a person who is taller than Michael, and Gx = Michael
+                 likes x.)
+       ◃   Everyone likes everyone : ∀x [P x → ∀y (P y → Lxy)]
+                 (The statement has the form of (A), with Fx = x is a person, and Gx = x likes everyone. And ‘x likes
+                 everyone’ is a statement with the form of (A), with Fy = y is a person and Gy = y is liked by x.)
+       ◃   Everyone likes someone : ∀x [P x → ∃y (P y ∧ Lxy)]
+                 (The statement has the form of (A), with Fx = x is a person, and Gx = x likes someone. And ‘x likes
+                 someone’ is a statement with the form of (I), with Fy = y is a person and Gy = y is liked by x.)
+       ◃   Someone likes someone : ∃x [P x ∧ ∃y (P y ∧ Lxy)]
+                 (The statement has the form of (E), with Fx = x is a person, and Gx = x likes someone. And ‘x likes
+                 someone’ is a statement with the form of (I), with Fy = y is a person and Gy = y is liked by x.)
+       ◃   Someone likes everyone : ∃x [P x ∧ ∀y (P y → Lxy)]
+                 (The statement has the form of (I), with Fx = x is a person, and Gx = x likes everyone. And ‘x likes
+                 everyone’ is a statement with the form of (A), with Fy = y is a person, and Gy = y is liked by x.)
+
+
+                                                                           110
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 110
+

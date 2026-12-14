@@ -1,0 +1,1809 @@
+           Semantics for PL
+
+           Four Important Statement Forms
+
+
+
+
+PHIL 110 / S21   J. Dmitri Gallow
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                    Fx → Gx
+
+
+             Fx                 Gx
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+                                           39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                    Fx → Gx
+
+
+             Fx                 Gx
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Amy
+                                           39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx
+
+
+             Fx [F    ]         Gx [T     ]
+
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                              39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx [T     ]
+
+
+             Fx [F    ]           Gx [T   ]
+
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                              39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx [T     ]
+
+
+             Fx [F    ]           Gx [T   ]
+
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Bruce
+                                              39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx [T      ]
+
+
+             Fx [F , T ]          Gx [T , T ]
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                                39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx [T , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                               39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx)
+
+                     Fx → Gx [T , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+                                               39
+Truth on an Interpretation
+
+
+                  ∀x(Fx → Gx) [T]
+
+                     Fx → Gx [T , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+                                               39
+All Fs are Gs
+
+
+
+
+                40
+All Fs are Gs
+
+
+
+
+                40
+All Fs are Gs
+
+
+
+
+                40
+Truth on an Interpretation
+
+
+                   ∀x(Fx → ¬Gx)
+
+                    Fx → ¬Gx
+
+
+              Fx               ¬Gx
+
+                               Gx
+
+                   Domain : Amy and Bruce
+                        F : Bruce
+                        G : Amy and Bruce
+
+                                            41
+Truth on an Interpretation
+
+
+                   ∀x(Fx → ¬Gx)
+
+                    Fx → ¬Gx
+
+
+              Fx               ¬Gx
+
+                               Gx
+
+                   Domain : Amy and Bruce
+                        F : Bruce
+                        G : Amy and Bruce
+                        x : Amy
+                                            41
+Truth on an Interpretation
+
+
+                 ∀x(Fx → ¬Gx)
+
+                      Fx → ¬Gx
+
+
+              Fx [F     ]        ¬Gx [F   ]
+
+                                 Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                              41
+Truth on an Interpretation
+
+
+                 ∀x(Fx → ¬Gx)
+
+                      Fx → ¬Gx [T   ]
+
+
+              Fx [F     ]     ¬Gx [F    ]
+
+                               Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                            41
+Truth on an Interpretation
+
+
+                 ∀x(Fx → ¬Gx)
+
+                      Fx → ¬Gx [T   ]
+
+
+              Fx [F     ]     ¬Gx [F    ]
+
+                               Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Bruce
+                                            41
+Truth on an Interpretation
+
+
+                  ∀x(Fx → ¬Gx)
+
+                    Fx → ¬Gx [T    ]
+
+
+              Fx [F , T ]    ¬Gx [F , F ]
+
+                              Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                            41
+Truth on an Interpretation
+
+
+                  ∀x(Fx → ¬Gx)
+
+                    Fx → ¬Gx [T , F ]
+
+
+              Fx [F , T ]     ¬Gx [F , F ]
+
+                               Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                             41
+Truth on an Interpretation
+
+
+                  ∀x(Fx → ¬Gx)
+
+                    Fx → ¬Gx [T , F ]
+
+
+              Fx [F , T ]     ¬Gx [F , F ]
+
+                               Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+                                             41
+Truth on an Interpretation
+
+
+                  ∀x(Fx → ¬Gx) [F]
+
+                    Fx → ¬Gx [T , F ]
+
+
+              Fx [F , T ]     ¬Gx [F , F ]
+
+                               Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+                                             41
+No Fs are Gs
+
+
+
+
+               42
+No Fs are Gs
+
+
+
+
+               42
+No Fs are Gs
+
+
+
+
+               42
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx)
+
+                     Fx ∧ Gx
+
+
+             Fx                  Gx
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+
+                                           43
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx)
+
+                     Fx ∧ Gx
+
+
+             Fx                  Gx
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Amy
+
+
+                                           43
+Truth on an Interpretation
+
+
+                     ∃x(Fx ∧ Gx)
+
+                       Fx ∧ Gx
+
+
+             Fx [F      ]          Gx [T   ]
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+
+
+                                               43
+Truth on an Interpretation
+
+
+                     ∃x(Fx ∧ Gx)
+
+                       Fx ∧ Gx [F    ]
+
+
+             Fx [F      ]           Gx [T   ]
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+
+
+                                                43
+Truth on an Interpretation
+
+
+                     ∃x(Fx ∧ Gx)
+
+                       Fx ∧ Gx [F    ]
+
+
+             Fx [F      ]           Gx [T   ]
+
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Bruce
+
+
+                                                43
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx)
+
+                     Fx ∧ Gx [F     ]
+
+
+             Fx [F , T ]          Gx [T , T ]
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+
+
+                                                43
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx)
+
+                     Fx ∧ Gx [F , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+
+
+                                               43
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx)
+
+                     Fx ∧ Gx [F , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+
+                                               43
+Truth on an Interpretation
+
+
+                   ∃x(Fx ∧ Gx) [T]
+
+                     Fx ∧ Gx [F , T ]
+
+
+             Fx [F , T ]         Gx [T , T ]
+
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+
+                                               43
+Some Fs are Gs
+
+
+
+
+                 44
+Some Fs are Gs
+
+
+
+
+                 44
+Some Fs are Gs
+
+
+
+
+                 44
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                    Fx ∧ ¬Gx
+
+
+             Fx                  ¬Gx
+
+                                 Gx
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+                                           45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                    Fx ∧ ¬Gx
+
+
+             Fx                  ¬Gx
+
+                                 Gx
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Amy
+                                           45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx
+
+
+             Fx [F    ]          ¬Gx [F   ]
+
+                                 Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                              45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx [F     ]
+
+
+             Fx [F    ]            ¬Gx [F   ]
+
+                                   Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Amy
+                                                45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx [F     ]
+
+
+             Fx [F    ]            ¬Gx [F   ]
+
+                                   Gx [T    ]
+
+                 Domain : Amy and Bruce
+                      F : Bruce
+                      G : Amy and Bruce
+                      x : Bruce
+                                                45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx [F      ]
+
+
+             Fx [F , T ]           ¬Gx [F , F ]
+
+                                    Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                                  45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx [F , F ]
+
+
+             Fx [F , T ]         ¬Gx [F , F ]
+
+                                   Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+                       x : Bruce
+                                                 45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx)
+
+                     Fx ∧ ¬Gx [F , F ]
+
+
+             Fx [F , T ]         ¬Gx [F , F ]
+
+                                   Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+                                                 45
+Truth on an Interpretation
+
+                  ∃x(Fx ∧ ¬Gx) [F]
+
+                     Fx ∧ ¬Gx [F , F ]
+
+
+             Fx [F , T ]         ¬Gx [F , F ]
+
+                                   Gx [T , T ]
+
+                  Domain : Amy and Bruce
+                       F : Bruce
+                       G : Amy and Bruce
+
+
+                                                 45
+Some Fs are not Gs
+
+
+
+
+                     46
+Some Fs are not Gs
+
+
+
+
+                     46
+Some Fs are not Gs
+
+
+
+
+                     46
+Semantics for PL
+
+Order of Quantifiers
+Truth on an Interpretation
+
+
+
+
+     ◃ ∃xA is true on I iff A is true on I[x : d] for some d in the
+       domain of I
+     ◃ ∀xA is true on I iff A is true on I[x : d] for every d in the
+       domain of I
+
+
+
+
+                                                                       47
+Order of Quantifiers
+
+                  domain : all people
+                    L xy :     x loves   y
+                       a : Abelard
+
+
+
+
+                                             48
+Order of Quantifiers
+
+                    domain : all people
+                      L xy :     x loves   y
+                         a : Abelard
+
+  Abelard loves someone :
+
+
+
+
+                                               48
+Order of Quantifiers
+
+                    domain : all people
+                      L xy :     x loves   y
+                         a : Abelard
+
+  Abelard loves someone :
+
+                             ∃y Lay
+
+
+
+
+                                               48
+Order of Quantifiers
+
+                    domain : all people
+                      L xy :     x loves   y
+                         a : Abelard
+
+  Abelard loves someone :
+
+                             ∃y Lay
+
+
+
+  Everyone loves someone :
+
+
+
+
+                                               48
+Order of Quantifiers
+
+                    domain : all people
+                      L xy :     x loves   y
+                         a : Abelard
+
+  Abelard loves someone :
+
+                              ∃y Lay
+
+
+
+  Everyone loves someone :
+
+                             ∀x ∃y Lxy
+
+
+                                               48
+Order of Quantifiers
+
+                  domain : all people
+                    L xy :     x loves   y
+                       a : Abelard
+
+
+
+
+                                             48
+Order of Quantifiers
+
+                     domain : all people
+                       L xy :     x loves   y
+                          a : Abelard
+
+  Abelard is loved by everyone :
+
+
+
+
+                                                48
+Order of Quantifiers
+
+                     domain : all people
+                       L xy :     x loves   y
+                          a : Abelard
+
+  Abelard is loved by everyone :
+
+                              ∀x Lxa
+
+
+
+
+                                                48
+Order of Quantifiers
+
+                     domain : all people
+                       L xy :     x loves   y
+                          a : Abelard
+
+  Abelard is loved by everyone :
+
+                              ∀x Lxa
+
+
+
+  Someone is loved by everyone :
+
+
+
+
+                                                48
+Order of Quantifiers
+
+                     domain : all people
+                       L xy :     x loves   y
+                          a : Abelard
+
+  Abelard is loved by everyone :
+
+                              ∀x Lxa
+
+
+
+  Someone is loved by everyone :
+
+                            ∃y ∀x Lxy
+
+
+                                                48
+Order of Quantifiers
+
+
+
+                    domain : all people
+                       Lxy :     x loves    y
+                         a : Abelard
+
+
+
+  Everyone loves someone                   ∀x ∃y Lxy
+  Someone is loved by everyone             ∃y ∀x Lxy
+
+
+
+
+                                                       49
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                               ∀x ∃y Lxy
+
+
+
+              I[x : A]                            I[x : H]
+
+            ∃y Lxy                               ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy                 Lxy               Lxy               Lxy
+                                                                     50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                                ∀x ∃y Lxy
+
+
+
+               I[x : A]                            I[x : H]
+
+            ∃y Lxy                                ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy               Lxy               Lxy
+                                                                     50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy
+
+
+
+               I[x : A]                          I[x : H]
+
+            ∃y Lxy                              ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]         Lxy               Lxy
+                                                                     50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lxy                             ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy
+                                                                     50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lxy                             ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lxy [T]                         ∃y Lxy
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lxy [T]                         ∃y Lxy [T]
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∀x ∃y Lxy [T]
+
+
+
+               I[x : A]                          I[x : H]
+
+            ∃y Lxy [T]                        ∃y Lxy [T]
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lxy [F]              Lxy [T]      Lxy [T]              Lxy [F]
+                                                                      50
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                               ∃y ∀x Lxy
+
+
+
+              I[y : A]                            I[y : H]
+
+            ∀xLxy                                ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy                 Lxy               Lxy               Lxy
+                                                                     51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                                ∃y ∀x Lxy
+
+
+
+               I[y : A]                            I[y : H]
+
+            ∀xLxy                                 ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy               Lxy               Lxy
+                                                                     51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy
+
+
+
+               I[y : A]                          I[y : H]
+
+            ∀xLxy                               ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]         Lxy               Lxy
+                                                                     51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀xLxy                               ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy
+                                                                     51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀xLxy                               ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀xLxy [F]                           ∀xLxy
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀xLxy [F]                           ∀xLxy [F]
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]         Lxy [T]              Lxy [F]
+                                                                         51
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Abelard, Heloise ⟩, ⟨ Heloise, Abelard ⟩
+
+                              ∃y ∀x Lxy [F]
+
+
+
+               I[y : A]                           I[y : H]
+
+            ∀xLxy [F]                         ∀xLxy [F]
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lxy [F]              Lxy [T]       Lxy [T]              Lxy [F]
+                                                                       51
+Order of Quantifiers
+
+                  domain : all people
+                     Lxy :     x loves   y
+                       a : Abelard
+
+
+
+
+                                             52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard loves everyone :
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard loves everyone :
+
+                             ∀x Lax
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard loves everyone :
+
+                             ∀x Lax
+
+
+
+  Someone loves everyone :
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard loves everyone :
+
+                              ∀x Lax
+
+
+
+  Someone loves everyone :
+
+                             ∃y ∀x Lyx
+
+
+                                               52
+Order of Quantifiers
+
+                  domain : all people
+                     Lxy :     x loves   y
+                       a : Abelard
+
+
+
+
+                                             52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard is loved by someone :
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard is loved by someone :
+
+                              ∃yLya
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard is loved by someone :
+
+                              ∃yLya
+
+
+
+  Everyone is loved by someone :
+
+
+
+
+                                               52
+Order of Quantifiers
+
+                    domain : all people
+                       Lxy :     x loves   y
+                         a : Abelard
+
+  Abelard is loved by someone :
+
+                              ∃yLya
+
+
+
+  Everyone is loved by someone :
+
+                            ∀x ∃y Lyx
+
+
+                                               52
+Order of Quantifiers
+
+
+
+                    domain : all people
+                       Lxy :     x loves    y
+                         a : Abelard
+
+
+
+  Someone loves everyone                   ∃y ∀x Lyx
+  Everyone is loved by someone             ∀x ∃y Lyx
+
+
+
+
+                                                       53
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                               ∃y ∀x Lyx
+
+
+
+              I[y : A]                            I[y : H]
+
+            ∀x Lyx                               ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx                 Lyx               Lyx               Lyx
+                                                                     54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                                ∃y ∀x Lyx
+
+
+
+               I[y : A]                            I[y : H]
+
+            ∀x Lyx                                ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx               Lyx               Lyx
+                                                                     54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx
+
+
+
+               I[y : A]                          I[y : H]
+
+            ∀x Lyx                              ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]         Lyx               Lyx
+                                                                     54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀x Lyx                              ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx
+                                                                     54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀x Lyx                              ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀x Lyx [F]                          ∀x Lyx
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx
+
+
+
+               I[y : A]                             I[y : H]
+
+            ∀x Lyx [F]                          ∀x Lyx [F]
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∃y ∀x Lyx [F]
+
+
+
+               I[y : A]                           I[y : H]
+
+            ∀x Lyx [F]                        ∀x Lyx [F]
+
+
+   I[y : A, x : A] I[y : A, x : H] I[y : H, x : A] I[y : H, x : H]
+
+     Lyx [F]              Lyx [T]       Lyx [T]              Lyx [F]
+                                                                       54
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                               ∀x ∃y Lyx
+
+
+
+              I[x : A]                            I[x : H]
+
+            ∃y Lyx                               ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx                 Lyx               Lyx               Lyx
+                                                                     55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                                ∀x ∃y Lyx
+
+
+
+               I[x : A]                            I[x : H]
+
+            ∃y Lyx                                ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx               Lyx               Lyx
+                                                                     55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx
+
+
+
+               I[x : A]                          I[x : H]
+
+            ∃y Lyx                              ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]         Lyx               Lyx
+                                                                     55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lyx                             ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx
+                                                                     55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lyx                             ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lyx [T]                         ∃y Lyx
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx
+
+
+
+               I[x : A]                             I[x : H]
+
+            ∃y Lyx [T]                         ∃y Lyx [T]
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]         Lyx [T]              Lyx [F]
+                                                                         55
+Order of Quantifiers
+
+        Domain : Abelard and Heloise
+             L : ⟨ Heloise, Abelard ⟩, ⟨ Abelard, Heloise ⟩
+
+                              ∀x ∃y Lyx [T]
+
+
+
+               I[x : A]                          I[x : H]
+
+            ∃y Lyx [T]                        ∃y Lyx [T]
+
+
+   I[x : A, y : A] I[x : A, y : H] I[x : H, y : A] I[x : H, y : H]
+
+     Lyx [F]              Lyx [T]      Lyx [T]              Lyx [F]
+                                                                      55
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           Everyone loves someone
+           Someone is loved by everyone
+           Someone loves everyone
+           Everyone is loved by someone
+
+
+
+                                              56
+Order of Quantifiers
+
+
+
+                  domain : all people
+                     Lxy :     x loves   y
+                       a : Abelard
+
+
+           Everyone loves someone       ∀x ∃y Lxy
+           Someone is loved by everyone
+           Someone loves everyone
+           Everyone is loved by someone
+
+
+
+                                                    56
+Order of Quantifiers
+
+
+
+                  domain : all people
+                     Lxy :     x loves   y
+                       a : Abelard
+
+
+           Everyone loves someone       ∀x ∃y Lxy
+           Someone is loved by everyone ∃y ∀x Lxy
+           Someone loves everyone
+           Everyone is loved by someone
+
+
+
+                                                    56
+Order of Quantifiers
+
+
+
+                  domain : all people
+                     Lxy :     x loves   y
+                       a : Abelard
+
+
+           Everyone loves someone       ∀x ∃y Lxy
+           Someone is loved by everyone ∃y ∀x Lxy
+           Someone loves everyone       ∃y ∀x Lyx
+           Everyone is loved by someone
+
+
+
+                                                    56
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           Everyone loves someone         ∀x ∃y Lxy
+           Someone is loved by everyone   ∃y ∀x Lxy
+           Someone loves everyone         ∃y ∀x Lyx
+           Everyone is loved by someone   ∀x ∃y Lyx
+
+
+
+                                                      56
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           ∃y ∀x Lyx
+           ∃y ∀x Lxy
+           ∀x ∃y Lyx
+           ∀x ∃y Lxy
+
+
+
+                                              57
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           ∃y ∀x Lyx   Someone loves everyone
+           ∃y ∀x Lxy
+           ∀x ∃y Lyx
+           ∀x ∃y Lxy
+
+
+
+                                                57
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           ∃y ∀x Lyx   Someone loves everyone
+           ∃y ∀x Lxy   Someone is loved by everyone
+           ∀x ∃y Lyx
+           ∀x ∃y Lxy
+
+
+
+                                                      57
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           ∃y ∀x Lyx   Someone loves everyone
+           ∃y ∀x Lxy   Someone is loved by everyone
+           ∀x ∃y Lyx   Everyone is loved by someone
+           ∀x ∃y Lxy
+
+
+
+                                                      57
+Order of Quantifiers
+
+
+
+                   domain : all people
+                      Lxy :     x loves   y
+                        a : Abelard
+
+
+           ∃y ∀x Lyx   Someone loves everyone
+           ∃y ∀x Lxy   Someone is loved by everyone
+           ∀x ∃y Lyx   Everyone is loved by someone
+           ∀x ∃y Lxy   Everyone loves someone
+
+
+
+                                                      57
+Order of Quantifiers
+
+
+
+
+  Challenge: construct an interpretation on which:
+
+                          ∃y ∀x Lyx T
+                          ∀x ∃y Lxy F
+
+
+
+
+                                                     58
+Order of Quantifiers
+
+
+
+
+  Challenge: construct an interpretation on which:
+
+                          ∃y ∀x Lxy T
+                          ∀x ∃y Lyx F
+
+
+
+
+                                                     59
+

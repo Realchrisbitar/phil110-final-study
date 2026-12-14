@@ -1,0 +1,81 @@
+1. Consider the argument:
+Everyone who has a dog is happy. Obama has a dog. So, Obama is happy.
+This argument is valid, but when we translate it into SL, we get: E,O ∴ H. This is not an entailment. So SL can’t tell us
+that this argument is valid.
+2. For the second half of the semester, we’re going to introduce a new, better theory which will tell us that this argument is
+valid. For this theory, known as predicate logic, we’re going to introduce a new formal language, called ‘PL’. Today, we’ll
+learn a bit about how PL works, and how to translate from English into PL. (Later on, we’ll get more precise about the
+grammar of the language, just like we did with SL.)
+Translation into PL
+3. WhenwetranslatedintoSL,wedidsowiththeaidofasymbolizationkey. WewillalsohavesymbolizationkeysinPL—
+except that they will tell us what the relevant names and predicates of PL mean (and they’ll also tell us which domain of
+things we’re talking about—more on that later).
+◃ In PL, we will use the lowercase letters ‘a’ through ‘v’ as names (we can add subscripts if we need to):
+a,b,c,d,.. .,t,u,v,a1,b1,. . .,v1,a2,. ..
+Think of these being like proper names in English. Each lowercase letter refers to some particular person, place or
+thing.
+◃ In PL, we will use the uppercase letters ‘A’ through ‘Z’ as predicates (and we can add subscripts if we need to):
+A,B,C,...,X,Y,Z,A1,B1,. ..,Z1,A2,. . .
+Think of these predicates as a gappy statement—they are like statements, but with a name or names missing.
+4. Here, then, is a symbolization key (I’ll come back to the domain below):
+domain : all things in the solar system
+a : Abelard L : is large
+h : Heloise B : is bald
+b : Barcelona P : loves Philosophy
+j : Jupiter X : is excited
+◃ A predicate is a gappy statement, so if we fill in its gaps with names, what we get is a statement. For instance, we
+can fill in the predicate ‘B ’ with the name ‘a’, and we can fill in the predicate ‘X’ with the name ‘h’. Then, we
+get the statements:
+Ba : Abelard is bald Xh : Heloise is excited
+(a) These kinds of statements are atomic. As in SL, we can combine atomic statements with the logical operators ‘¬’,
+‘∧’, ‘∨’, ‘→’, ‘↔’ to get more logically complex statements. For instance:
+¬Bh : Heloise isn’t bald
+Xh → Pa : Heloise is excited only if Abelard loves Philosophy
+Pa ∧ Ph : Abelard and Heloise love Philosophy
+Lb ∨ ¬Lj : Barcelona is large unless Jupiter isn’t
+¬Pa → ¬Xh : Heloise isn’t excited if Abelard doesn’t love Philosophy
+¬(Lb ∨ Lj) : Neither Barcelona nor Jupiter is large
+107
+H16 / Introduction to Predicate Logic / PHIL 110
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 1075. We can fill in a predicate’s gaps with a name, but in PL we will also allow ourselves to fill in its gaps with variables.
+◃ In PL, we will use the lowercase letters ‘w’ through ‘z’ as variables (we can add subscripts if we need to):
+w,x,y,z,w1,x1,y1,z1,w2,. . .
+Think of a variable as a name without a fixed meaning—it can refer to anything (in the domain). It is a bit like
+the English name ‘one’. When I say ‘One shouldn’t chew with one’s mouth open’, I’m not talking about anyone in
+particular.
+6. The reason that we have variables is that they will allow us to make general claims about what something or everything.
+To express these kinds of claims, we’ll make use of what we’ll call quantifiers, ‘∀’ and ‘∃’.
+◃ To illustrate: let ‘G ’ be the predicate ‘ is green’. Then:
+Everything is green : ∀xGx
+Something is green : ∃z Gz
+(Notice: it doesn’t matter which variable we use ‘∀xGx’ means the same thing as ‘∀y Gy’, which means the same
+thing as ‘∀w9Gw9’.)
+◃ In general, let’s write ‘Ax’ for a sentence which has the variable ‘x’ in it somewhere. Then,
+− ‘∀xAx’ says that ‘Ax’ is true, no matter what we let ‘x’ refer to.
+That is: ‘∀xAx’ says that any xmakes ‘Ax’ true.
+− And ‘∃xAx’ says that there’s some thing we could let ‘x’ refer to which would make ‘Ax’ is true.
+That is: ‘∃xAx’ says that some xmakes ‘Ax’ true.
+7. Weallowvariablestorefertoanything thatwemightwanttotalkabout. Sooursymbolizationkeywillalsotelluswhich
+things we might want to talk about—it will also include a domain.
+(a) A domain specifies which things we might be talking about. It says which things a name or a variable in our
+language could refer to.
+(b) So: if something isn’t included in our domain, then we can’t have a name for that thing.
+8. Which domain we have in our symbolization key will make a difference with respect to how we translate from English
+into PL.
+◃ IfourdomainisallstudentsatPitt, and‘D ’isthepredicate‘ hasadog’, thenweshouldtranslate‘Allstudents
+at Pitt have a dog’ with ‘∀x Dx’
+◃ If our domain is all people, ‘D ’ is the predicate ‘ has a dog’, and ‘P ’ is the predicate ‘ is a student at Pitt’,
+then we should translate ‘All students at Pitt have a dog’ with ‘∀x (Px → Dx)’.
+9. In sum, a symbolization key:
+◃ tells us what the domain is (the domain can’t be empty)
+◃ for each relevant name, it gives us something in the domain which that name refers to (we allow that one thing
+could have multiple names, but each name must refer to one and only one thing); and
+◃ for each relevant predicate, it tells us which gappy statement that predicate represents.
+10. We’ll talk more about this next class, but here are four important statement forms, and their translation into PL:
+All Fs are Gs : ∀x(Fx → Gx)
+No Fs are Gs : ∀x(Fx → ¬Gx)
+Some Fs are Gs : ∃x(Fx∧ Gx)
+Some Fs are not Gs : ∃x(Fx∧ ¬Gx)
+108
+H16 / Introduction to Predicate Logic / PHIL 110
+J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 108

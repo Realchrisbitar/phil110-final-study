@@ -1,0 +1,32 @@
+1. Recall the meanings of the five logical operators ‘¬’, ‘∧’, ‘∨’, ‘→’, and ‘↔’.
+A ¬A
+T F
+F T
+A B A∧ B A∨ B A→ B A↔ B
+T T T T T T
+T F F T F F
+F T F T T F
+F F F F T T
+2. We can work out the truth-value (true or false) of complicated sentences by working out the truth-values of their sub-
+sentences. This allows us to determine the meaning of any arbitrary sentence of SL. For instance:
+P Q ¬ P ∧ Q
+T T F T F T
+T F F T F F
+F T T F T T
+F F T F F F
+(a) To understand this truth-table, consider the first row: it tells us that, if both ‘P’ and ‘Q’ are true, then the sub-
+sentence ‘¬P’ is false, and the sentence ‘¬P ∧Q’ is false. The third row tells us that, if ‘P’ is false and ‘Q’ is true,
+then the sub-sentence ‘¬P’ is true, and the sentence ‘¬P ∧Q’ is true.
+(b) More generally, in every row, the truth-value of a sub-sentence is written beneath the main operator associated
+withthatsub-sentence. Toemphasizethat‘∧’isthemainoperatoroftheentiresentence, I’veplaced a boxaround
+that column of the truth-table. (You should do this on your problem sets and tests.)
+3. In SL, the truth-value of non-atomic sentences is a function of the truth-values of the atomic sentences appearing
+therein.
+◃ That’sbecausetheoperatorsofSLaretruth-functional. Noteveryoperatoristruth-functionalinthisway. Consider
+‘because’.
+Because the logical operators of SL are truth-functional, then only thing we need to know in order to say whether a
+sentence of SL are true or false is what we will call a valuation.
+A valuation is an assignment of truth-values (either true or false) to the statement letters of SL.
+◃ Each row of a truth-table represents a valuation. And the rows of the truth-table represent all possible valuations
+(for the statements letters appearing in the sentences of interest).
+10. Truth-functionality and Valuations · phil 110 · 9/18/2026

@@ -1,0 +1,144 @@
+sentence logic entailment, satisfiability, tautologies, and contradictions ·exercises
+a. entailment. Write out truth-tables to determine whether the following claims are true or false
+1. P |= P ∨Q
+2. A |= B → A
+3. X →Y |=Y → X
+4. S ↔ T , ¬S |= ¬T
+35b. satisfiability. Writeouttruth-tablestodeterminewhetherthefollowingcollectionsofsentencesofSLaresatisfiable
+or unsatisfiable.
+1. P → Q, ¬P → Q, ¬Q
+2. ¬(X ∧Y ), ¬(X ∨Y )
+c. tautologies and contradictions. Write out truth-tables to determine whether the following sentences of SL are
+tautologies, contradictions, or neither tautologies nor contradictions.
+1. (P → P) → P
+2. P → ¬P
+3. ¬(P → P)
+36problem set 3 ·phil 0500 · due: 9/30/2019
+Remember: when you write out your truth-tables, the statement letters on the left-hand-side should be in alphabetical
+order, and you should indicate in some way which column is under the main operator of every sentence.
+Part 1: Entailment
+Write out truth-tables to determine whether the following claims are true or false.
+1. P → Q , Q → P |= P ↔ Q
+2. A ∧ ¬A |= Y
+3. Y |= A ∨ ¬A
+4. P ∨Q, Q → P |= P
+5. P → Q, Q → R |= ¬R → ¬P
+Part 2: Satisfiability
+Write out truth-tables to determine whether the following collections of sentences of SL are satisfiable or unsatisfiable.
+6. ( J → J ) → H , ¬ J , ¬H
+7. (A → B) ↔ (¬B ∨ A), A
+8. A → B , B → C , C → ¬A
+Part 3: Tautologies and Contradictions
+Write out truth-tables to determine whether the following sentences of SL are tautologies, contradictions, or neither
+tautologies nor contradictions.
+10. ¬B → [(B ∨ D) → D]
+11. (M ↔ N ) ∧ (M ↔ ¬N )
+Part 4: True/False
+Are the following claims true or false?
+12. If a sentence of SL is a contradiction, then it is a necessary falsehood.
+13. If an argument is valid, then, when translated into SL, its premises will entail its conclusion.
+14. If Pdoesn’t entail C, then the argument P ∴ Cis invalid.
+15. If a collection of sentences is unsatisfiable, then they are jointly impossible.
+37problem set 3 solutions ·phil 0500
+Part 1: Entailment
+Write out truth-tables to determine whether the following claims are true or false.
+1. P → Q , Q → P |= P ↔ Q
+P Q P → Q Q → P P ↔ Q
+T T T T T T T T T T T
+T F T F F F T T T F F
+F T F T T T F F F F T
+F F F T F F T F F T F
+The claim is true. There’s no row in which ‘P → Q’ and ‘Q → P’ are both true and in which ‘P ↔ Q’ is false, so
+‘P → Q’ and ‘Q → P’ entail ‘P ↔ Q’.
+2. A ∧ ¬A |= Y
+A Y A ∧ ¬ A Y
+T T T F F T T
+T F T F F T F
+F T F F T F T
+F F F F T F F
+The claim is true. There’s no row in which ‘A ∧¬A’ is true and in which ‘Y ’ is false (since there’s no row in which
+‘A ∧ ¬A’ is true), so ‘A ∧ ¬A’ entails ‘Y ’.
+3. Y |= A ∨ ¬A
+A Y Y A ∨ ¬ A
+T T T T T F T
+T F F T T F T
+F T T F T T F
+F F F F T T F
+The claim is true. There’s no row in which ‘Y ’ is true and in which ‘A ∨¬A’ is false (since there’s no row in which
+‘A ∨ ¬A’ is true), so ‘Y ’ entails ‘A ∨ ¬A’.
+4. P ∨Q, Q → P |= P
+P Q P ∨ Q Q → P P
+T T T T T T T T T
+T F T T F F T T T
+F T F T T T F F F
+F F F F F F T F F
+The claim is true. There’s no row in which ‘P ∨Q’ and ‘Q → P’ are both true and in which ‘P’ is false, so ‘P ∨Q’
+and ‘Q → P’ entail ‘P’.
+5. P → Q, Q → R |= ¬R → ¬P
+38P Q R P → Q Q → R ∼ R → ∼ P
+T T T T T T T T T F T T F T
+T T F T T T T F F T F F F T
+T F T T F F F T T F T T F T
+T F F T F F F T F T F F F T
+F T T F T T T T T F T T T F
+F T F F T T T F F T F T T F
+F F T F T F F T T F T T T F
+F F F F T F F T F T F T T F
+The claim is true. There’s no row in which ‘P → Q’ and ‘Q → R’ are both true and in which ‘¬R → ¬P’ is false,
+so ‘P → Q’ and ‘Q → R’ entail ‘¬R → ¬P’.
+Part 2: Satisfiability
+Write out truth-tables to determine whether the following collections of sentences of SL are satisfiable or unsatisfiable.
+6. ( J → J ) → H , ¬ J , ¬H
+H J ( J → J ) → H ¬ J ∼ H
+T T T T T T T F T F T
+T F F T F T T T F F T
+F T T T T F F F T T F
+F F F T F F F T F T F
+There’s no row in which all of the sentences are true, so the sentences are unsatisfiable.
+7. (A → B) ↔ (¬B ∨ A), A
+A B ( A → B ) ↔ ( ¬ B ∨ A ) A
+T T T T T T F T T T T
+T F T F F F T F T T T
+F T F T T F F T F F F
+F F F T F T T F T F F
+Both sentences are true in the first row, so the sentences are satisfiable.
+8. A → B , B → C , C → ¬A
+A B C A → B B → C C → ¬ A
+T T T T T T T T T T F F T
+T T F T T T T F F F T F T
+T F T T F F F T T T F F T
+T F F T F F F T F F T F T
+F T T F T T T T T T T T F
+F T F F T T T F F F T T F
+F F T F T F F T T T T T F
+F F F F T F F T F F T T F
+All sentences are true in the 5th, 7th, and 8th rows. So the sentences are satisfiable.
+39Part 3: Tautologies and Contradictions
+Write out truth-tables to determine whether the following sentences of SL are tautologies, contradictions, or neither
+tautologies nor contradictions.
+10. ¬B → [(B ∨ D) → D]
+B D ¬ B → [( B ∨ D ) → D ]
+T T F T T T T T T T
+T F F T T T T F F F
+F T T F T F T T T T
+F F T F T F F F T F
+The sentence is true in every row, so it is a tautology.
+11. (M ↔ N ) ∧ (M ↔ ¬N )
+M N ( M ↔ N ) ∧ ( M ↔ ¬ N )
+T T T T T F T F F T
+T F T F F F T T T F
+F T F F T F F T F T
+F F F T F F F F T F
+The sentence is false in every row, so it is a contradiction.
+Part 4: True/False
+Are the following claims true or false?
+12. If a sentence of SL is a contradiction, then it is a necessary falsehood.
+True. If a sentence is false on every valuation, then it must be false in every possibility.
+13. If an argument is valid, then, when translated into SL, its premises will entail its conclusion.
+False. Some valid arguments have premises that don’t entail their conclusions.
+14. If Pdoesn’t entail C, then the argument P ∴ Cis invalid.
+False. Some valid arguments have premises that don’t entail their conclusions.
+15. If a collection of sentences is unsatisfiable, then they are jointly impossible.
+True. If every valuation makes one of the sentences false, then every possibility must make one of the
+sentences false.
+40

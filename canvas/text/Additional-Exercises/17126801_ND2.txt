@@ -1,0 +1,103 @@
+phil 110 · Natural Deduction for SL                                                            10/9/2026
+
+Additional Exercises: Natural Deduction 2
+
+Use the basic natural-deduction rules from class. Select one answer unless stated otherwise.
+
+
+1. If you can justify A → B using →I, you can also justify B on that same line using →E.
+
+   True / False
+
+
+
+
+2. Lines 1 and 2 contain the premises A → B and A ∧ C, respectively. Which of the following can be
+justified on line 3 by one application of a basic rule? Select all that apply.
+
+  (a) B                       (b) B ∧ A               (c) A                   (d) A → B
+
+
+
+
+3. Contradiction elimination (⊥E) cites one accessible line. What must appear on that line?
+
+  (a) P ∨ Q                   (b) P
+                                  X                   (c) ¬P                  (d) ⊥
+
+
+
+
+4. Which diagram applies →I correctly? Assume B has been correctly derived within the subproof;
+only the relevant lines are shown.
+
+  (a)                                                 (b)
+        1      A                                              1    A
+
+        2      B                                              2    B
+
+        3      A→B              →I 1–2                        3   A→B            →I 1–2
+
+
+
+  (c)                                                 (d)
+        1      A                                              1    A
+
+        2      B                                              2    B
+
+        3   A→B                 →I 1, 2                       3    A→B           →I 1, 2
+
+
+
+
+                                                  1
+phil 110 · Natural Deduction for SL                                                             10/9/2026
+
+Additional Exercises: Natural Deduction 2
+
+
+5. An accessible, completed subproof begins with ¬A and ends with ⊥. Which sentences can be
+justified on the next line by a single application of a basic rule citing that same subproof? Select all
+that apply.
+
+  (a) A                       (b) ¬A                    (c) ¬¬A                  (d) A ∧ ¬A
+
+
+
+6. When working backward from ¬A, what must you construct to apply ¬I?
+
+  (a) a subproof beginning with ⊥ and ending with A
+
+  (b) two subproofs, one beginning with A and one with ⊥
+
+  (c) a subproof beginning with A and ending with ⊥
+
+  (d) proofs of both A and ⊥
+
+
+
+
+7. To prove A using ¬E, you begin a subproof with ¬A and aim to derive ⊥. To obtain ⊥ by applying
+⊥I to that assumption and another sentence, which sentence should you try to derive?
+
+  (a) ⊥                       (b) ¬¬A                   (c) A                    (d) ¬A
+
+
+
+
+8. A ⊢ B says that there is a proof ending with B. What premise or premises does this notation
+specify?
+
+  (a) ⊥                       (b) none                  (c) A, B                 (d) A
+
+
+
+9. If A ⊢ B, then also ⊢ A → B.
+
+   True / False
+
+
+
+
+                                                    2
+

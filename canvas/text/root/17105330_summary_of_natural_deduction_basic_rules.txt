@@ -1,0 +1,68 @@
+summary of natural deduction rules
+Assumption
+◃ A
+Conjunction Introduction (∧I )
+A
+B
+◃ A∧ B
+Conjunction Elimination (∧E)
+A∧ B
+◃ A
+◃ B
+Disjunction Introduction (∨I )
+A
+◃ A∨ B
+◃ B∨ A
+Disjunction Elimination (∨E)
+A∨ B
+A
+. . .
+C
+B
+. . .
+C
+◃ C
+Conditional Introduction (→ I )
+A
+. . .
+B
+◃ A→ B
+Conditional Elimination (→ E)
+A→ B
+A
+◃ B
+Biconditional Introduction
+(↔ I )
+A
+. . .
+B
+B
+. . .
+A
+◃ A↔ B
+Biconditional Elimination
+(↔ E)
+A↔ B
+A
+◃ B
+A↔ B
+B
+◃ A
+Negation Introduction (¬I )
+A
+. . .
+⊥
+◃ ¬A
+Negation Elimination (¬E)
+¬A
+. . .
+⊥
+◃ A
+Contradiction Introduction (⊥I )
+A
+¬A
+◃ ⊥
+Contradiction Elimination (⊥E)
+⊥
+◃ A
+50

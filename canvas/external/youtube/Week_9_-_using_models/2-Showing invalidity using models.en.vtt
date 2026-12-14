@@ -1,0 +1,1872 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:01.199 --> 00:00:02.550 align:start position:0%
+ 
+in<00:00:01.360><c> this</c><00:00:01.520><c> video</c><00:00:01.920><c> we'll</c><00:00:02.159><c> talk</c><00:00:02.320><c> about</c>
+
+00:00:02.550 --> 00:00:02.560 align:start position:0%
+in this video we'll talk about
+ 
+
+00:00:02.560 --> 00:00:03.909 align:start position:0%
+in this video we'll talk about
+constructing<00:00:03.199><c> models</c><00:00:03.679><c> in</c>
+
+00:00:03.909 --> 00:00:03.919 align:start position:0%
+constructing models in
+ 
+
+00:00:03.919 --> 00:00:10.470 align:start position:0%
+constructing models in
+ql<00:00:05.359><c> to</c><00:00:05.520><c> show</c><00:00:05.759><c> that</c><00:00:06.000><c> arguments</c><00:00:06.560><c> are</c><00:00:06.720><c> invalid</c>
+
+00:00:10.470 --> 00:00:10.480 align:start position:0%
+ 
+ 
+
+00:00:10.480 --> 00:00:12.230 align:start position:0%
+ 
+in<00:00:10.639><c> the</c><00:00:10.719><c> last</c><00:00:10.960><c> video</c><00:00:11.519><c> we</c><00:00:11.679><c> learned</c><00:00:11.920><c> how</c><00:00:12.000><c> to</c><00:00:12.080><c> show</c>
+
+00:00:12.230 --> 00:00:12.240 align:start position:0%
+in the last video we learned how to show
+ 
+
+00:00:12.240 --> 00:00:14.390 align:start position:0%
+in the last video we learned how to show
+that<00:00:12.400><c> a</c><00:00:12.480><c> sentence</c><00:00:12.880><c> is</c><00:00:12.960><c> contingent</c>
+
+00:00:14.390 --> 00:00:14.400 align:start position:0%
+that a sentence is contingent
+ 
+
+00:00:14.400 --> 00:00:17.510 align:start position:0%
+that a sentence is contingent
+namely<00:00:15.280><c> construct</c><00:00:15.839><c> two</c><00:00:16.080><c> models</c><00:00:17.039><c> one</c><00:00:17.279><c> in</c><00:00:17.359><c> which</c>
+
+00:00:17.510 --> 00:00:17.520 align:start position:0%
+namely construct two models one in which
+ 
+
+00:00:17.520 --> 00:00:18.310 align:start position:0%
+namely construct two models one in which
+it's<00:00:17.760><c> true</c>
+
+00:00:18.310 --> 00:00:18.320 align:start position:0%
+it's true
+ 
+
+00:00:18.320 --> 00:00:21.109 align:start position:0%
+it's true
+and<00:00:18.480><c> another</c><00:00:18.800><c> in</c><00:00:18.880><c> which</c><00:00:19.119><c> it's</c><00:00:19.359><c> false</c><00:00:20.800><c> but</c><00:00:20.960><c> what</c>
+
+00:00:21.109 --> 00:00:21.119 align:start position:0%
+and another in which it's false but what
+ 
+
+00:00:21.119 --> 00:00:21.670 align:start position:0%
+and another in which it's false but what
+about
+
+00:00:21.670 --> 00:00:21.680 align:start position:0%
+about
+ 
+
+00:00:21.680 --> 00:00:24.070 align:start position:0%
+about
+arguments<00:00:22.960><c> recall</c><00:00:23.279><c> that</c><00:00:23.439><c> the</c><00:00:23.600><c> property</c><00:00:23.920><c> that</c>
+
+00:00:24.070 --> 00:00:24.080 align:start position:0%
+arguments recall that the property that
+ 
+
+00:00:24.080 --> 00:00:25.109 align:start position:0%
+arguments recall that the property that
+interests<00:00:24.560><c> us</c><00:00:24.720><c> for</c><00:00:24.880><c> an</c>
+
+00:00:25.109 --> 00:00:25.119 align:start position:0%
+interests us for an
+ 
+
+00:00:25.119 --> 00:00:28.830 align:start position:0%
+interests us for an
+argument<00:00:25.760><c> is</c><00:00:25.920><c> whether</c><00:00:26.160><c> it's</c><00:00:26.480><c> valid</c><00:00:27.279><c> or</c>
+
+00:00:28.830 --> 00:00:28.840 align:start position:0%
+argument is whether it's valid or
+ 
+
+00:00:28.840 --> 00:00:29.990 align:start position:0%
+argument is whether it's valid or
+invalid
+
+00:00:29.990 --> 00:00:30.000 align:start position:0%
+invalid
+ 
+
+00:00:30.000 --> 00:00:31.830 align:start position:0%
+invalid
+to<00:00:30.160><c> say</c><00:00:30.320><c> that</c><00:00:30.480><c> an</c><00:00:30.640><c> argument</c><00:00:31.039><c> is</c><00:00:31.199><c> deductively</c>
+
+00:00:31.830 --> 00:00:31.840 align:start position:0%
+to say that an argument is deductively
+ 
+
+00:00:31.840 --> 00:00:34.310 align:start position:0%
+to say that an argument is deductively
+valid<00:00:32.640><c> means</c><00:00:32.960><c> that</c><00:00:33.120><c> it</c><00:00:33.200><c> is</c><00:00:33.360><c> impossible</c>
+
+00:00:34.310 --> 00:00:34.320 align:start position:0%
+valid means that it is impossible
+ 
+
+00:00:34.320 --> 00:00:36.790 align:start position:0%
+valid means that it is impossible
+for<00:00:34.480><c> the</c><00:00:34.640><c> premises</c><00:00:35.200><c> to</c><00:00:35.280><c> be</c><00:00:35.520><c> true</c><00:00:36.480><c> and</c><00:00:36.640><c> the</c>
+
+00:00:36.790 --> 00:00:36.800 align:start position:0%
+for the premises to be true and the
+ 
+
+00:00:36.800 --> 00:00:37.510 align:start position:0%
+for the premises to be true and the
+conclusion
+
+00:00:37.510 --> 00:00:37.520 align:start position:0%
+conclusion
+ 
+
+00:00:37.520 --> 00:00:40.790 align:start position:0%
+conclusion
+false<00:00:39.520><c> to</c><00:00:39.680><c> say</c><00:00:39.840><c> that</c><00:00:40.000><c> the</c><00:00:40.079><c> argument</c><00:00:40.480><c> is</c>
+
+00:00:40.790 --> 00:00:40.800 align:start position:0%
+false to say that the argument is
+ 
+
+00:00:40.800 --> 00:00:43.110 align:start position:0%
+false to say that the argument is
+invalid<00:00:41.600><c> on</c><00:00:41.760><c> the</c><00:00:41.840><c> other</c><00:00:42.000><c> hand</c><00:00:42.640><c> means</c><00:00:42.960><c> that</c>
+
+00:00:43.110 --> 00:00:43.120 align:start position:0%
+invalid on the other hand means that
+ 
+
+00:00:43.120 --> 00:00:43.990 align:start position:0%
+invalid on the other hand means that
+it's<00:00:43.360><c> possible</c>
+
+00:00:43.990 --> 00:00:44.000 align:start position:0%
+it's possible
+ 
+
+00:00:44.000 --> 00:00:46.150 align:start position:0%
+it's possible
+for<00:00:44.160><c> the</c><00:00:44.320><c> premises</c><00:00:44.879><c> to</c><00:00:44.960><c> be</c><00:00:45.120><c> true</c><00:00:45.840><c> and</c><00:00:46.079><c> the</c>
+
+00:00:46.150 --> 00:00:46.160 align:start position:0%
+for the premises to be true and the
+ 
+
+00:00:46.160 --> 00:00:49.590 align:start position:0%
+for the premises to be true and the
+conclusion<00:00:46.800><c> false</c>
+
+00:00:49.590 --> 00:00:49.600 align:start position:0%
+ 
+ 
+
+00:00:49.600 --> 00:00:52.229 align:start position:0%
+ 
+to<00:00:49.760><c> say</c><00:00:49.920><c> that</c><00:00:50.000><c> an</c><00:00:50.160><c> argument</c><00:00:50.480><c> is</c><00:00:50.640><c> valid</c><00:00:50.960><c> in</c><00:00:51.199><c> ql</c>
+
+00:00:52.229 --> 00:00:52.239 align:start position:0%
+to say that an argument is valid in ql
+ 
+
+00:00:52.239 --> 00:00:53.270 align:start position:0%
+to say that an argument is valid in ql
+means<00:00:52.480><c> that</c><00:00:52.640><c> there's</c><00:00:52.879><c> no</c>
+
+00:00:53.270 --> 00:00:53.280 align:start position:0%
+means that there's no
+ 
+
+00:00:53.280 --> 00:00:55.910 align:start position:0%
+means that there's no
+model<00:00:53.840><c> in</c><00:00:53.920><c> which</c><00:00:54.160><c> the</c><00:00:54.320><c> premises</c><00:00:54.879><c> are</c><00:00:55.039><c> true</c><00:00:55.760><c> and</c>
+
+00:00:55.910 --> 00:00:55.920 align:start position:0%
+model in which the premises are true and
+ 
+
+00:00:55.920 --> 00:00:56.869 align:start position:0%
+model in which the premises are true and
+the<00:00:56.079><c> conclusion</c>
+
+00:00:56.869 --> 00:00:56.879 align:start position:0%
+the conclusion
+ 
+
+00:00:56.879 --> 00:01:01.189 align:start position:0%
+the conclusion
+false<00:00:59.680><c> it's</c><00:00:59.920><c> awkward</c><00:01:00.399><c> to</c><00:01:00.559><c> try</c><00:01:00.719><c> and</c><00:01:00.879><c> show</c><00:01:01.039><c> that</c>
+
+00:01:01.189 --> 00:01:01.199 align:start position:0%
+false it's awkward to try and show that
+ 
+
+00:01:01.199 --> 00:01:02.790 align:start position:0%
+false it's awkward to try and show that
+an<00:01:01.359><c> argument</c><00:01:01.760><c> is</c><00:01:01.920><c> valid</c>
+
+00:01:02.790 --> 00:01:02.800 align:start position:0%
+an argument is valid
+ 
+
+00:01:02.800 --> 00:01:04.789 align:start position:0%
+an argument is valid
+because<00:01:03.039><c> it</c><00:01:03.199><c> requires</c><00:01:03.680><c> considering</c><00:01:04.479><c> all</c>
+
+00:01:04.789 --> 00:01:04.799 align:start position:0%
+because it requires considering all
+ 
+
+00:01:04.799 --> 00:01:06.230 align:start position:0%
+because it requires considering all
+possible<00:01:05.439><c> models</c>
+
+00:01:06.230 --> 00:01:06.240 align:start position:0%
+possible models
+ 
+
+00:01:06.240 --> 00:01:07.910 align:start position:0%
+possible models
+we<00:01:06.400><c> have</c><00:01:06.560><c> to</c><00:01:06.640><c> consider</c><00:01:07.119><c> all</c><00:01:07.280><c> of</c><00:01:07.360><c> the</c><00:01:07.520><c> infinite</c>
+
+00:01:07.910 --> 00:01:07.920 align:start position:0%
+we have to consider all of the infinite
+ 
+
+00:01:07.920 --> 00:01:09.429 align:start position:0%
+we have to consider all of the infinite
+many<00:01:08.159><c> possible</c><00:01:08.560><c> models</c>
+
+00:01:09.429 --> 00:01:09.439 align:start position:0%
+many possible models
+ 
+
+00:01:09.439 --> 00:01:11.030 align:start position:0%
+many possible models
+and<00:01:09.680><c> show</c><00:01:09.840><c> that</c><00:01:10.000><c> regardless</c><00:01:10.640><c> of</c><00:01:10.720><c> how</c><00:01:10.880><c> they</c>
+
+00:01:11.030 --> 00:01:11.040 align:start position:0%
+and show that regardless of how they
+ 
+
+00:01:11.040 --> 00:01:13.830 align:start position:0%
+and show that regardless of how they
+turn<00:01:11.360><c> out</c><00:01:12.320><c> it</c><00:01:12.560><c> couldn't</c><00:01:12.880><c> be</c><00:01:13.040><c> the</c><00:01:13.200><c> case</c>
+
+00:01:13.830 --> 00:01:13.840 align:start position:0%
+turn out it couldn't be the case
+ 
+
+00:01:13.840 --> 00:01:15.350 align:start position:0%
+turn out it couldn't be the case
+that<00:01:14.000><c> the</c><00:01:14.159><c> premises</c><00:01:14.640><c> would</c><00:01:14.799><c> be</c><00:01:14.880><c> true</c><00:01:15.200><c> and</c><00:01:15.280><c> the</c>
+
+00:01:15.350 --> 00:01:15.360 align:start position:0%
+that the premises would be true and the
+ 
+
+00:01:15.360 --> 00:01:18.310 align:start position:0%
+that the premises would be true and the
+conclusion<00:01:16.000><c> false</c>
+
+00:01:18.310 --> 00:01:18.320 align:start position:0%
+conclusion false
+ 
+
+00:01:18.320 --> 00:01:20.630 align:start position:0%
+conclusion false
+to<00:01:18.479><c> show</c><00:01:18.640><c> that</c><00:01:18.799><c> an</c><00:01:18.960><c> argument</c><00:01:19.360><c> is</c><00:01:19.600><c> invalid</c><00:01:20.560><c> on</c>
+
+00:01:20.630 --> 00:01:20.640 align:start position:0%
+to show that an argument is invalid on
+ 
+
+00:01:20.640 --> 00:01:21.830 align:start position:0%
+to show that an argument is invalid on
+the<00:01:20.799><c> other</c><00:01:20.960><c> hand</c>
+
+00:01:21.830 --> 00:01:21.840 align:start position:0%
+the other hand
+ 
+
+00:01:21.840 --> 00:01:23.990 align:start position:0%
+the other hand
+we<00:01:22.000><c> construct</c><00:01:22.560><c> one</c><00:01:22.880><c> model</c><00:01:23.520><c> in</c><00:01:23.600><c> which</c><00:01:23.840><c> the</c>
+
+00:01:23.990 --> 00:01:24.000 align:start position:0%
+we construct one model in which the
+ 
+
+00:01:24.000 --> 00:01:25.670 align:start position:0%
+we construct one model in which the
+premises<00:01:24.479><c> are</c><00:01:24.640><c> true</c>
+
+00:01:25.670 --> 00:01:25.680 align:start position:0%
+premises are true
+ 
+
+00:01:25.680 --> 00:01:29.830 align:start position:0%
+premises are true
+and<00:01:25.840><c> the</c><00:01:26.000><c> conclusion</c><00:01:26.479><c> is</c><00:01:26.720><c> false</c>
+
+00:01:29.830 --> 00:01:29.840 align:start position:0%
+ 
+ 
+
+00:01:29.840 --> 00:01:33.190 align:start position:0%
+ 
+it's<00:01:30.079><c> called</c><00:01:30.400><c> a</c><00:01:30.640><c> counter-example</c><00:01:31.600><c> model</c>
+
+00:01:33.190 --> 00:01:33.200 align:start position:0%
+it's called a counter-example model
+ 
+
+00:01:33.200 --> 00:01:34.789 align:start position:0%
+it's called a counter-example model
+because<00:01:33.520><c> it's</c><00:01:33.680><c> a</c><00:01:33.759><c> counter-example</c><00:01:34.560><c> to</c><00:01:34.720><c> the</c>
+
+00:01:34.789 --> 00:01:34.799 align:start position:0%
+because it's a counter-example to the
+ 
+
+00:01:34.799 --> 00:01:36.469 align:start position:0%
+because it's a counter-example to the
+would-be<00:01:35.280><c> validity</c><00:01:35.759><c> of</c><00:01:35.840><c> the</c><00:01:35.920><c> argument</c><00:01:36.400><c> it</c>
+
+00:01:36.469 --> 00:01:36.479 align:start position:0%
+would-be validity of the argument it
+ 
+
+00:01:36.479 --> 00:01:38.710 align:start position:0%
+would-be validity of the argument it
+shows<00:01:36.799><c> the</c><00:01:37.119><c> argument</c><00:01:37.600><c> isn't</c><00:01:37.920><c> valid</c>
+
+00:01:38.710 --> 00:01:38.720 align:start position:0%
+shows the argument isn't valid
+ 
+
+00:01:38.720 --> 00:01:42.310 align:start position:0%
+shows the argument isn't valid
+that<00:01:38.960><c> is</c><00:01:39.280><c> it's</c><00:01:39.680><c> invalid</c>
+
+00:01:42.310 --> 00:01:42.320 align:start position:0%
+that is it's invalid
+ 
+
+00:01:42.320 --> 00:01:45.590 align:start position:0%
+that is it's invalid
+consider<00:01:42.720><c> this</c><00:01:42.960><c> argument</c><00:01:44.159><c> for</c><00:01:44.399><c> all</c><00:01:44.640><c> x</c><00:01:45.040><c> mx</c>
+
+00:01:45.590 --> 00:01:45.600 align:start position:0%
+consider this argument for all x mx
+ 
+
+00:01:45.600 --> 00:01:49.590 align:start position:0%
+consider this argument for all x mx
+arrow<00:01:45.920><c> nx</c><00:01:47.280><c> nc</c><00:01:48.479><c> therefore</c>
+
+00:01:49.590 --> 00:01:49.600 align:start position:0%
+arrow nx nc therefore
+ 
+
+00:01:49.600 --> 00:01:53.990 align:start position:0%
+arrow nx nc therefore
+mc<00:01:52.079><c> to</c><00:01:52.240><c> give</c><00:01:52.479><c> a</c><00:01:52.560><c> model</c><00:01:52.960><c> we</c><00:01:53.119><c> need</c><00:01:53.280><c> to</c><00:01:53.360><c> specify</c><00:01:53.920><c> a</c>
+
+00:01:53.990 --> 00:01:54.000 align:start position:0%
+mc to give a model we need to specify a
+ 
+
+00:01:54.000 --> 00:01:55.749 align:start position:0%
+mc to give a model we need to specify a
+universe<00:01:54.399><c> of</c><00:01:54.479><c> discourse</c>
+
+00:01:55.749 --> 00:01:55.759 align:start position:0%
+universe of discourse
+ 
+
+00:01:55.759 --> 00:01:57.749 align:start position:0%
+universe of discourse
+an<00:01:55.920><c> extension</c><00:01:56.719><c> for</c><00:01:56.960><c> both</c><00:01:57.200><c> the</c><00:01:57.360><c> predicates</c>
+
+00:01:57.749 --> 00:01:57.759 align:start position:0%
+an extension for both the predicates
+ 
+
+00:01:57.759 --> 00:01:59.990 align:start position:0%
+an extension for both the predicates
+that<00:01:57.840><c> appear</c><00:01:58.159><c> in</c><00:01:58.320><c> it</c><00:01:58.640><c> and</c><00:01:58.880><c> a</c><00:01:58.960><c> referent</c>
+
+00:01:59.990 --> 00:02:00.000 align:start position:0%
+that appear in it and a referent
+ 
+
+00:02:00.000 --> 00:02:03.109 align:start position:0%
+that appear in it and a referent
+for<00:02:00.159><c> the</c><00:02:00.240><c> constant</c>
+
+00:02:03.109 --> 00:02:03.119 align:start position:0%
+ 
+ 
+
+00:02:03.119 --> 00:02:04.870 align:start position:0%
+ 
+let's<00:02:03.280><c> try</c><00:02:03.520><c> universal</c><00:02:03.920><c> discourse</c><00:02:04.320><c> with</c><00:02:04.560><c> just</c>
+
+00:02:04.870 --> 00:02:04.880 align:start position:0%
+let's try universal discourse with just
+ 
+
+00:02:04.880 --> 00:02:07.510 align:start position:0%
+let's try universal discourse with just
+one<00:02:05.119><c> thing</c><00:02:05.360><c> in</c><00:02:05.520><c> it</c><00:02:06.079><c> it</c><00:02:06.240><c> could</c><00:02:06.399><c> be</c><00:02:06.560><c> anything</c>
+
+00:02:07.510 --> 00:02:07.520 align:start position:0%
+one thing in it it could be anything
+ 
+
+00:02:07.520 --> 00:02:09.589 align:start position:0%
+one thing in it it could be anything
+for<00:02:07.680><c> example</c><00:02:08.800><c> let's</c><00:02:09.039><c> take</c><00:02:09.200><c> the</c><00:02:09.360><c> set</c>
+
+00:02:09.589 --> 00:02:09.599 align:start position:0%
+for example let's take the set
+ 
+
+00:02:09.599 --> 00:02:14.309 align:start position:0%
+for example let's take the set
+containing<00:02:10.080><c> the</c><00:02:10.239><c> number</c><00:02:10.560><c> one</c>
+
+00:02:14.309 --> 00:02:14.319 align:start position:0%
+ 
+ 
+
+00:02:14.319 --> 00:02:16.390 align:start position:0%
+ 
+the<00:02:14.480><c> referent</c><00:02:14.879><c> of</c><00:02:15.040><c> c</c><00:02:15.440><c> must</c><00:02:15.760><c> be</c><00:02:15.920><c> a</c><00:02:16.000><c> member</c><00:02:16.319><c> of</c>
+
+00:02:16.390 --> 00:02:16.400 align:start position:0%
+the referent of c must be a member of
+ 
+
+00:02:16.400 --> 00:02:17.670 align:start position:0%
+the referent of c must be a member of
+the<00:02:16.480><c> universe</c><00:02:16.800><c> of</c><00:02:16.879><c> discourse</c>
+
+00:02:17.670 --> 00:02:17.680 align:start position:0%
+the universe of discourse
+ 
+
+00:02:17.680 --> 00:02:20.550 align:start position:0%
+the universe of discourse
+so<00:02:17.920><c> it</c><00:02:18.000><c> has</c><00:02:18.160><c> to</c><00:02:18.319><c> be</c><00:02:18.560><c> one</c><00:02:19.920><c> now</c><00:02:20.080><c> to</c><00:02:20.160><c> show</c><00:02:20.400><c> that</c><00:02:20.480><c> the</c>
+
+00:02:20.550 --> 00:02:20.560 align:start position:0%
+so it has to be one now to show that the
+ 
+
+00:02:20.560 --> 00:02:22.390 align:start position:0%
+so it has to be one now to show that the
+argument<00:02:20.879><c> is</c><00:02:21.120><c> invalid</c><00:02:21.680><c> we</c><00:02:21.840><c> need</c><00:02:22.000><c> to</c><00:02:22.080><c> make</c><00:02:22.239><c> the</c>
+
+00:02:22.390 --> 00:02:22.400 align:start position:0%
+argument is invalid we need to make the
+ 
+
+00:02:22.400 --> 00:02:24.309 align:start position:0%
+argument is invalid we need to make the
+premises<00:02:23.040><c> true</c><00:02:23.360><c> and</c><00:02:23.440><c> the</c><00:02:23.520><c> conclusion</c>
+
+00:02:24.309 --> 00:02:24.319 align:start position:0%
+premises true and the conclusion
+ 
+
+00:02:24.319 --> 00:02:27.830 align:start position:0%
+premises true and the conclusion
+false<00:02:27.040><c> to</c><00:02:27.200><c> make</c>
+
+00:02:27.830 --> 00:02:27.840 align:start position:0%
+false to make
+ 
+
+00:02:27.840 --> 00:02:30.869 align:start position:0%
+false to make
+the<00:02:28.239><c> second</c><00:02:28.720><c> premise</c><00:02:29.280><c> true</c><00:02:29.760><c> to</c><00:02:29.920><c> make</c><00:02:30.239><c> nc</c>
+
+00:02:30.869 --> 00:02:30.879 align:start position:0%
+the second premise true to make nc
+ 
+
+00:02:30.879 --> 00:02:33.910 align:start position:0%
+the second premise true to make nc
+true<00:02:32.720><c> we'll</c><00:02:33.040><c> have</c><00:02:33.200><c> to</c><00:02:33.440><c> put</c>
+
+00:02:33.910 --> 00:02:33.920 align:start position:0%
+true we'll have to put
+ 
+
+00:02:33.920 --> 00:02:37.030 align:start position:0%
+true we'll have to put
+the<00:02:34.160><c> referent</c><00:02:34.640><c> of</c><00:02:34.800><c> c</c><00:02:35.120><c> in</c><00:02:35.280><c> the</c><00:02:35.360><c> extension</c><00:02:35.920><c> of</c><00:02:36.160><c> n</c>
+
+00:02:37.030 --> 00:02:37.040 align:start position:0%
+the referent of c in the extension of n
+ 
+
+00:02:37.040 --> 00:02:38.790 align:start position:0%
+the referent of c in the extension of n
+that<00:02:37.280><c> is</c><00:02:37.680><c> we'll</c><00:02:37.840><c> have</c><00:02:38.000><c> to</c><00:02:38.080><c> make</c><00:02:38.239><c> the</c><00:02:38.400><c> extension</c>
+
+00:02:38.790 --> 00:02:38.800 align:start position:0%
+that is we'll have to make the extension
+ 
+
+00:02:38.800 --> 00:02:40.229 align:start position:0%
+that is we'll have to make the extension
+of<00:02:38.959><c> n</c><00:02:39.360><c> be</c><00:02:39.519><c> the</c><00:02:39.599><c> second</c>
+
+00:02:40.229 --> 00:02:40.239 align:start position:0%
+of n be the second
+ 
+
+00:02:40.239 --> 00:02:44.070 align:start position:0%
+of n be the second
+one
+
+00:02:44.070 --> 00:02:44.080 align:start position:0%
+ 
+ 
+
+00:02:44.080 --> 00:02:46.229 align:start position:0%
+ 
+and<00:02:44.239><c> to</c><00:02:44.319><c> make</c><00:02:44.480><c> the</c><00:02:44.560><c> conclusion</c><00:02:45.120><c> be</c><00:02:45.360><c> false</c><00:02:46.080><c> to</c>
+
+00:02:46.229 --> 00:02:46.239 align:start position:0%
+and to make the conclusion be false to
+ 
+
+00:02:46.239 --> 00:02:47.110 align:start position:0%
+and to make the conclusion be false to
+make<00:02:46.560><c> m</c><00:02:46.720><c> c</c>
+
+00:02:47.110 --> 00:02:47.120 align:start position:0%
+make m c
+ 
+
+00:02:47.120 --> 00:02:49.270 align:start position:0%
+make m c
+false<00:02:47.920><c> we</c><00:02:48.080><c> have</c><00:02:48.239><c> to</c><00:02:48.400><c> leave</c><00:02:48.640><c> the</c><00:02:48.720><c> reference</c><00:02:49.120><c> of</c>
+
+00:02:49.270 --> 00:02:49.280 align:start position:0%
+false we have to leave the reference of
+ 
+
+00:02:49.280 --> 00:02:51.750 align:start position:0%
+false we have to leave the reference of
+c<00:02:49.599><c> out</c><00:02:49.840><c> of</c><00:02:49.920><c> the</c><00:02:50.080><c> extension</c><00:02:50.480><c> of</c><00:02:50.640><c> m</c>
+
+00:02:51.750 --> 00:02:51.760 align:start position:0%
+c out of the extension of m
+ 
+
+00:02:51.760 --> 00:02:52.869 align:start position:0%
+c out of the extension of m
+since<00:02:52.000><c> there's</c><00:02:52.160><c> only</c><00:02:52.319><c> one</c><00:02:52.560><c> thing</c><00:02:52.720><c> in</c><00:02:52.800><c> the</c>
+
+00:02:52.869 --> 00:02:52.879 align:start position:0%
+since there's only one thing in the
+ 
+
+00:02:52.879 --> 00:02:54.070 align:start position:0%
+since there's only one thing in the
+universe<00:02:53.040><c> of</c><00:02:53.120><c> discourse</c><00:02:53.519><c> that</c><00:02:53.599><c> means</c><00:02:53.840><c> making</c>
+
+00:02:54.070 --> 00:02:54.080 align:start position:0%
+universe of discourse that means making
+ 
+
+00:02:54.080 --> 00:02:55.110 align:start position:0%
+universe of discourse that means making
+the<00:02:54.239><c> extension</c><00:02:54.640><c> of</c><00:02:54.800><c> m</c>
+
+00:02:55.110 --> 00:02:55.120 align:start position:0%
+the extension of m
+ 
+
+00:02:55.120 --> 00:02:58.630 align:start position:0%
+the extension of m
+empty<00:02:57.040><c> we</c><00:02:57.200><c> need</c><00:02:57.360><c> to</c><00:02:57.440><c> make</c><00:02:57.680><c> the</c><00:02:57.840><c> first</c><00:02:58.159><c> premise</c>
+
+00:02:58.630 --> 00:02:58.640 align:start position:0%
+empty we need to make the first premise
+ 
+
+00:02:58.640 --> 00:02:59.670 align:start position:0%
+empty we need to make the first premise
+true<00:02:58.959><c> as</c><00:02:59.040><c> well</c>
+
+00:02:59.670 --> 00:02:59.680 align:start position:0%
+true as well
+ 
+
+00:02:59.680 --> 00:03:03.030 align:start position:0%
+true as well
+but<00:02:59.840><c> we</c><00:03:00.080><c> specified</c><00:03:00.800><c> the</c><00:03:00.959><c> entire</c><00:03:01.440><c> model</c>
+
+00:03:03.030 --> 00:03:03.040 align:start position:0%
+but we specified the entire model
+ 
+
+00:03:03.040 --> 00:03:06.390 align:start position:0%
+but we specified the entire model
+so<00:03:03.200><c> we</c><00:03:03.440><c> check</c><00:03:04.959><c> what</c><00:03:05.200><c> happens</c><00:03:05.599><c> to</c><00:03:05.760><c> the</c><00:03:05.920><c> first</c>
+
+00:03:06.390 --> 00:03:06.400 align:start position:0%
+so we check what happens to the first
+ 
+
+00:03:06.400 --> 00:03:07.270 align:start position:0%
+so we check what happens to the first
+premise
+
+00:03:07.270 --> 00:03:07.280 align:start position:0%
+premise
+ 
+
+00:03:07.280 --> 00:03:10.390 align:start position:0%
+premise
+in<00:03:07.440><c> this</c><00:03:07.680><c> model</c><00:03:09.200><c> fortunately</c>
+
+00:03:10.390 --> 00:03:10.400 align:start position:0%
+in this model fortunately
+ 
+
+00:03:10.400 --> 00:03:14.949 align:start position:0%
+in this model fortunately
+for<00:03:10.640><c> all</c><00:03:10.879><c> x</c><00:03:11.360><c> mx</c><00:03:11.920><c> arrow</c><00:03:12.800><c> nx</c>
+
+00:03:14.949 --> 00:03:14.959 align:start position:0%
+for all x mx arrow nx
+ 
+
+00:03:14.959 --> 00:03:17.830 align:start position:0%
+for all x mx arrow nx
+gets<00:03:15.120><c> a</c><00:03:15.200><c> value</c><00:03:15.440><c> of</c><00:03:15.599><c> one</c><00:03:15.840><c> it's</c><00:03:16.080><c> true</c><00:03:17.360><c> in</c><00:03:17.519><c> this</c>
+
+00:03:17.830 --> 00:03:17.840 align:start position:0%
+gets a value of one it's true in this
+ 
+
+00:03:17.840 --> 00:03:20.149 align:start position:0%
+gets a value of one it's true in this
+model
+
+00:03:20.149 --> 00:03:20.159 align:start position:0%
+model
+ 
+
+00:03:20.159 --> 00:03:21.750 align:start position:0%
+model
+and<00:03:20.239><c> that</c><00:03:20.400><c> makes</c><00:03:20.640><c> this</c><00:03:20.879><c> a</c><00:03:20.959><c> counter-example</c>
+
+00:03:21.750 --> 00:03:21.760 align:start position:0%
+and that makes this a counter-example
+ 
+
+00:03:21.760 --> 00:03:24.229 align:start position:0%
+and that makes this a counter-example
+model<00:03:22.959><c> it</c><00:03:23.120><c> shows</c><00:03:23.440><c> that</c><00:03:23.519><c> the</c><00:03:23.680><c> argument</c><00:03:24.000><c> is</c>
+
+00:03:24.229 --> 00:03:24.239 align:start position:0%
+model it shows that the argument is
+ 
+
+00:03:24.239 --> 00:03:25.589 align:start position:0%
+model it shows that the argument is
+invalid
+
+00:03:25.589 --> 00:03:25.599 align:start position:0%
+invalid
+ 
+
+00:03:25.599 --> 00:03:27.350 align:start position:0%
+invalid
+because<00:03:25.840><c> it</c><00:03:26.000><c> shows</c><00:03:26.239><c> how</c><00:03:26.400><c> it's</c><00:03:26.720><c> possible</c><00:03:27.200><c> for</c>
+
+00:03:27.350 --> 00:03:27.360 align:start position:0%
+because it shows how it's possible for
+ 
+
+00:03:27.360 --> 00:03:28.949 align:start position:0%
+because it shows how it's possible for
+the<00:03:27.519><c> premises</c><00:03:28.159><c> to</c><00:03:28.239><c> be</c><00:03:28.400><c> true</c>
+
+00:03:28.949 --> 00:03:28.959 align:start position:0%
+the premises to be true
+ 
+
+00:03:28.959 --> 00:03:33.270 align:start position:0%
+the premises to be true
+and<00:03:29.200><c> the</c><00:03:29.280><c> conclusion</c><00:03:30.840><c> false</c>
+
+00:03:33.270 --> 00:03:33.280 align:start position:0%
+and the conclusion false
+ 
+
+00:03:33.280 --> 00:03:36.470 align:start position:0%
+and the conclusion false
+now<00:03:33.440><c> consider</c><00:03:33.840><c> this</c><00:03:34.080><c> argument</c><00:03:35.120><c> for</c><00:03:35.360><c> all</c><00:03:35.599><c> x</c><00:03:35.920><c> p</c><00:03:36.159><c> x</c>
+
+00:03:36.470 --> 00:03:36.480 align:start position:0%
+now consider this argument for all x p x
+ 
+
+00:03:36.480 --> 00:03:40.309 align:start position:0%
+now consider this argument for all x p x
+arrow<00:03:36.799><c> q</c><00:03:37.040><c> x</c><00:03:38.239><c> p</c><00:03:38.560><c> e</c><00:03:39.440><c> therefore</c>
+
+00:03:40.309 --> 00:03:40.319 align:start position:0%
+arrow q x p e therefore
+ 
+
+00:03:40.319 --> 00:03:45.190 align:start position:0%
+arrow q x p e therefore
+q<00:03:40.720><c> f</c><00:03:42.239><c> this</c><00:03:42.400><c> one's</c><00:03:42.640><c> slightly</c><00:03:42.959><c> trickier</c>
+
+00:03:45.190 --> 00:03:45.200 align:start position:0%
+q f this one's slightly trickier
+ 
+
+00:03:45.200 --> 00:03:47.589 align:start position:0%
+q f this one's slightly trickier
+we<00:03:45.440><c> start</c><00:03:45.680><c> out</c><00:03:45.760><c> in</c><00:03:45.920><c> the</c><00:03:46.000><c> same</c><00:03:46.239><c> way</c><00:03:47.120><c> we</c><00:03:47.280><c> try</c><00:03:47.519><c> out</c>
+
+00:03:47.589 --> 00:03:47.599 align:start position:0%
+we start out in the same way we try out
+ 
+
+00:03:47.599 --> 00:03:49.110 align:start position:0%
+we start out in the same way we try out
+a<00:03:47.680><c> universe</c><00:03:47.920><c> of</c><00:03:48.000><c> discourse</c><00:03:48.400><c> with</c><00:03:48.560><c> just</c><00:03:48.799><c> one</c>
+
+00:03:49.110 --> 00:03:49.120 align:start position:0%
+a universe of discourse with just one
+ 
+
+00:03:49.120 --> 00:03:50.630 align:start position:0%
+a universe of discourse with just one
+thing<00:03:49.360><c> in</c><00:03:49.519><c> it</c>
+
+00:03:50.630 --> 00:03:50.640 align:start position:0%
+thing in it
+ 
+
+00:03:50.640 --> 00:03:52.070 align:start position:0%
+thing in it
+and<00:03:50.799><c> it</c><00:03:50.879><c> gives</c><00:03:51.040><c> us</c><00:03:51.200><c> no</c><00:03:51.440><c> choices</c><00:03:51.840><c> to</c><00:03:52.000><c> the</c>
+
+00:03:52.070 --> 00:03:52.080 align:start position:0%
+and it gives us no choices to the
+ 
+
+00:03:52.080 --> 00:03:55.429 align:start position:0%
+and it gives us no choices to the
+reference<00:03:52.480><c> of</c><00:03:52.640><c> e</c><00:03:53.200><c> and</c><00:03:53.439><c> f</c>
+
+00:03:55.429 --> 00:03:55.439 align:start position:0%
+reference of e and f
+ 
+
+00:03:55.439 --> 00:03:56.710 align:start position:0%
+reference of e and f
+they<00:03:55.680><c> have</c><00:03:55.760><c> to</c><00:03:55.840><c> name</c><00:03:56.239><c> something</c><00:03:56.560><c> in</c><00:03:56.640><c> the</c>
+
+00:03:56.710 --> 00:03:56.720 align:start position:0%
+they have to name something in the
+ 
+
+00:03:56.720 --> 00:03:58.470 align:start position:0%
+they have to name something in the
+universe<00:03:57.040><c> of</c><00:03:57.120><c> discourse</c>
+
+00:03:58.470 --> 00:03:58.480 align:start position:0%
+universe of discourse
+ 
+
+00:03:58.480 --> 00:03:59.750 align:start position:0%
+universe of discourse
+and<00:03:58.640><c> there's</c><00:03:58.799><c> only</c><00:03:59.040><c> one</c><00:03:59.200><c> thing</c><00:03:59.439><c> there</c><00:03:59.599><c> for</c>
+
+00:03:59.750 --> 00:03:59.760 align:start position:0%
+and there's only one thing there for
+ 
+
+00:03:59.760 --> 00:04:02.550 align:start position:0%
+and there's only one thing there for
+them<00:03:59.920><c> to</c><00:04:00.080><c> name</c>
+
+00:04:02.550 --> 00:04:02.560 align:start position:0%
+ 
+ 
+
+00:04:02.560 --> 00:04:05.190 align:start position:0%
+ 
+to<00:04:02.720><c> make</c><00:04:02.959><c> the</c><00:04:03.360><c> second</c><00:04:03.760><c> premise</c><00:04:04.560><c> true</c><00:04:05.040><c> and</c><00:04:05.120><c> the</c>
+
+00:04:05.190 --> 00:04:05.200 align:start position:0%
+to make the second premise true and the
+ 
+
+00:04:05.200 --> 00:04:05.910 align:start position:0%
+to make the second premise true and the
+conclusion
+
+00:04:05.910 --> 00:04:05.920 align:start position:0%
+conclusion
+ 
+
+00:04:05.920 --> 00:04:08.470 align:start position:0%
+conclusion
+false<00:04:07.040><c> we</c><00:04:07.280><c> have</c><00:04:07.360><c> to</c><00:04:07.439><c> put</c><00:04:07.680><c> the</c><00:04:07.760><c> referent</c><00:04:08.159><c> of</c><00:04:08.319><c> e</c>
+
+00:04:08.470 --> 00:04:08.480 align:start position:0%
+false we have to put the referent of e
+ 
+
+00:04:08.480 --> 00:04:09.750 align:start position:0%
+false we have to put the referent of e
+in<00:04:08.640><c> the</c><00:04:08.720><c> extension</c><00:04:09.120><c> of</c><00:04:09.280><c> p</c>
+
+00:04:09.750 --> 00:04:09.760 align:start position:0%
+in the extension of p
+ 
+
+00:04:09.760 --> 00:04:11.750 align:start position:0%
+in the extension of p
+and<00:04:09.920><c> leave</c><00:04:10.159><c> the</c><00:04:10.319><c> referent</c><00:04:10.640><c> of</c><00:04:10.799><c> f</c><00:04:11.360><c> out</c><00:04:11.599><c> of</c><00:04:11.680><c> the</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+and leave the referent of f out of the
+ 
+
+00:04:11.760 --> 00:04:14.390 align:start position:0%
+and leave the referent of f out of the
+extension<00:04:12.239><c> of</c><00:04:12.840><c> q</c>
+
+00:04:14.390 --> 00:04:14.400 align:start position:0%
+extension of q
+ 
+
+00:04:14.400 --> 00:04:16.390 align:start position:0%
+extension of q
+so<00:04:14.560><c> that</c><00:04:15.120><c> gives</c><00:04:15.360><c> us</c><00:04:15.519><c> a</c><00:04:15.599><c> model</c><00:04:15.840><c> that</c><00:04:16.000><c> looks</c><00:04:16.160><c> like</c>
+
+00:04:16.390 --> 00:04:16.400 align:start position:0%
+so that gives us a model that looks like
+ 
+
+00:04:16.400 --> 00:04:17.990 align:start position:0%
+so that gives us a model that looks like
+this
+
+00:04:17.990 --> 00:04:18.000 align:start position:0%
+this
+ 
+
+00:04:18.000 --> 00:04:21.030 align:start position:0%
+this
+the<00:04:18.239><c> problem</c><00:04:18.560><c> is</c><00:04:19.120><c> that</c><00:04:19.759><c> this</c><00:04:20.079><c> makes</c><00:04:20.400><c> the</c><00:04:20.639><c> first</c>
+
+00:04:21.030 --> 00:04:21.040 align:start position:0%
+the problem is that this makes the first
+ 
+
+00:04:21.040 --> 00:04:22.150 align:start position:0%
+the problem is that this makes the first
+premise
+
+00:04:22.150 --> 00:04:22.160 align:start position:0%
+premise
+ 
+
+00:04:22.160 --> 00:04:26.469 align:start position:0%
+premise
+false<00:04:24.720><c> so</c><00:04:24.960><c> the</c><00:04:25.120><c> model</c><00:04:25.520><c> doesn't</c><00:04:25.840><c> do</c><00:04:26.080><c> what</c><00:04:26.240><c> we</c>
+
+00:04:26.469 --> 00:04:26.479 align:start position:0%
+false so the model doesn't do what we
+ 
+
+00:04:26.479 --> 00:04:27.189 align:start position:0%
+false so the model doesn't do what we
+want
+
+00:04:27.189 --> 00:04:27.199 align:start position:0%
+want
+ 
+
+00:04:27.199 --> 00:04:28.629 align:start position:0%
+want
+it<00:04:27.360><c> doesn't</c><00:04:27.600><c> tell</c><00:04:27.840><c> us</c><00:04:27.919><c> whether</c><00:04:28.160><c> the</c><00:04:28.320><c> argument</c>
+
+00:04:28.629 --> 00:04:28.639 align:start position:0%
+it doesn't tell us whether the argument
+ 
+
+00:04:28.639 --> 00:04:30.790 align:start position:0%
+it doesn't tell us whether the argument
+is<00:04:28.800><c> valid</c><00:04:29.199><c> or</c><00:04:29.360><c> invalid</c><00:04:30.080><c> it</c><00:04:30.160><c> really</c><00:04:30.400><c> doesn't</c>
+
+00:04:30.790 --> 00:04:30.800 align:start position:0%
+is valid or invalid it really doesn't
+ 
+
+00:04:30.800 --> 00:04:31.110 align:start position:0%
+is valid or invalid it really doesn't
+show
+
+00:04:31.110 --> 00:04:31.120 align:start position:0%
+show
+ 
+
+00:04:31.120 --> 00:04:35.030 align:start position:0%
+show
+anything<00:04:32.960><c> however</c><00:04:33.919><c> the</c><00:04:34.160><c> only</c><00:04:34.560><c> choice</c><00:04:34.880><c> we</c>
+
+00:04:35.030 --> 00:04:35.040 align:start position:0%
+anything however the only choice we
+ 
+
+00:04:35.040 --> 00:04:36.950 align:start position:0%
+anything however the only choice we
+really<00:04:35.360><c> made</c>
+
+00:04:36.950 --> 00:04:36.960 align:start position:0%
+really made
+ 
+
+00:04:36.960 --> 00:04:38.390 align:start position:0%
+really made
+was<00:04:37.120><c> to</c><00:04:37.280><c> have</c><00:04:37.440><c> just</c><00:04:37.680><c> one</c><00:04:37.919><c> thing</c><00:04:38.160><c> in</c><00:04:38.240><c> our</c>
+
+00:04:38.390 --> 00:04:38.400 align:start position:0%
+was to have just one thing in our
+ 
+
+00:04:38.400 --> 00:04:41.350 align:start position:0%
+was to have just one thing in our
+universe<00:04:38.800><c> of</c><00:04:38.960><c> discourse</c>
+
+00:04:41.350 --> 00:04:41.360 align:start position:0%
+universe of discourse
+ 
+
+00:04:41.360 --> 00:04:44.310 align:start position:0%
+universe of discourse
+so<00:04:41.520><c> let's</c><00:04:41.759><c> try</c><00:04:42.000><c> again</c><00:04:42.320><c> with</c><00:04:42.560><c> two</c><00:04:42.880><c> things</c><00:04:44.160><c> for</c>
+
+00:04:44.310 --> 00:04:44.320 align:start position:0%
+so let's try again with two things for
+ 
+
+00:04:44.320 --> 00:04:45.030 align:start position:0%
+so let's try again with two things for
+example
+
+00:04:45.030 --> 00:04:45.040 align:start position:0%
+example
+ 
+
+00:04:45.040 --> 00:04:46.950 align:start position:0%
+example
+our<00:04:45.280><c> universe</c><00:04:45.600><c> of</c><00:04:45.680><c> discourse</c><00:04:46.080><c> can</c><00:04:46.240><c> be</c><00:04:46.320><c> the</c><00:04:46.639><c> set</c>
+
+00:04:46.950 --> 00:04:46.960 align:start position:0%
+our universe of discourse can be the set
+ 
+
+00:04:46.960 --> 00:04:48.870 align:start position:0%
+our universe of discourse can be the set
+containing<00:04:47.600><c> the</c><00:04:47.759><c> number</c><00:04:48.080><c> one</c><00:04:48.400><c> and</c><00:04:48.479><c> the</c><00:04:48.560><c> number</c>
+
+00:04:48.870 --> 00:04:48.880 align:start position:0%
+containing the number one and the number
+ 
+
+00:04:48.880 --> 00:04:50.150 align:start position:0%
+containing the number one and the number
+two
+
+00:04:50.150 --> 00:04:50.160 align:start position:0%
+two
+ 
+
+00:04:50.160 --> 00:04:51.830 align:start position:0%
+two
+and<00:04:50.320><c> now</c><00:04:50.479><c> we</c><00:04:50.639><c> have</c><00:04:50.800><c> some</c><00:04:51.040><c> choices</c><00:04:51.440><c> about</c><00:04:51.680><c> what</c>
+
+00:04:51.830 --> 00:04:51.840 align:start position:0%
+and now we have some choices about what
+ 
+
+00:04:51.840 --> 00:04:53.590 align:start position:0%
+and now we have some choices about what
+to<00:04:51.919><c> do</c><00:04:52.080><c> with</c><00:04:52.160><c> the</c><00:04:52.320><c> reference</c>
+
+00:04:53.590 --> 00:04:53.600 align:start position:0%
+to do with the reference
+ 
+
+00:04:53.600 --> 00:04:56.070 align:start position:0%
+to do with the reference
+should<00:04:53.919><c> e</c><00:04:54.160><c> and</c><00:04:54.240><c> f</c><00:04:54.479><c> name</c><00:04:54.800><c> the</c><00:04:54.960><c> same</c><00:04:55.280><c> thing</c><00:04:55.840><c> or</c>
+
+00:04:56.070 --> 00:04:56.080 align:start position:0%
+should e and f name the same thing or
+ 
+
+00:04:56.080 --> 00:04:59.110 align:start position:0%
+should e and f name the same thing or
+different<00:04:56.479><c> things</c>
+
+00:04:59.110 --> 00:04:59.120 align:start position:0%
+ 
+ 
+
+00:04:59.120 --> 00:05:01.029 align:start position:0%
+ 
+let's<00:04:59.360><c> try</c><00:04:59.600><c> different</c><00:04:59.919><c> things</c><00:05:00.720><c> let</c><00:05:00.960><c> the</c>
+
+00:05:01.029 --> 00:05:01.039 align:start position:0%
+let's try different things let the
+ 
+
+00:05:01.039 --> 00:05:03.029 align:start position:0%
+let's try different things let the
+reference<00:05:01.440><c> of</c><00:05:01.520><c> e</c><00:05:01.759><c> be</c><00:05:02.080><c> one</c>
+
+00:05:03.029 --> 00:05:03.039 align:start position:0%
+reference of e be one
+ 
+
+00:05:03.039 --> 00:05:08.310 align:start position:0%
+reference of e be one
+and<00:05:03.199><c> the</c><00:05:03.280><c> referent</c><00:05:03.680><c> of</c><00:05:03.840><c> f</c><00:05:04.400><c> b</c><00:05:04.639><c> two</c>
+
+00:05:08.310 --> 00:05:08.320 align:start position:0%
+ 
+ 
+
+00:05:08.320 --> 00:05:10.950 align:start position:0%
+ 
+p<00:05:08.560><c> e</c><00:05:08.800><c> is</c><00:05:08.960><c> a</c><00:05:09.039><c> premise</c><00:05:10.240><c> so</c><00:05:10.400><c> we</c><00:05:10.479><c> need</c><00:05:10.639><c> it</c><00:05:10.720><c> to</c><00:05:10.800><c> be</c>
+
+00:05:10.950 --> 00:05:10.960 align:start position:0%
+p e is a premise so we need it to be
+ 
+
+00:05:10.960 --> 00:05:11.909 align:start position:0%
+p e is a premise so we need it to be
+true
+
+00:05:11.909 --> 00:05:11.919 align:start position:0%
+true
+ 
+
+00:05:11.919 --> 00:05:14.230 align:start position:0%
+true
+to<00:05:12.080><c> make</c><00:05:12.320><c> p</c><00:05:12.639><c> e</c><00:05:12.960><c> true</c><00:05:13.600><c> we</c><00:05:13.759><c> need</c><00:05:13.919><c> to</c><00:05:14.000><c> put</c><00:05:14.160><c> the</c>
+
+00:05:14.230 --> 00:05:14.240 align:start position:0%
+to make p e true we need to put the
+ 
+
+00:05:14.240 --> 00:05:15.270 align:start position:0%
+to make p e true we need to put the
+reference<00:05:14.639><c> of</c><00:05:14.720><c> e</c>
+
+00:05:15.270 --> 00:05:15.280 align:start position:0%
+reference of e
+ 
+
+00:05:15.280 --> 00:05:18.390 align:start position:0%
+reference of e
+in<00:05:15.360><c> the</c><00:05:15.520><c> extension</c><00:05:16.000><c> of</c><00:05:16.240><c> p</c><00:05:17.919><c> q</c><00:05:18.160><c> f</c>
+
+00:05:18.390 --> 00:05:18.400 align:start position:0%
+in the extension of p q f
+ 
+
+00:05:18.400 --> 00:05:20.150 align:start position:0%
+in the extension of p q f
+is<00:05:18.479><c> the</c><00:05:18.639><c> conclusion</c><00:05:19.360><c> and</c><00:05:19.440><c> we</c><00:05:19.600><c> need</c><00:05:19.840><c> to</c><00:05:19.919><c> be</c>
+
+00:05:20.150 --> 00:05:20.160 align:start position:0%
+is the conclusion and we need to be
+ 
+
+00:05:20.160 --> 00:05:21.909 align:start position:0%
+is the conclusion and we need to be
+false<00:05:21.360><c> to</c><00:05:21.520><c> make</c>
+
+00:05:21.909 --> 00:05:21.919 align:start position:0%
+false to make
+ 
+
+00:05:21.919 --> 00:05:24.710 align:start position:0%
+false to make
+qf<00:05:22.560><c> false</c><00:05:23.680><c> we</c><00:05:23.840><c> need</c><00:05:23.919><c> to</c><00:05:24.080><c> leave</c><00:05:24.240><c> the</c><00:05:24.400><c> referent</c>
+
+00:05:24.710 --> 00:05:24.720 align:start position:0%
+qf false we need to leave the referent
+ 
+
+00:05:24.720 --> 00:05:25.670 align:start position:0%
+qf false we need to leave the referent
+of<00:05:24.880><c> f</c>
+
+00:05:25.670 --> 00:05:25.680 align:start position:0%
+of f
+ 
+
+00:05:25.680 --> 00:05:28.950 align:start position:0%
+of f
+out<00:05:25.919><c> of</c><00:05:26.080><c> the</c><00:05:26.240><c> extension</c><00:05:26.720><c> of</c><00:05:26.880><c> q</c>
+
+00:05:28.950 --> 00:05:28.960 align:start position:0%
+out of the extension of q
+ 
+
+00:05:28.960 --> 00:05:32.150 align:start position:0%
+out of the extension of q
+now<00:05:29.520><c> what</c><00:05:29.759><c> about</c><00:05:29.919><c> the</c><00:05:30.080><c> first</c><00:05:30.479><c> premise</c><00:05:31.600><c> for</c><00:05:31.840><c> all</c>
+
+00:05:32.150 --> 00:05:32.160 align:start position:0%
+now what about the first premise for all
+ 
+
+00:05:32.160 --> 00:05:37.990 align:start position:0%
+now what about the first premise for all
+x<00:05:32.639><c> p</c><00:05:32.880><c> x</c><00:05:33.360><c> arrow</c><00:05:33.759><c> q</c><00:05:36.840><c> x</c>
+
+00:05:37.990 --> 00:05:38.000 align:start position:0%
+x p x arrow q x
+ 
+
+00:05:38.000 --> 00:05:41.270 align:start position:0%
+x p x arrow q x
+can<00:05:38.080><c> make</c><00:05:38.320><c> it</c><00:05:38.479><c> true</c><00:05:38.720><c> by</c><00:05:39.039><c> not</c><00:05:39.440><c> putting</c><00:05:40.400><c> two</c>
+
+00:05:41.270 --> 00:05:41.280 align:start position:0%
+can make it true by not putting two
+ 
+
+00:05:41.280 --> 00:05:44.310 align:start position:0%
+can make it true by not putting two
+in<00:05:41.440><c> the</c><00:05:41.520><c> extension</c><00:05:42.000><c> of</c><00:05:42.160><c> p</c><00:05:42.960><c> and</c><00:05:43.120><c> by</c><00:05:43.280><c> putting</c><00:05:43.680><c> one</c>
+
+00:05:44.310 --> 00:05:44.320 align:start position:0%
+in the extension of p and by putting one
+ 
+
+00:05:44.320 --> 00:05:48.150 align:start position:0%
+in the extension of p and by putting one
+in<00:05:44.400><c> the</c><00:05:44.560><c> extension</c><00:05:45.039><c> of</c><00:05:45.280><c> q</c><00:05:46.880><c> now</c>
+
+00:05:48.150 --> 00:05:48.160 align:start position:0%
+in the extension of q now
+ 
+
+00:05:48.160 --> 00:05:50.070 align:start position:0%
+in the extension of q now
+if<00:05:48.240><c> you</c><00:05:48.320><c> don't</c><00:05:48.479><c> see</c><00:05:48.720><c> this</c><00:05:48.880><c> immediately</c><00:05:49.919><c> you</c>
+
+00:05:50.070 --> 00:05:50.080 align:start position:0%
+if you don't see this immediately you
+ 
+
+00:05:50.080 --> 00:05:51.270 align:start position:0%
+if you don't see this immediately you
+can<00:05:50.240><c> always</c><00:05:50.479><c> try</c><00:05:50.800><c> out</c><00:05:50.960><c> different</c>
+
+00:05:51.270 --> 00:05:51.280 align:start position:0%
+can always try out different
+ 
+
+00:05:51.280 --> 00:05:52.790 align:start position:0%
+can always try out different
+possibilities
+
+00:05:52.790 --> 00:05:52.800 align:start position:0%
+possibilities
+ 
+
+00:05:52.800 --> 00:05:54.790 align:start position:0%
+possibilities
+after<00:05:53.120><c> some</c><00:05:53.360><c> trial</c><00:05:53.680><c> and</c><00:05:53.840><c> error</c><00:05:54.320><c> you'd</c><00:05:54.560><c> end</c><00:05:54.720><c> up</c>
+
+00:05:54.790 --> 00:05:54.800 align:start position:0%
+after some trial and error you'd end up
+ 
+
+00:05:54.800 --> 00:05:55.830 align:start position:0%
+after some trial and error you'd end up
+with<00:05:54.960><c> something</c>
+
+00:05:55.830 --> 00:05:55.840 align:start position:0%
+with something
+ 
+
+00:05:55.840 --> 00:05:59.350 align:start position:0%
+with something
+that<00:05:56.000><c> might</c><00:05:56.160><c> look</c><00:05:56.319><c> like</c><00:05:56.560><c> this</c><00:05:58.720><c> this</c><00:05:58.960><c> does</c><00:05:59.199><c> what</c>
+
+00:05:59.350 --> 00:05:59.360 align:start position:0%
+that might look like this this does what
+ 
+
+00:05:59.360 --> 00:06:00.629 align:start position:0%
+that might look like this this does what
+we<00:05:59.520><c> need</c>
+
+00:06:00.629 --> 00:06:00.639 align:start position:0%
+we need
+ 
+
+00:06:00.639 --> 00:06:02.790 align:start position:0%
+we need
+the<00:06:00.800><c> premises</c><00:06:01.360><c> are</c><00:06:01.520><c> true</c><00:06:01.759><c> and</c><00:06:01.919><c> the</c><00:06:02.000><c> conclusion</c>
+
+00:06:02.790 --> 00:06:02.800 align:start position:0%
+the premises are true and the conclusion
+ 
+
+00:06:02.800 --> 00:06:05.590 align:start position:0%
+the premises are true and the conclusion
+is<00:06:03.039><c> false</c><00:06:03.520><c> in</c><00:06:03.680><c> this</c><00:06:03.919><c> model</c>
+
+00:06:05.590 --> 00:06:05.600 align:start position:0%
+is false in this model
+ 
+
+00:06:05.600 --> 00:06:07.270 align:start position:0%
+is false in this model
+and<00:06:05.759><c> so</c><00:06:05.919><c> the</c><00:06:06.000><c> counterexample</c><00:06:06.639><c> model</c><00:06:07.039><c> shows</c>
+
+00:06:07.270 --> 00:06:07.280 align:start position:0%
+and so the counterexample model shows
+ 
+
+00:06:07.280 --> 00:06:09.749 align:start position:0%
+and so the counterexample model shows
+that<00:06:07.440><c> the</c><00:06:07.520><c> argument</c><00:06:07.919><c> is</c><00:06:08.160><c> invalid</c>
+
+00:06:09.749 --> 00:06:09.759 align:start position:0%
+that the argument is invalid
+ 
+
+00:06:09.759 --> 00:06:11.350 align:start position:0%
+that the argument is invalid
+this<00:06:10.000><c> isn't</c><00:06:10.240><c> the</c><00:06:10.319><c> only</c><00:06:10.639><c> possible</c><00:06:11.039><c> counter</c>
+
+00:06:11.350 --> 00:06:11.360 align:start position:0%
+this isn't the only possible counter
+ 
+
+00:06:11.360 --> 00:06:13.350 align:start position:0%
+this isn't the only possible counter
+example<00:06:11.759><c> model</c><00:06:12.080><c> of</c><00:06:12.160><c> course</c>
+
+00:06:13.350 --> 00:06:13.360 align:start position:0%
+example model of course
+ 
+
+00:06:13.360 --> 00:06:16.150 align:start position:0%
+example model of course
+there<00:06:13.600><c> are</c><00:06:13.840><c> also</c><00:06:14.240><c> models</c><00:06:14.720><c> like</c><00:06:14.960><c> this</c><00:06:15.199><c> with</c><00:06:15.520><c> 37</c>
+
+00:06:16.150 --> 00:06:16.160 align:start position:0%
+there are also models like this with 37
+ 
+
+00:06:16.160 --> 00:06:17.749 align:start position:0%
+there are also models like this with 37
+things<00:06:16.479><c> in</c><00:06:16.560><c> the</c><00:06:16.639><c> universe</c><00:06:16.960><c> of</c><00:06:17.039><c> discourse</c>
+
+00:06:17.749 --> 00:06:17.759 align:start position:0%
+things in the universe of discourse
+ 
+
+00:06:17.759 --> 00:06:20.070 align:start position:0%
+things in the universe of discourse
+models<00:06:18.080><c> with</c><00:06:18.240><c> a</c><00:06:18.400><c> thousand</c><00:06:18.880><c> things</c><00:06:19.759><c> models</c>
+
+00:06:20.070 --> 00:06:20.080 align:start position:0%
+models with a thousand things models
+ 
+
+00:06:20.080 --> 00:06:23.029 align:start position:0%
+models with a thousand things models
+with<00:06:20.319><c> infinitely</c><00:06:20.800><c> many</c><00:06:21.120><c> things</c>
+
+00:06:23.029 --> 00:06:23.039 align:start position:0%
+with infinitely many things
+ 
+
+00:06:23.039 --> 00:06:26.390 align:start position:0%
+with infinitely many things
+but<00:06:23.280><c> this</c><00:06:23.520><c> one</c><00:06:24.560><c> it's</c><00:06:24.720><c> a</c><00:06:24.880><c> simple</c><00:06:25.280><c> model</c>
+
+00:06:26.390 --> 00:06:26.400 align:start position:0%
+but this one it's a simple model
+ 
+
+00:06:26.400 --> 00:06:28.070 align:start position:0%
+but this one it's a simple model
+and<00:06:26.560><c> it's</c><00:06:26.720><c> enough</c><00:06:27.039><c> to</c><00:06:27.199><c> show</c><00:06:27.520><c> what</c><00:06:27.680><c> we</c><00:06:27.759><c> want</c><00:06:27.919><c> to</c>
+
+00:06:28.070 --> 00:06:28.080 align:start position:0%
+and it's enough to show what we want to
+ 
+
+00:06:28.080 --> 00:06:30.790 align:start position:0%
+and it's enough to show what we want to
+show<00:06:29.199><c> it</c><00:06:29.360><c> shows</c><00:06:29.680><c> that</c><00:06:29.759><c> it's</c><00:06:30.080><c> possible</c><00:06:30.560><c> for</c><00:06:30.720><c> the</c>
+
+00:06:30.790 --> 00:06:30.800 align:start position:0%
+show it shows that it's possible for the
+ 
+
+00:06:30.800 --> 00:06:32.830 align:start position:0%
+show it shows that it's possible for the
+premises<00:06:31.360><c> to</c><00:06:31.440><c> be</c><00:06:31.520><c> true</c><00:06:31.759><c> in</c><00:06:31.840><c> the</c><00:06:31.919><c> conclusion</c>
+
+00:06:32.830 --> 00:06:32.840 align:start position:0%
+premises to be true in the conclusion
+ 
+
+00:06:32.840 --> 00:06:35.830 align:start position:0%
+premises to be true in the conclusion
+false
+
+00:06:35.830 --> 00:06:35.840 align:start position:0%
+false
+ 
+
+00:06:35.840 --> 00:06:38.950 align:start position:0%
+false
+so<00:06:36.000><c> here's</c><00:06:36.240><c> some</c><00:06:36.479><c> advice</c><00:06:38.240><c> when</c><00:06:38.560><c> trying</c><00:06:38.800><c> to</c>
+
+00:06:38.950 --> 00:06:38.960 align:start position:0%
+so here's some advice when trying to
+ 
+
+00:06:38.960 --> 00:06:40.629 align:start position:0%
+so here's some advice when trying to
+construct<00:06:39.360><c> a</c><00:06:39.440><c> counter</c><00:06:39.840><c> example</c>
+
+00:06:40.629 --> 00:06:40.639 align:start position:0%
+construct a counter example
+ 
+
+00:06:40.639 --> 00:06:43.909 align:start position:0%
+construct a counter example
+start<00:06:41.039><c> with</c><00:06:41.199><c> a</c><00:06:41.280><c> really</c><00:06:41.600><c> simple</c><00:06:42.000><c> model</c><00:06:43.600><c> add</c>
+
+00:06:43.909 --> 00:06:43.919 align:start position:0%
+start with a really simple model add
+ 
+
+00:06:43.919 --> 00:06:45.830 align:start position:0%
+start with a really simple model add
+complications<00:06:44.880><c> like</c><00:06:45.120><c> extra</c><00:06:45.440><c> things</c><00:06:45.680><c> in</c><00:06:45.759><c> the</c>
+
+00:06:45.830 --> 00:06:45.840 align:start position:0%
+complications like extra things in the
+ 
+
+00:06:45.840 --> 00:06:47.590 align:start position:0%
+complications like extra things in the
+universe<00:06:46.160><c> of</c><00:06:46.240><c> discourse</c>
+
+00:06:47.590 --> 00:06:47.600 align:start position:0%
+universe of discourse
+ 
+
+00:06:47.600 --> 00:06:50.790 align:start position:0%
+universe of discourse
+only<00:06:48.000><c> as</c><00:06:48.240><c> needed</c><00:06:49.360><c> in</c><00:06:49.440><c> the</c><00:06:49.599><c> previous</c><00:06:50.080><c> example</c>
+
+00:06:50.790 --> 00:06:50.800 align:start position:0%
+only as needed in the previous example
+ 
+
+00:06:50.800 --> 00:06:52.550 align:start position:0%
+only as needed in the previous example
+we<00:06:51.039><c> ended</c><00:06:51.280><c> up</c><00:06:51.360><c> building</c><00:06:51.759><c> a</c><00:06:51.840><c> model</c><00:06:52.160><c> that</c><00:06:52.319><c> didn't</c>
+
+00:06:52.550 --> 00:06:52.560 align:start position:0%
+we ended up building a model that didn't
+ 
+
+00:06:52.560 --> 00:06:54.150 align:start position:0%
+we ended up building a model that didn't
+do<00:06:52.639><c> what</c><00:06:52.800><c> we</c><00:06:52.960><c> wanted</c>
+
+00:06:54.150 --> 00:06:54.160 align:start position:0%
+do what we wanted
+ 
+
+00:06:54.160 --> 00:06:55.830 align:start position:0%
+do what we wanted
+but<00:06:54.319><c> there</c><00:06:54.479><c> are</c><00:06:54.560><c> fewer</c><00:06:54.960><c> choices</c><00:06:55.360><c> to</c><00:06:55.440><c> be</c><00:06:55.599><c> made</c>
+
+00:06:55.830 --> 00:06:55.840 align:start position:0%
+but there are fewer choices to be made
+ 
+
+00:06:55.840 --> 00:06:57.589 align:start position:0%
+but there are fewer choices to be made
+in<00:06:56.080><c> models</c><00:06:56.479><c> with</c><00:06:56.639><c> small</c><00:06:57.039><c> universes</c><00:06:57.520><c> of</c>
+
+00:06:57.589 --> 00:06:57.599 align:start position:0%
+in models with small universes of
+ 
+
+00:06:57.599 --> 00:06:59.189 align:start position:0%
+in models with small universes of
+discourse
+
+00:06:59.189 --> 00:06:59.199 align:start position:0%
+discourse
+ 
+
+00:06:59.199 --> 00:07:01.189 align:start position:0%
+discourse
+and<00:06:59.280><c> so</c><00:06:59.440><c> you</c><00:06:59.520><c> can</c><00:06:59.759><c> try</c><00:07:00.080><c> out</c><00:07:00.479><c> possibilities</c>
+
+00:07:01.189 --> 00:07:01.199 align:start position:0%
+and so you can try out possibilities
+ 
+
+00:07:01.199 --> 00:07:02.790 align:start position:0%
+and so you can try out possibilities
+quickly
+
+00:07:02.790 --> 00:07:02.800 align:start position:0%
+quickly
+ 
+
+00:07:02.800 --> 00:07:04.629 align:start position:0%
+quickly
+see<00:07:03.039><c> if</c><00:07:03.120><c> they're</c><00:07:03.360><c> going</c><00:07:03.440><c> to</c><00:07:03.599><c> work</c><00:07:04.400><c> see</c><00:07:04.560><c> if</c>
+
+00:07:04.629 --> 00:07:04.639 align:start position:0%
+see if they're going to work see if
+ 
+
+00:07:04.639 --> 00:07:06.150 align:start position:0%
+see if they're going to work see if
+they're<00:07:04.800><c> not</c><00:07:04.960><c> going</c><00:07:05.039><c> to</c><00:07:05.120><c> work</c><00:07:05.680><c> if</c><00:07:05.759><c> they</c><00:07:05.919><c> don't</c>
+
+00:07:06.150 --> 00:07:06.160 align:start position:0%
+they're not going to work if they don't
+ 
+
+00:07:06.160 --> 00:07:06.790 align:start position:0%
+they're not going to work if they don't
+work
+
+00:07:06.790 --> 00:07:06.800 align:start position:0%
+work
+ 
+
+00:07:06.800 --> 00:07:09.990 align:start position:0%
+work
+move<00:07:07.039><c> on</c><00:07:07.199><c> and</c><00:07:07.360><c> try</c><00:07:07.599><c> something</c><00:07:07.919><c> else</c><00:07:09.440><c> trial</c><00:07:09.840><c> and</c>
+
+00:07:09.990 --> 00:07:10.000 align:start position:0%
+move on and try something else trial and
+ 
+
+00:07:10.000 --> 00:07:12.309 align:start position:0%
+move on and try something else trial and
+error<00:07:10.240><c> in</c><00:07:10.400><c> a</c><00:07:10.479><c> large</c><00:07:10.880><c> model</c><00:07:11.199><c> with</c><00:07:11.360><c> 37</c><00:07:11.919><c> things</c><00:07:12.240><c> in</c>
+
+00:07:12.309 --> 00:07:12.319 align:start position:0%
+error in a large model with 37 things in
+ 
+
+00:07:12.319 --> 00:07:14.230 align:start position:0%
+error in a large model with 37 things in
+the<00:07:12.400><c> universe</c><00:07:12.720><c> of</c><00:07:12.800><c> discourse</c>
+
+00:07:14.230 --> 00:07:14.240 align:start position:0%
+the universe of discourse
+ 
+
+00:07:14.240 --> 00:07:20.550 align:start position:0%
+the universe of discourse
+is<00:07:14.400><c> more</c><00:07:14.840><c> complicated</c><00:07:16.400><c> and</c><00:07:16.560><c> more</c><00:07:16.800><c> troublesome</c>
+
+00:07:20.550 --> 00:07:20.560 align:start position:0%
+ 
+ 
+
+00:07:20.560 --> 00:07:23.749 align:start position:0%
+ 
+finally<00:07:21.520><c> a</c><00:07:21.680><c> point</c><00:07:21.919><c> about</c><00:07:22.160><c> notation</c><00:07:23.520><c> we've</c>
+
+00:07:23.749 --> 00:07:23.759 align:start position:0%
+finally a point about notation we've
+ 
+
+00:07:23.759 --> 00:07:25.029 align:start position:0%
+finally a point about notation we've
+been<00:07:23.919><c> talking</c><00:07:24.160><c> about</c><00:07:24.319><c> whether</c><00:07:24.560><c> an</c><00:07:24.639><c> argument's</c>
+
+00:07:25.029 --> 00:07:25.039 align:start position:0%
+been talking about whether an argument's
+ 
+
+00:07:25.039 --> 00:07:26.230 align:start position:0%
+been talking about whether an argument's
+valid
+
+00:07:26.230 --> 00:07:26.240 align:start position:0%
+valid
+ 
+
+00:07:26.240 --> 00:07:27.909 align:start position:0%
+valid
+we<00:07:26.400><c> write</c><00:07:26.639><c> the</c><00:07:26.720><c> premises</c><00:07:27.280><c> and</c><00:07:27.360><c> the</c><00:07:27.440><c> conclusion</c>
+
+00:07:27.909 --> 00:07:27.919 align:start position:0%
+we write the premises and the conclusion
+ 
+
+00:07:27.919 --> 00:07:29.749 align:start position:0%
+we write the premises and the conclusion
+on<00:07:28.080><c> separate</c><00:07:28.479><c> lines</c>
+
+00:07:29.749 --> 00:07:29.759 align:start position:0%
+on separate lines
+ 
+
+00:07:29.759 --> 00:07:31.350 align:start position:0%
+on separate lines
+and<00:07:29.840><c> we</c><00:07:30.000><c> mark</c><00:07:30.240><c> the</c><00:07:30.319><c> conclusion</c><00:07:30.880><c> with</c><00:07:31.120><c> three</c>
+
+00:07:31.350 --> 00:07:31.360 align:start position:0%
+and we mark the conclusion with three
+ 
+
+00:07:31.360 --> 00:07:32.950 align:start position:0%
+and we mark the conclusion with three
+dots<00:07:31.919><c> that</c><00:07:32.080><c> mean</c>
+
+00:07:32.950 --> 00:07:32.960 align:start position:0%
+dots that mean
+ 
+
+00:07:32.960 --> 00:07:36.469 align:start position:0%
+dots that mean
+therefore
+
+00:07:36.469 --> 00:07:36.479 align:start position:0%
+ 
+ 
+
+00:07:36.479 --> 00:07:39.110 align:start position:0%
+ 
+we<00:07:36.639><c> can</c><00:07:36.800><c> also</c><00:07:37.120><c> write</c><00:07:37.360><c> the</c><00:07:37.520><c> argument</c><00:07:38.639><c> in</c><00:07:38.880><c> this</c>
+
+00:07:39.110 --> 00:07:39.120 align:start position:0%
+we can also write the argument in this
+ 
+
+00:07:39.120 --> 00:07:41.909 align:start position:0%
+we can also write the argument in this
+way<00:07:39.360><c> on</c><00:07:39.599><c> one</c><00:07:39.919><c> line</c>
+
+00:07:41.909 --> 00:07:41.919 align:start position:0%
+way on one line
+ 
+
+00:07:41.919 --> 00:07:44.469 align:start position:0%
+way on one line
+this<00:07:42.160><c> symbol</c><00:07:43.440><c> between</c><00:07:43.759><c> the</c><00:07:43.840><c> premises</c><00:07:44.319><c> and</c><00:07:44.400><c> the</c>
+
+00:07:44.469 --> 00:07:44.479 align:start position:0%
+this symbol between the premises and the
+ 
+
+00:07:44.479 --> 00:07:45.350 align:start position:0%
+this symbol between the premises and the
+conclusion
+
+00:07:45.350 --> 00:07:45.360 align:start position:0%
+conclusion
+ 
+
+00:07:45.360 --> 00:07:48.390 align:start position:0%
+conclusion
+is<00:07:45.520><c> called</c><00:07:45.759><c> a</c><00:07:45.919><c> double</c><00:07:46.240><c> turn</c><00:07:46.560><c> style</c><00:07:47.840><c> the</c><00:07:48.080><c> double</c>
+
+00:07:48.390 --> 00:07:48.400 align:start position:0%
+is called a double turn style the double
+ 
+
+00:07:48.400 --> 00:07:51.510 align:start position:0%
+is called a double turn style the double
+turn<00:07:48.639><c> style</c><00:07:49.120><c> signifies</c><00:07:49.759><c> logical</c><00:07:50.319><c> entailment</c>
+
+00:07:51.510 --> 00:07:51.520 align:start position:0%
+turn style signifies logical entailment
+ 
+
+00:07:51.520 --> 00:07:53.029 align:start position:0%
+turn style signifies logical entailment
+it<00:07:51.680><c> means</c><00:07:51.919><c> that</c><00:07:52.080><c> the</c><00:07:52.319><c> sentences</c><00:07:52.800><c> on</c><00:07:52.960><c> the</c>
+
+00:07:53.029 --> 00:07:53.039 align:start position:0%
+it means that the sentences on the
+ 
+
+00:07:53.039 --> 00:07:55.909 align:start position:0%
+it means that the sentences on the
+left-hand<00:07:53.680><c> side</c><00:07:54.479><c> logically</c><00:07:55.039><c> entail</c>
+
+00:07:55.909 --> 00:07:55.919 align:start position:0%
+left-hand side logically entail
+ 
+
+00:07:55.919 --> 00:07:58.869 align:start position:0%
+left-hand side logically entail
+the<00:07:56.080><c> sentence</c><00:07:56.720><c> on</c><00:07:56.800><c> the</c><00:07:56.960><c> right-hand</c><00:07:57.440><c> side</c>
+
+00:07:58.869 --> 00:07:58.879 align:start position:0%
+the sentence on the right-hand side
+ 
+
+00:07:58.879 --> 00:07:59.670 align:start position:0%
+the sentence on the right-hand side
+formally
+
+00:07:59.670 --> 00:07:59.680 align:start position:0%
+formally
+ 
+
+00:07:59.680 --> 00:08:01.189 align:start position:0%
+formally
+that<00:07:59.840><c> means</c><00:08:00.080><c> that</c><00:08:00.160><c> there's</c><00:08:00.479><c> no</c><00:08:00.720><c> model</c><00:08:01.120><c> in</c>
+
+00:08:01.189 --> 00:08:01.199 align:start position:0%
+that means that there's no model in
+ 
+
+00:08:01.199 --> 00:08:03.749 align:start position:0%
+that means that there's no model in
+which<00:08:01.360><c> the</c><00:08:01.520><c> sentences</c><00:08:02.000><c> on</c><00:08:02.160><c> the</c><00:08:02.240><c> left</c><00:08:02.639><c> are</c><00:08:02.879><c> true</c>
+
+00:08:03.749 --> 00:08:03.759 align:start position:0%
+which the sentences on the left are true
+ 
+
+00:08:03.759 --> 00:08:06.950 align:start position:0%
+which the sentences on the left are true
+and<00:08:03.919><c> the</c><00:08:04.080><c> sentence</c><00:08:04.400><c> on</c><00:08:04.479><c> the</c><00:08:04.639><c> right</c><00:08:04.960><c> is</c><00:08:05.199><c> false</c>
+
+00:08:06.950 --> 00:08:06.960 align:start position:0%
+and the sentence on the right is false
+ 
+
+00:08:06.960 --> 00:08:08.230 align:start position:0%
+and the sentence on the right is false
+you<00:08:07.120><c> can</c><00:08:07.199><c> think</c><00:08:07.360><c> of</c><00:08:07.440><c> it</c><00:08:07.599><c> as</c><00:08:07.680><c> a</c><00:08:07.759><c> symbol</c><00:08:08.080><c> for</c>
+
+00:08:08.230 --> 00:08:08.240 align:start position:0%
+you can think of it as a symbol for
+ 
+
+00:08:08.240 --> 00:08:10.950 align:start position:0%
+you can think of it as a symbol for
+validity<00:08:09.599><c> in</c><00:08:09.759><c> a</c><00:08:09.840><c> valid</c><00:08:10.240><c> argument</c>
+
+00:08:10.950 --> 00:08:10.960 align:start position:0%
+validity in a valid argument
+ 
+
+00:08:10.960 --> 00:08:19.670 align:start position:0%
+validity in a valid argument
+the<00:08:11.120><c> premises</c><00:08:11.759><c> entail</c><00:08:12.240><c> the</c><00:08:12.400><c> conclusion</c>
+
+00:08:19.670 --> 00:08:19.680 align:start position:0%
+ 
+ 
+
+00:08:19.680 --> 00:08:21.909 align:start position:0%
+ 
+to<00:08:19.840><c> sum</c><00:08:20.080><c> up</c><00:08:20.800><c> you</c><00:08:20.960><c> can</c><00:08:21.120><c> show</c><00:08:21.280><c> that</c><00:08:21.440><c> a</c><00:08:21.520><c> sentence</c>
+
+00:08:21.909 --> 00:08:21.919 align:start position:0%
+to sum up you can show that a sentence
+ 
+
+00:08:21.919 --> 00:08:23.830 align:start position:0%
+to sum up you can show that a sentence
+is<00:08:22.000><c> contingent</c><00:08:22.800><c> with</c><00:08:23.039><c> an</c><00:08:23.280><c> argument</c><00:08:23.680><c> is</c>
+
+00:08:23.830 --> 00:08:23.840 align:start position:0%
+is contingent with an argument is
+ 
+
+00:08:23.840 --> 00:08:24.710 align:start position:0%
+is contingent with an argument is
+invalid
+
+00:08:24.710 --> 00:08:24.720 align:start position:0%
+invalid
+ 
+
+00:08:24.720 --> 00:08:27.830 align:start position:0%
+invalid
+by<00:08:24.879><c> constructing</c><00:08:25.440><c> a</c><00:08:25.520><c> model</c><00:08:25.759><c> or</c><00:08:26.000><c> two</c><00:08:27.599><c> the</c>
+
+00:08:27.830 --> 00:08:27.840 align:start position:0%
+by constructing a model or two the
+ 
+
+00:08:27.840 --> 00:08:28.790 align:start position:0%
+by constructing a model or two the
+details
+
+00:08:28.790 --> 00:08:28.800 align:start position:0%
+details
+ 
+
+00:08:28.800 --> 00:08:30.390 align:start position:0%
+details
+are<00:08:28.879><c> in</c><00:08:28.960><c> what</c><00:08:29.199><c> you</c><00:08:29.280><c> want</c><00:08:29.440><c> to</c><00:08:29.520><c> have</c><00:08:29.840><c> happen</c><00:08:30.319><c> in</c>
+
+00:08:30.390 --> 00:08:30.400 align:start position:0%
+are in what you want to have happen in
+ 
+
+00:08:30.400 --> 00:08:32.630 align:start position:0%
+are in what you want to have happen in
+those<00:08:30.720><c> models</c><00:08:31.680><c> to</c><00:08:31.840><c> show</c><00:08:32.000><c> that</c><00:08:32.159><c> a</c><00:08:32.240><c> sentence</c><00:08:32.560><c> is</c>
+
+00:08:32.630 --> 00:08:32.640 align:start position:0%
+those models to show that a sentence is
+ 
+
+00:08:32.640 --> 00:08:34.070 align:start position:0%
+those models to show that a sentence is
+contingent
+
+00:08:34.070 --> 00:08:34.080 align:start position:0%
+contingent
+ 
+
+00:08:34.080 --> 00:08:36.389 align:start position:0%
+contingent
+you<00:08:34.240><c> need</c><00:08:34.479><c> two</c><00:08:34.719><c> models</c><00:08:35.680><c> one</c><00:08:35.919><c> that</c><00:08:36.000><c> makes</c><00:08:36.240><c> it</c>
+
+00:08:36.389 --> 00:08:36.399 align:start position:0%
+you need two models one that makes it
+ 
+
+00:08:36.399 --> 00:08:39.110 align:start position:0%
+you need two models one that makes it
+true<00:08:37.039><c> and</c><00:08:37.200><c> one</c><00:08:37.360><c> that</c><00:08:37.519><c> makes</c><00:08:37.760><c> it</c><00:08:38.000><c> false</c>
+
+00:08:39.110 --> 00:08:39.120 align:start position:0%
+true and one that makes it false
+ 
+
+00:08:39.120 --> 00:08:41.190 align:start position:0%
+true and one that makes it false
+to<00:08:39.279><c> show</c><00:08:39.440><c> that</c><00:08:39.599><c> an</c><00:08:39.680><c> argument</c><00:08:40.080><c> is</c><00:08:40.240><c> invalid</c><00:08:41.039><c> you</c>
+
+00:08:41.190 --> 00:08:41.200 align:start position:0%
+to show that an argument is invalid you
+ 
+
+00:08:41.200 --> 00:08:42.790 align:start position:0%
+to show that an argument is invalid you
+need<00:08:41.519><c> one</c><00:08:41.839><c> model</c>
+
+00:08:42.790 --> 00:08:42.800 align:start position:0%
+need one model
+ 
+
+00:08:42.800 --> 00:08:44.949 align:start position:0%
+need one model
+in<00:08:42.880><c> which</c><00:08:43.039><c> the</c><00:08:43.200><c> premises</c><00:08:43.680><c> are</c><00:08:43.839><c> true</c><00:08:44.640><c> and</c><00:08:44.880><c> the</c>
+
+00:08:44.949 --> 00:08:44.959 align:start position:0%
+in which the premises are true and the
+ 
+
+00:08:44.959 --> 00:08:47.269 align:start position:0%
+in which the premises are true and the
+conclusion<00:08:45.519><c> is</c><00:08:45.760><c> false</c>
+
+00:08:47.269 --> 00:08:47.279 align:start position:0%
+conclusion is false
+ 
+
+00:08:47.279 --> 00:08:50.230 align:start position:0%
+conclusion is false
+and<00:08:47.440><c> the</c><00:08:47.600><c> rest</c><00:08:48.480><c> is</c><00:08:48.640><c> just</c><00:08:48.880><c> a</c><00:08:48.959><c> matter</c><00:08:49.279><c> of</c><00:08:49.920><c> going</c>
+
+00:08:50.230 --> 00:08:50.240 align:start position:0%
+and the rest is just a matter of going
+ 
+
+00:08:50.240 --> 00:08:51.590 align:start position:0%
+and the rest is just a matter of going
+in
+
+00:08:51.590 --> 00:08:51.600 align:start position:0%
+in
+ 
+
+00:08:51.600 --> 00:08:54.230 align:start position:0%
+in
+and<00:08:51.760><c> by</c><00:08:52.080><c> trial</c><00:08:52.399><c> and</c><00:08:52.560><c> error</c><00:08:53.440><c> figuring</c><00:08:53.920><c> out</c><00:08:54.080><c> how</c>
+
+00:08:54.230 --> 00:08:54.240 align:start position:0%
+and by trial and error figuring out how
+ 
+
+00:08:54.240 --> 00:08:56.150 align:start position:0%
+and by trial and error figuring out how
+to<00:08:54.399><c> construct</c><00:08:54.959><c> the</c><00:08:55.040><c> model</c><00:08:55.519><c> that</c><00:08:55.760><c> does</c><00:08:56.000><c> what</c>
+
+00:08:56.150 --> 00:08:56.160 align:start position:0%
+to construct the model that does what
+ 
+
+00:08:56.160 --> 00:08:59.120 align:start position:0%
+to construct the model that does what
+you<00:08:56.320><c> need</c>
+

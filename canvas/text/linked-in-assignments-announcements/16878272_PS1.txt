@@ -1,0 +1,205 @@
+PHIL 110 · INTRODUCTION TO LOGIC                      PROBLEM SET 1
+
+
+
+
+PS 1
+Unit I: Basic Logical Concepts - Ch 1-3. Due Sunday, September 6, 2026, at 11:59 p.m.
+Answer every question and show your reasoning where requested. You may (you are encouraged indeed) to discuss the problems with
+classmates, but you should submit your work in your own words. You can submit your responses in logic free app associated with our textbook
+Carnap, or you can simply write on paper and submit a clear scan of it on canvas.
+
+
+
+Part I · Arguments and Statements
+ 1. For each item, write S if it is a statement in the logical sense and N if it is not. Remember: a statement is capable
+    of being true or false.
+    a) Atlanta is in Georgia.
+    b) Close the window before you leave.
+    c) Who left the window open?
+    d) Almonds taste better than walnuts.
+    e) Ouch!
+    f) No one knows who left the window open.
+
+
+ 2. For each passage, identify the conclusion and every premise with reference to the words which guided you in
+    discerning the premises and conclusion. Then rewrite the argument in standard form, with the premises above
+    the conclusion; mark each premise with a p and the conclusion with ∴ .
+    a) The seminar must be in Room 204. After all, the email says that it is on the second floor, and Room 204 is the
+       only seminar room on that floor.
+     b) Because every member of the logic club has an access card, and Priya is a member of the logic club, Priya has an
+        access card.
+
+
+Part II · In/Validity
+ 3. Determine whether each argument is valid or invalid. For every invalid argument, briefly describe a
+    counterexample: a case in which premises are true and the conclusion is false. For every valid argument, explain
+    why a counterexample is impossible.
+
+
+     a) All whales are mammals. All blue whales are whales. Therefore, all blue whales are mammals.
+     b) Some professors are writers. Some journalists are writers. Therefore, some professors are journalists.
+     c) If the server fails, the warning light turns on. The warning light is on. Therefore, the server has failed.
+     d) Either the archive is closed or a guard is present. The archive is not closed. Therefore, a guard is present.
+     e) Atlanta is in Georgia. Emory is in Georgia. Therefore, two plus two equals four.
+     f) Jordan is taller than Mina. Mina is taller than Luis. Therefore, Jordan is taller than Luis.
+
+
+
+
+                                                                    1
+PHIL 110 · INTRODUCTION TO LOGIC                    PROBLEM SET 1
+
+
+
+ 4. For each argument, write ‘valid’ if it is valid. If it is invalid, then say which of the possibilities described in the
+    other answer choices show that it is invalid.
+
+
+       Argument A
+         If the campus shuttle is running, Nora arrives on time.
+         The campus shuttle is not running.
+         ∴ Nora does not arrive on time.
+    a) The shuttle is not running, but Nora walks to campus and arrives on time.
+    b) The shuttle is running, but Nora arrives late.
+    c) The shuttle is not running, and Nora arrives late.
+    d) The shuttle is running, and Nora arrives on time.
+
+       Argument B
+         All musicians are artists.
+         Some teachers are musicians.
+         ∴ Some teachers are artists.
+    a) Some teachers are musicians, but no teacher is an artist.
+    b) No musicians are artists, and some teachers are musicians.
+    c) Some teachers are both musicians and artists.
+    d) No teachers are musicians.
+
+       Argument C
+          The museum won’t be crowded if it rains.
+          It will not rain.
+          ∴ The museum will be crowded.
+    a) It will rain, because the weather forecast predicts a storm; so the museum won’t be crowded.
+    b) The museum will be crowded, even if it rains; and it won’t rain.
+    c) The museum won’t be crowded, whether or not it rains. And it won’t rain.
+    d) The museum will be crowded if it rains, but if it doesn’t rain, then it won’t be crowded. And it won’t rain.
+
+       Argument D
+         Nobody attended the meeting.
+         Daniel attended the meeting.
+         ∴ The library closes at six.
+    a) The library closes at six, Maria attended the meeting, and Daniel did not attend the meeting.
+    b) The library does not close at six, and everyone attended the meeting.
+    c) I did not attend the meeting, nor did Daniel attend the meeting. And the library stays open until midnight.
+    d) The librarians attended the meeting, but Daniel did not. Daniel left at six, but the library closes at midnight.
+
+ 5. Use substitution to demonstrate invalidity. For each form below, select the substitution that proves the argument
+    invalid (there may be more than one), and then explain the reasoning behind your choice.
+ How letter substitution works
+ Capital letters stand for subject and predicate of each sentence. For example, if C = cats and A = animals, then 'Some C are A'
+ becomes 'Some cats are animals.' A substitution proves invalidity only when it makes every premise true and the conclusion false.
+
+
+
+
+                                                                  2
+PHIL 110 · INTRODUCTION TO LOGIC                 PROBLEM SET 1
+
+
+
+
+        Argument A
+          Some C are A.
+          Some D are A.
+          ∴ Some C are D.
+    a) C = dogs; A = mammals; D = cats.
+    b) C = cats; A = animals; D = dogs.
+    c) C = dogs; A = animals; D = mammals.
+    d) C = triangles; A = polygons; D = three-sided figures.
+
+        Argument B
+          All C that are D are A.
+          ∴ All C are A.
+    a) C = birds; D = penguins; A = flightless animals.
+    b) C = dogs; D = mammals; A = animals.
+    c) C = squares; D = rectangles; A = four-sided figures.
+    d) C = whales; D = mammals; A = animals.
+
+ 6. For each argument, determine whether it is valid or invalid and sound or unsound. If it is unsound, identify
+    whether the problem is invalidity, a false premise, or both.
+    a) All mammals are animals. All dolphins are mammals. Therefore, all dolphins are animals.
+    b) All mammals live on land. All dolphins are mammals. Therefore, all dolphins live on land.
+    c) Atlanta is in Georgia. Emory University is in Georgia. Therefore, Emory is in Atlanta.
+
+
+ 7. Construct one original example of each kind. Do not repeat an example from the textbook, handouts, slides, or
+    this problem set.
+    a) A valid argument with true premises and a true conclusion.
+    b) A valid argument with a false conclusion.
+    c) An invalid argument with true premises and a true conclusion.
+    d) An invalid argument with true premises and a false conclusion.
+
+
+Part III · Joint Possibility and Validity
+ 8. Determine whether each collection of statements is jointly possible or jointly impossible. If jointly possible,
+    describe a possibility in which they are all true, and if it is jointly impossible, explain why they cannot all be true
+    together.
+    • I. 2+2=5.
+         II. Bachelor is unmarried.
+         III. I am looking at a screen.
+    •    I. Trump is never briefed by Pete Hegseth in the ballroom before 5:00 p.m.
+         II. On Monday, Vance was briefed after Pam Bondi was.
+         III. Pam Bondi is never briefed before Trump is.
+         IV. On Monday, Vance was briefed at 4:50 p.m.
+
+
+                                                              3
+PHIL 110 · INTRODUCTION TO LOGIC                 PROBLEM SET 1
+
+
+        V. On Monday, Trump, Vance, and Pam Bondi were all briefed by Pete Hegseth in the ballroom.
+    •   I. Either Sheldon, Leonard, or Howard cheated in the game.
+        II. If Howard cheated, then Sheldon knows that Howard cheated.
+        III. Whoever cheated eliminated anyone else from the game who knows that they cheated.
+        IV. Leonard and Sheldon are still in the game.
+        V. If Sheldon knows who cheated, then he told Leonard.
+    •   I. Only one of the three students, M, L, and C has the key to PS1 - the others don’t have it.
+        II. Only one of M, L, and C always speaks the truth —the other two only make false statements.
+        III. M says, “I have it.”.
+        IV. L says, “I don’t have it.”
+        V. C says, “M doesn’t have it.”
+
+
+Part IV · Necessary Truths, Necessary Falsehoods, and Contingencies
+ 9. Classify each sentence as a necessary truth, a necessary falsehood, or a contingency. Briefly explain your
+    answer.
+    a) Either it is raining in Atlanta right now or it is not raining in Atlanta right now.
+    b) It rains in Atlanta tomorrow.
+    c) A square has five sides.
+    d) Every square has four sides.
+    e) Emory University is located in Georgia.
+    f) Nadia is taller than herself.
+    g) John Ossoff will win the election in 2028.
+
+Part V. Necessary Equivalence
+ 10. Which of the following pairs of sentences are necessarily equivalent?
+
+    a) All Oscar-winning movies are insightful.
+       Argo is an insightful movie.
+
+    b) A and D had dinner at Emory dining hall last night.
+       Emory dining hall hosted A and D last night.
+
+
+
+    c) If it rains, then the floor will be wet.
+       If the floor is not wet, then it did not rain.
+
+
+ Bonus: Find memes related to what we read (it can be a funny fallacy or a confused reasoning, or anything
+    else). I will share the funny ones.
+
+
+
+
+                                                             4
+

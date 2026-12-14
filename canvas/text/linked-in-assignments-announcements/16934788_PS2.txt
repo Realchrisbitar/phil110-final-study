@@ -1,0 +1,172 @@
+PHIL 110 · INTRODUCTION TO LOGIC               PROBLEM SET 2
+
+
+
+
+PROBLEM SET 2
+Unit II: Sentence Logic · Chapters 4-7 · Due Tuesday, September 15, 2026, at 11:59 p.m.
+Instructions. Answer every question and show your reasoning where requested. Unless a question says otherwise, you
+may omit the outermost parentheses of an SL sentence and use [brackets]. For questions about strict formation, apply the
+recursive rules rather than relying only on how an expression looks. You may discuss approaches with classmates, but
+submit your own work in your own words.
+
+
+
+
+Part I · Argument Forms and Formal Validity
+1. The following argument form uses variables that range over statements. For each argument below, say whether it is a
+substitution instance of the form.
+           If 𝒜, then both ℬ and 𝒞
+           It is not the case that both 𝒜 and ℬ
+           ∴ It is not the case that 𝒞
+   a)
+         If the archive is open, then both Lina can enter and Noor can enter.
+         It is not the case that both the archive is open and Lina can enter.
+         ∴ Noor cannot enter.
+   b)
+         If the archive is open, then both Lina can enter and Noor can enter.
+         It is not the case that both Lina can enter and Noor can enter.
+         ∴ The archive is not open.
+
+
+2. Determine whether each argument form is valid or invalid. Explain briefly.
+   a)
+       Both 𝒜 and ℬ
+       ∴ 𝒜
+   b)
+       𝒜 unless ℬ
+       It is not the case that ℬ
+       ∴ 𝒜
+
+
+
+
+                                                            1
+PHIL 110 · INTRODUCTION TO LOGIC                PROBLEM SET 2
+
+
+
+Part II · Translation
+3. Using the following symbolization key, translate each English sentence into SL.
+          H     Howard cheats in the board game.
+          S     Sheldon notices the cheating.
+          L     Leonard stops the game.
+          R     Raj accuses Howard.
+          B     Bernadette brings a second game.
+
+
+ a) Howard cheats, but Sheldon does not notice the cheating.
+
+
+ b) Leonard stops the game only if Sheldon notices the cheating.
+
+
+ c) Bernadette brings a second game unless Leonard stops the game.
+
+
+ d) Neither Sheldon notices the cheating nor Raj accuses Howard.
+
+
+ e) Howard cheats if and only if both Raj accuses Howard and Sheldon notices the cheating.
+
+
+ f)   Either Howard cheats or Raj accuses Howard, but not both.
+
+
+ g) Leonard does not stop the game unless either Sheldon notices the cheating or Raj accuses Howard.
+
+
+4. Using the same symbolization key, translate each SL sentence into idiomatic English.
+
+ a) ¬(S ∨ R)
+
+
+ b) (H ∧ ¬S) ∨ B
+
+
+
+5. Give a symbolization key (find the atomic sentences and give each a name) and symbolize the following argument in
+SL. Preserve its premise-conclusion structure.
+       The observatory opens unless the storm continues.
+       If the observatory opens, Lina uses the telescope.
+       If Lina uses the telescope, she records Saturn.
+       ∴ If the storm does not continue, Lina records Saturn.
+
+
+
+
+                                                            2
+PHIL 110 · INTRODUCTION TO LOGIC                   PROBLEM SET 2
+
+
+
+Part III · Syntax of SL
+6. For each expression, answer the questions: (i) Is it a sentence of SL (regardless of whether strict or relaxed)? (ii) If it is
+not a sentence even with the conventions, rewrite it as a sentence while changing as little as possible.
+                             Expression                       Sentence of SL?      Correction or relaxation, if needed
+            (A)
+            J₃₇₄ ∨ ¬J₃₇₄
+            ¬¬¬F
+            ¬∧S
+            (G ∧ ¬G)
+            (A → (A ∧ ¬F)) ∨ (D ↔ E)
+            [(Z ↔ S) → W] ∧ [J ∨ X]
+            (F ↔ ¬D → J) ∨ (C ∧ D)
+
+
+
+
+7. For each sentence identify its main operator and the scope of one other operator.
+For instance: [(Z ↔ S) → W] ∧ [J ∨ X]
+                                                         main operator: ∧
+                                           the scope of ∨ (my random choice): ‘J’ and ‘X’
+ a) ¬[P ∧ (Q ∨ R)]
+
+
+
+
+ b) (¬P ∨ Q) → ¬¬R
+
+
+
+
+ c) [(H → I) ∨ (I → H)] ∧ (J ∨ K)
+
+
+
+
+                                                                 3
+PHIL 110 · INTRODUCTION TO LOGIC               PROBLEM SET 2
+
+
+8. Draw a syntax tree showing how the following sentence is constructed by the rules for sentences of SL.
+                                                  ¬[(P → Q) ∧ R]
+
+
+
+
+Part IV · Use and Mention
+9. Each line below attempts to say something in English. Rewrite it correctly by adding or removing quotation marks
+where needed. If it is already correct, write Correct.
+  a) Paris is composed of five letters.
+
+ b) ‘Paris’ is a city.
+
+ c) Schnee ist weiß is a German sentence.
+
+ e) ¬ is a logical operator of SL.
+
+10. Answer each question briefly.
+
+ a) What is an object language? And what is a meta-language?
+
+
+
+
+ b) What is the difference between the sentence letter ‘A’ and the metavariable 𝒜?
+
+
+
+
+                                                            4
+

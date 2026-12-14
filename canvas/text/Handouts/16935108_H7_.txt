@@ -1,0 +1,29 @@
+7. Syntax for SL 2: Use and Mention · phil 110 · 9/10/2026
+7.1. Quotation conventions
+  • When we use a word or name, we talk about what it refers to: the thing. When we mention it, we talk about the expression
+     itself: the name of the thing.
+  • Quotation marks indicate that an expression is being mentioned: ‘thing’ has five letters.
+7.2. Object language and metalanguage
+  • The object language is the language being discussed. The metalanguage is the language used to discuss the object language.
+  • Here, SL is the object language. English, supplemented with special vocabulary and notation, is used as the metalanguage.
+  • Thus: ‘D’ (not D) is a sentence letter of SL.
+7.3. Metavariables
+     A, B, C, … are particular sentence letters of SL. They belong to the object language.
+     𝒜, ℬ, 𝒞, … are metavariables in our metalanguage which is augmented English. They range over arbitrary
+     expressions of SL.
+  • Thus ‘A’ names one sentence letter, while 𝒜 allows us to talk about any SL expression.
+
+    Optional:
+    The recursive clause says: If 𝒜 is a sentence, then ¬𝒜 is a sentence.
+    The expression ¬𝒜 abbreviates: the result of concatenating the symbol ‘¬’ with the sentence 𝒜.
+    By contrast, ‘¬𝒜’ is not a sentence of SL because 𝒜 belongs to the metalanguage, not to SL.
+7.4. Quotation conventions for arguments
+     𝒜₁, 𝒜₂, …, 𝒜ₙ ∴ 𝒞
+     This abbreviates: the argument with premises 𝒜₁, 𝒜₂, …, 𝒜ₙ and conclusion 𝒞.
+  • The symbol ‘∴’ belongs to the augmented metalanguage. It is not a symbol of SL.
+
+
+
+
+                                       Summary of forall x: The Pitt Edition, Chapter 7, pp. 38-41
+

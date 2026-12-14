@@ -1,0 +1,299 @@
+Problem Set 6 Answer Key | PHIL 110
+
+
+Part A
+  1. ∀x(P x → Q x) ̸ |= ∃y(P y ∧ Q y)
+
+                                                         domain : 1
+                                                             P :
+                                                             Q :
+
+  2. ∀x(Ax → Bx), ∀x(Ax → C x) ̸ |= ∃y(By ∧ C y)
+
+                                                         domain : 1
+                                                             A :
+                                                             B :
+                                                             C :
+
+  3. W a, W b, W c ̸ |= ∀wW w
+
+                                                       domain : 1, 2
+                                                          W :1
+                                                            a :1
+                                                            b :1
+                                                            c :1
+
+  4. Z ab, ∃yZ ya ̸ |= Z ba
+
+                                                  domain : 1, 2
+                                                      Z : ⟨ 1, 2 ⟩, ⟨ 1, 1 ⟩
+                                                       a :1
+                                                       b :2
+
+  5. ∃z (F z ∧ G z ), ∃xG x → ∃yH y, ̸ |= ∃w(F w ∧ H w)
+
+                                                       domain : 1, 2
+                                                           F :1
+                                                           G :1
+                                                           H :2
+
+  6. ∀xU xa, ∀yO ay ̸ |= ∀xO xx
+
+                                                  domain : 1, 2
+                                                      U : ⟨ 1, 1 ⟩, ⟨ 2, 1 ⟩
+                                                      O : ⟨ 1, 1 ⟩, ⟨ 1, 2 ⟩
+                                                       a :1
+
+  7. ∃x( J x ∧ K x), ∃x¬K x, ∃x¬ J x ̸ |= ∃z (¬ J z ∧ ¬K z )
+
+                                                      domain : 1, 2, 3
+                                                           J : 1, 2
+                                                          K : 1, 3
+
+
+
+
+                                                           1
+   8. Lab → ∀xLxb, ∃xLxb ̸ |= Lbb
+
+                                                        domain : 1, 2, 3
+                                                             L : ⟨ 3, 2 ⟩
+                                                             a :1
+                                                             b :2
+
+
+Part B
+
+Using the following symbolization key:
+
+                                       domain : all people
+                                          Dx :        x is a Democrat
+                                          Rx :          x is a Republican
+                                          Cx :          x is conservative
+                                          Ix :          x has done something illegal
+                                          Px :        x is the President
+                                            e : Elizabeth Warren
+                                            j : Joe Biden
+                                            d : Donald Trump
+
+translate these statements into PL, and then show that they are neither tautologies nor contradictions.
+
+   1. All Democrats have done something illegal.
+
+                                                         ∀x(Dx → I x)
+
+                                true                                                      false
+                            domain : 1                                                 domain : 1
+                                D :1                                                       D :1
+                                 I :1                                                       I :
+
+   2. If some Democrat has done something illegal, then Trump hasn’t done something illegal.
+
+                                                     ∃x(Dx ∧ I x) → ¬I d
+
+                                true                                                      false
+                            domain : 1                                                 domain : 1
+                                D :                                                        D :1
+                                 I :                                                        I :1
+                                 d :1                                                       d :1
+
+   3. Elizabeth Warren is a conservative Republican.
+
+                                                            C e ∧ Re
+
+                                true                                                   domain : 1
+                                                                                           C :1
+                                                                                           R :1
+                                                                                            e :1
+
+
+
+
+                                                            2
+                              false                                       domain : 1
+                                                                              C :
+                                                                              R :
+                                                                               e :1
+
+4. Some conservative Democrat is President.
+
+                                               ∃x[(C x ∧ Dx) ∧ P x]
+
+                              true                                           false
+                        domain : 1                                        domain : 1
+                            C :1                                              C :
+                            D :1                                              D :
+                            P :1                                              P :
+
+5. Some Democrat is the President and some Republican is the President.
+
+                                          ∃x(Dx ∧ P x) ∧ ∃y(Ry ∧ P y)
+
+                              true                                           false
+                        domain : 1                                        domain : 1
+                            D :1                                              D :
+                            R :1                                              R :
+                            P :1                                              P :
+
+6. No one is the President.
+                                                      ∀x¬P x
+
+                              true                                           false
+                        domain : 1                                        domain : 1
+                            P :                                               P :1
+
+7. All conservative Republicans have done something illegal.
+
+                                               ∀x[(C x ∧ Rx) → I x]
+
+                              true                                           false
+                        domain : 1                                        domain : 1
+                            C :                                               C :1
+                            R :                                               R :1
+                             I :                                               I :
+
+8. No conservative Republican has done something illegal.
+
+                                              ∀x[(C x ∧ Rx) → ¬I x]
+
+                              true                                        domain : 1
+                                                                              C :1
+                                                                              R :1
+                                                                               I :
+
+
+
+
+                                                      3
+false       domain : 1
+                C :1
+                R :1
+                 I :1
+
+
+
+
+        4
+   9. If Joe Biden has done something illegal, then no Republican has done something illegal.
+
+                                                    I j → ∀x(Rx → ¬I x)
+
+                                true                                                       false
+                            domain : 1                                                  domain : 1
+                                 I :                                                         I :1
+                                R :                                                         R :1
+                                 j :1                                                        j :1
+
+
+Part C
+
+Using the following symbolization key,
+
+                                         domain : all people
+                                           F xy :       x is friends with       y
+                                            Ax :        x is an athlete
+                                            Px :        x is a philosopher
+                                            Qx :        x is quirky
+                                              k : Kanye
+                                              l : Lewis
+
+translate the following collections of sentences into PL and then show that they are satisfiable.
+
+   1. No philosopher is quirky. Every philosopher is quirky.
+
+                                               ∀x(P x → ¬Q x) , ∀y(P y → Q y)
+
+                                                          domain : 1
+                                                              P :
+                                                              Q :
+
+   2. Kanye is a philosopher. No philosopher is friends with Kanye. Some philosopher is friends with themselves.
+
+                                            P k , ∀x(P x → ¬F xk ) , ∃y(P y ∧ F yy)
+
+                                                       domain : 1, 2
+                                                           P : 1, 2
+                                                           F : ⟨ 2, 2 ⟩
+                                                            k :1
+
+   3. Kanye is a philosopher. Lewis is a philosopher. Not everyone is a philosopher.
+
+                                                       P k , P l , ¬∀xP x
+
+                                                         domain : 1, 2
+                                                             P :1
+                                                              k :1
+                                                              l :1
+
+
+
+
+                                                            5
+4. Everyone who is friends with Lewis is friends with a philosopher. No one is friends with Kanye.
+
+                                         ∀x[F xl → ∃y(P y ∧ F xy)] , ∀y¬F yk
+
+                                                       domain : 1
+                                                           P :
+                                                           F :
+                                                            k :1
+                                                            l :1
+
+5. Some athlete is a philosopher. No philosophers are quirky. Some athlete is quirky.
+
+                                     ∃x(Ax ∧ P x) , ∀y(P y → ¬Q y) , ∃z (Az ∧ Q z )
+
+                                                      domain : 1, 2
+                                                          A : 1, 2
+                                                          P :1
+                                                          Q :2
+
+6. All quirky people are friends with some quirky person. Kanye is quirky. Kanye is friends with Lewis.
+
+                                         ∀x [Q x → ∃y(Q y ∧ F xy)] , Q k , F kl
+
+                                                    domain : 1, 2
+                                                        Q :1
+                                                        F : ⟨ 1, 1 ⟩
+                                                         k :1
+                                                         l :1
+
+7. If anyone is quirky, Lewis is quirky. Lewis isn’t quirky. Lewis is friends with himself.
+
+                                                ∃x Q x → Q l , ¬Q l , F ll
+
+                                                    domain : 1
+                                                        Q :
+                                                        F : ⟨ 1, 1 ⟩
+                                                         l :1
+
+8. No quirky philosopher is friends with a quirky philosopher. All athletes are friends with some athlete. Lewis is
+   neither an athlete nor a philosopher.
+
+                 ∀x {(Q x ∧ P x) → ¬∃y[(Q y ∧ P y) ∧ F xy]} , ∀z [Az → ∃y(Ay ∧ F z y)] , ¬(Al ∨ P l )
+
+                                                       domain : 1
+                                                           Q :
+                                                           A :
+                                                           P :
+                                                           F :
+                                                            l :1
+
+
+
+
+                                                         6
+9. Lewis is friends with everybody unless he’s not friends with Kanye. Someone is friends with everyone.
+
+                                            ∀xF l x ∨ ¬F lk , ∃x∀yF xy
+
+                                                  domain : 1
+                                                      F : ⟨ 1, 1 ⟩
+                                                       k :1
+                                                       l :1
+
+
+
+
+                                                      7
+

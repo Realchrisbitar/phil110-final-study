@@ -1,0 +1,1561 @@
+Outline
+
+
+
+
+  Arguments
+
+
+
+  Validity
+
+
+
+
+              2
+Outline
+
+
+
+
+  Arguments
+
+
+
+  Validity
+
+
+
+
+              3
+Arguments
+
+
+
+
+    • An argument is a collection of reasons for believing some
+      claim.
+
+
+
+
+                                                                  4
+Arguments
+
+
+
+
+    • An argument is a collection of reasons for believing some
+      claim.
+    • We typically use arguments to persuade one another.
+
+
+
+
+                                                                  4
+Arguments
+
+
+
+
+    • An argument is a collection of reasons for believing some
+      claim.
+    • We typically use arguments to persuade one another.
+    • The thing that the argument is arguing for is called the
+      conclusion of the argument.
+
+
+
+
+                                                                  4
+Arguments
+
+
+
+
+    • An argument is a collection of reasons for believing some
+      claim.
+    • We typically use arguments to persuade one another.
+    • The thing that the argument is arguing for is called the
+      conclusion of the argument.
+    • The reasons which are presented in the conclusion’s favor
+      are called the premises of the argument.
+
+
+
+                                                                  4
+Arguments
+
+
+
+                    def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                    def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                    def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+           Bacon isn’t meat.
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                    def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+           Bacon isn’t meat.
+           Samuel Huntington is spry.
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                    def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+           Bacon isn’t meat.
+           Samuel Huntington is spry.
+           Summer will never come.
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                     def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+          Bacon isn’t meat.
+          Samuel Huntington is spry.
+          Summer will never come.
+        ∴ So, Elmer Fudd isn’t fictional.
+
+
+
+
+                                                                   5
+Arguments
+
+
+
+                     def
+    • An argument = a collection of statements, at most one of
+      which is designated as the conclusion, the others of which
+      are designated as the premises.
+    • So, this will count as an argument:
+          Bacon isn’t meat.
+          Samuel Huntington is spry.
+          Summer will never come.
+        ∴ So, Elmer Fudd isn’t fictional.
+
+
+
+
+                                                                   5
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’ ×
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’ ×
+    ◃ ‘Who ate the car keys?’
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’ ×
+    ◃ ‘Who ate the car keys?’ ×
+
+
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’ ×
+    ◃ ‘Who ate the car keys?’ ×
+    ◃ ‘Ouch!’
+
+
+                                                                    6
+Statements
+
+
+
+    • A statement is a sentence which is capable of being true or
+      false.
+    ◃ I ate my car keys X
+    ◃ ‘Nobody knows the trouble I’ve seen’ X
+    ◃ ‘Chocolate is tasty’ X
+    ◃ ‘Try jiggling the handle’ ×
+    ◃ ‘Who ate the car keys?’ ×
+    ◃ ‘Ouch!’ ×
+
+
+                                                                    6
+Statements
+
+
+
+
+             7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’ ×
+
+
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’ ×
+    ◃ ‘It is true that chocolate is tasty’
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’ ×
+    ◃ ‘It is true that chocolate is tasty’ X
+
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’ ×
+    ◃ ‘It is true that chocolate is tasty’ X
+    ◃ ‘It is true that ouch!’
+
+                                                                          7
+Statements
+
+  A Test
+  Given some sentence, ‘ A’, if ‘It is true that A’ makes sense, then
+  ‘ A’ is a statement. If ‘It is true that A’ does not make sense, then
+  ‘A’ is not a statement.
+
+    ◃ ‘It is true that I ate my car keys’ X
+    ◃ ‘It is true that try jiggling the handle’ ×
+    ◃ ‘It is true that nobody knows the trouble I’ve seen’ X
+    ◃ ‘It is true that who ate the car keys?’ ×
+    ◃ ‘It is true that chocolate is tasty’ X
+    ◃ ‘It is true that ouch!’ ×
+
+                                                                          7
+Arguments
+
+
+
+
+                def
+  An argument = a collection of statements, one of which is
+  designated as the conclusion, the others of which are designated
+  as the premises.
+
+
+
+
+                                                                     8
+Arguments
+
+
+
+
+            9
+Arguments
+
+
+
+
+     Somewhere over the rainbow
+   ∴ Nobody knows the trouble I’ve seen
+
+
+
+
+                                          9
+Arguments
+
+
+
+
+     Somewhere over the rainbow
+   ∴ Nobody knows the trouble I’ve seen
+
+
+
+
+                                          9
+Arguments
+
+
+
+
+     Chocolate is tasty
+     The Lady in the Water is a terrible movie
+   ∴ The Lady in the Water is a terrible, terrible movie
+
+
+
+
+                                                           9
+Arguments
+
+
+
+
+     Chocolate is tasty
+     The Lady in the Water is a terrible movie
+   ∴ The Lady in the Water is a terrible, terrible movie
+
+
+
+
+                                                           9
+Arguments
+
+
+
+
+     If it’s raining, then you need an umbrella
+     It’s raining
+   ∴ You need an umbrella
+
+
+
+
+                                                  9
+Arguments
+
+
+
+
+     If it’s raining, then you need an umbrella
+     It’s raining
+   ∴ You need an umbrella
+
+
+
+
+                                                  9
+Arguments
+
+
+
+
+     If it’s raining, bring an umbrella
+     It’s raining
+   ∴ Bring an umbrella
+
+
+
+
+                                          9
+Arguments
+
+
+
+
+     If it’s raining, bring an umbrella
+     It’s raining
+   ∴ Bring an umbrella
+
+
+
+
+                                          9
+Outline
+
+
+
+
+  Arguments
+
+
+
+  Validity
+
+
+
+
+              10
+Validity
+
+     • One important way for an argument to be good: the truth
+       of all of its premises guarantees the truth of its conclusion.
+
+
+
+
+                                                                        11
+Validity
+
+     • One important way for an argument to be good: the truth
+       of all of its premises guarantees the truth of its conclusion.
+     • If all of the argument’s premises are true, then its
+       conclusion must be true as well.
+
+
+
+
+                                                                        11
+Validity
+
+     • One important way for an argument to be good: the truth
+       of all of its premises guarantees the truth of its conclusion.
+     • If all of the argument’s premises are true, then its
+       conclusion must be true as well.
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+
+
+
+
+                                                                        11
+Validity
+
+     • One important way for an argument to be good: the truth
+       of all of its premises guarantees the truth of its conclusion.
+     • If all of the argument’s premises are true, then its
+       conclusion must be true as well.
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+  Invalidity
+  An argument is invalid if and only if it is possible for its premises
+  to all be true while its conclusion is simultaneously false.
+
+                                                                          11
+Validity
+
+     • One important way for an argument to be good: the truth
+       of all of its premises guarantees the truth of its conclusion.
+     • If all of the argument’s premises are true, then its
+       conclusion must be true as well.
+  Validity
+  An argument is valid if and only if it is impossible for its
+  premises to all be true while its conclusion is simultaneously
+  false.
+  Invalidity
+  An argument is invalid if and only if it is possible for its premises
+  to all be true while its conclusion is simultaneously false.
+
+                                                                          11
+Validity
+
+
+
+
+      Gerald is either in Barcelona or in New York
+      Gerald is not in New York
+    ∴ Gerald is in Barcelona
+
+
+
+
+                                                     12
+Validity
+
+
+
+
+      Gerald is either in Barcelona or in New York
+      Gerald is not in New York
+    ∴ Gerald is in Barcelona
+
+
+
+
+                                                     12
+Validity
+
+
+
+
+      Sabeen is younger than 30
+    ∴ Sabeen is younger than 40
+
+
+
+
+                                  12
+Validity
+
+
+
+
+      Sabeen is younger than 30
+    ∴ Sabeen is younger than 40
+
+
+
+
+                                  12
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+
+
+
+
+                                                 13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+
+
+
+
+                                                 13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+
+
+
+
+                                                 13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+     • Valid arguments can have false conclusions
+
+
+
+
+                                                    13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+     • Valid arguments can have false conclusions
+
+
+
+
+                                                    13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+     • Valid arguments can have false conclusions
+
+
+
+
+                                                    13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+     • Valid arguments can have false conclusions
+     • If the truth of the premises is enough to guarantee the truth
+       of the conclusion, then the argument is valid, whether or
+       not the premises actually are true
+
+
+
+
+                                                                       13
+Validity
+
+
+
+
+     • Valid arguments can have false premises
+     • Valid arguments can have false conclusions
+     • If the truth of the premises is enough to guarantee the truth
+       of the conclusion, then the argument is valid, whether or
+       not the premises actually are true
+     • If all of the premises of a valid argument are all true, then
+       we say that the argument is sound
+
+
+
+                                                                       13
+Soundness
+
+
+
+
+  Soundness
+  An argument is sound if and only if it is valid and it has all true
+  premises.
+
+
+
+
+                                                                        14
+Soundness
+
+
+
+
+  Soundness
+  An argument is sound if and only if it is valid and it has all true
+  premises.
+
+
+
+
+                                                                        14
+Soundness
+
+
+
+
+  Soundness
+  An argument is sound if and only if it is valid and it has all true
+  premises.
+
+
+
+
+                                                                        14
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+
+
+
+
+                                                          15
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+     • Consider, for instance,
+
+
+
+
+                                                          15
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+     • Consider, for instance,
+            Every morning of my life up to today, the sun has risen in
+            the east
+
+
+
+
+                                                                         15
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+     • Consider, for instance,
+             Every morning of my life up to today, the sun has risen in
+             the east
+           ∴ Tomorrow, the sun will rise in the east.
+
+
+
+
+                                                                          15
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+     • Consider, for instance,
+             Every morning of my life up to today, the sun has risen in
+             the east
+           ∴ Tomorrow, the sun will rise in the east.
+     • Is this argument deductively valid?
+
+
+
+
+                                                                          15
+Validity
+
+
+
+     • Not every good and persuasive argument is valid.
+     • Consider, for instance,
+             Every morning of my life up to today, the sun has risen in
+             the east
+           ∴ Tomorrow, the sun will rise in the east.
+     • Is this argument deductively valid?
+     • No, but it is still very persuasive. It’s still a very good
+       argument.
+
+
+
+                                                                          15
+Validity and Invalidity
+
+
+
+
+  Validity
+  An argument is valid if and only if it is impossible for all of its
+  premises to be true while its conclusion is simultaneously false.
+  Invalidity
+  An argument is invalid if and only if it is possible for all of its
+  premises to be true while its conclusion is simultaneously false.
+
+
+
+
+                                                                        16
+Validity and Invalidity
+
+
+
+
+       Saudia Arabia is a large island in the Atlantic ocean
+    ∴ Saudia Arabia is an island in the Atlantic ocean
+
+
+
+
+                                                               17
+Validity and Invalidity
+
+
+
+
+       Saudia Arabia is a large island in the Atlantic ocean
+    ∴ Saudia Arabia is an island in the Atlantic ocean
+
+
+
+
+                                                               17
+Validity and Invalidity
+
+
+
+
+       Susan has a cat
+    ∴ Susan has a black cat
+
+
+
+
+                              17
+Validity and Invalidity
+
+
+
+
+       Susan has a cat
+    ∴ Susan has a black cat
+
+
+
+
+                              17
+Validity and Invalidity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+  Invalidity
+  If an argument is invalid, then it is possible for its premises to all
+  be true while its conclusion is simultaneously false.
+
+
+
+
+                                                                           18
+Validity and Invalidity
+
+
+
+
+                           P1
+                           P2
+                          ∴ C
+
+
+
+
+                                19
+Validity and Invalidity
+
+
+
+
+                          20
+Validity
+
+
+
+
+           20
+Invalidity
+
+
+
+
+             20
+Validity and Invalidity
+
+
+
+
+       The UK is going to exit the EU without a deal
+    ∴ Either the UK is going to exit the EU without a deal or
+      Boston is the capital of the USA
+
+
+
+
+                                                                21
+Validity and Invalidity
+
+
+
+
+       The UK is going to exit the EU without a deal
+    ∴ Either the UK is going to exit the EU without a deal or
+      Boston is the capital of the USA
+
+
+
+
+                                                                21
+Validity and Invalidity
+
+
+
+
+       Either the UK will No Deal or I’ll eat my hat
+    ∴ The UK will No Deal
+
+
+
+
+                                                       22
+Validity and Invalidity
+
+
+
+
+       Either the UK will No Deal or I’ll eat my hat
+    ∴ The UK will No Deal
+
+
+
+
+                                                       22
+Validity and Invalidity
+
+
+
+
+       It is raining.
+       It is not raining.
+    ∴ So, chocolate falls from the sky every Thursday.
+
+
+
+
+                                                         23
+Validity and Invalidity
+
+
+
+
+       It is raining
+       It is not raining
+    ∴ So, chocolate falls from the sky every Thursday
+
+
+
+
+                                                        23
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s premises to all be true,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        24
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s premises to all be true,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        24
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s premises to all be true,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        24
+Validity and Invalidity
+
+
+
+
+       Colonel Mustard didn’t do it in the Library
+    ∴ Colonel Mustard didn’t do it in the Library with the lead
+      pipe
+
+
+
+
+                                                                  25
+Validity and Invalidity
+
+
+
+
+       Colonel Mustard didn’t do it in the Library
+    ∴ Colonel Mustard didn’t do it in the Library with the lead
+      pipe
+
+
+
+
+                                                                  25
+Validity and Invalidity
+
+
+
+
+       There’s a mountain which is taller than itself
+    ∴ Giant spiders roam the desert in search of a lost amulet
+
+
+
+
+                                                                 26
+Validity and Invalidity
+
+
+
+
+       There’s a mountain which is taller than itself
+    ∴ Giant spiders roam the desert in search of a lost amulet
+
+
+
+
+                                                                 26
+Validity and Invalidity
+
+
+
+
+       Barack Obama is a space alien
+       Sunday follows Friday
+    ∴ If it’s raining, then it’s raining
+
+
+
+
+                                           27
+Validity and Invalidity
+
+
+
+
+       Barack Obama is a space alien
+       Sunday follows Friday
+    ∴ If it’s raining, then it’s raining
+
+
+
+
+                                           27
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s conclusion to be false,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        28
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s conclusion to be false,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        28
+Special Cases of Validity
+
+
+
+
+  Validity
+  If an argument is valid, then it is impossible for its premises to
+  all be true while its conclusion is simultaneously false.
+
+     ◃ If it is impossible for an argument’s conclusion to be false,
+       then it is impossible for all of the argument’s premises to be
+       true while its conclusion is false.
+
+
+
+
+                                                                        28
+Validity and Invalidity
+
+
+
+
+       If the UK will leave the EU without a deal, then there will
+       be drug shortages
+       The UK will leave the EU without a deal
+    ∴ There will be drug shortages
+
+
+
+
+                                                                     29
+Validity and Invalidity
+
+
+
+
+       If the UK will leave the EU without a deal, then there will
+       be drug shortages
+       The UK will leave the EU without a deal
+    ∴ There will be drug shortages
+
+
+
+
+                                                                     29
+Validity and Invalidity
+
+
+
+
+       People younger than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam is allowed to drink
+
+
+
+
+                                                        30
+Validity and Invalidity
+
+
+
+
+       People younger than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam is allowed to drink
+
+
+
+
+                                                        30
+Validity and Invalidity
+
+
+
+
+       People older than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam isn’t allowed to drink
+
+
+
+
+                                                      31
+Validity and Invalidity
+
+
+
+
+       People older than 21 aren’t allowed to drink
+       Sam is 22
+    ∴ Sam isn’t allowed to drink
+
+
+
+
+                                                      31
+Validity and Invalidity
+
+
+
+
+       Chocolate and caramel are both tasty
+       Protectionism is a good trade policy
+    ∴ Chocolate is tasty
+
+
+
+
+                                              32
+Validity and Invalidity
+
+
+
+
+       Chocolate and caramel are both tasty
+       Protectionism is a good trade policy
+    ∴ Chocolate is tasty
+
+
+
+
+                                              32
+Validity and Invalidity
+
+
+
+
+       Either Trump will win in 2020 or he won’t
+    ∴ Trump will win in 2020
+
+
+
+
+                                                   33
+Validity and Invalidity
+
+
+
+
+       Either Trump will win in 2020 or he won’t
+    ∴ Trump will win in 2020
+
+
+
+
+                                                   33
+Validity and Invalidity
+
+
+
+
+       Eating soap cures cancer
+    ∴ Either Trump will win in 2020 or he won’t
+
+
+
+
+                                                  34
+Validity and Invalidity
+
+
+
+
+       Eating soap cures cancer
+    ∴ Either Trump will win in 2020 or he won’t
+
+
+
+
+                                                  34
+

@@ -1,0 +1,110 @@
+     H20 / Interpretations and Truth / PHIL 110
+
+1. Recall, in SL, we gave a semantics in terms of valuations.
+       ◃   A valuation said which atomic statement letters of SL were true and which were false.
+       ◃   Given a valuation, our semantics said which sentences of SL were true and which were false.
+       ◃   We defined the notion of entailment, satisfiability, tautology, and so on in terms of these valuations.
+2. In PL, we will do the same thing, but instead of valuations, we will use interpretations.
+       ◃   An interpretation will allow us to figure out which atomic sentences of PL are true and which are false
+       ◃   Given an interpretation, our semantics will say which sentences of SL are true and which are false.
+       ◃   We will be able to define a notion of entailment, satisfiability, tautology, and so on in terms of these interpretations
+
+
+     Interpretations
+
+                    An interpretation, I, tells us:
+                      1)   what domain of things we are talking about;
+                      2)   for each relevant term (name or variable), what thing in the domain it refers to; and
+                      3)   for each relevant predicate of PL, which things in the domain the predicate is true of
+
+
+3.   Suppose we’re interested in the argument ∀z (Dz → H z ), Do ∴ H o. Then, any of the following will count as an
+     interpretation for that argument:
+
+           Domain : all people                           Domain : Adam, Betty, and Carl             Domain : 1, 2, 3, and 4
+              Hx :        x is happy                         H : Adam and Betty                         H : 1, 2 and 4
+              Dx :        x has a dog                        D : Adam                                   D : 2 and 3
+                o : Obama                                     o : Adam                                   o :1
+
+       ◃   The first interpretation tells us what H and D are true of by providing a gappy English sentence, with the under-
+           standing that the predicate is true of whatever makes that sentence true.
+       ◃   The latter two interpretations, on the other hand, just list off all of the things that the predicate is true of.
+
+4.   If we’re specifying which things satisfy a 1-place predicate, we can simply list them. But, in order to specify which things
+     satisfy a 2-place predicate, we have to list them in order.
+       ◃   We’ll do this with angled brackets, ‘⟨ ⟩’. Thus, the following is an interpretation for the sentence ‘∀x Lax ∧∃y Lyb’:
+                                                 Domain : Sammy and Tammy
+                                                      L : ⟨ Sammy, Tammy ⟩, ⟨ Sammy, Sammy ⟩
+                                                      a : Sammy
+                                                      b : Tammy
+           The first pair ⟨ Sammy, Tammy ⟩ tells us that Sammy bears the L-relation to Tammy. This is very different from
+           saying that Tammy bears the L-relation to Sammy. This interpretation tells us that the sentence Lab is true, but
+           the sentence Lba is false.
+
+
+
+
+                                                                           125
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 125
+     H20 / Interpretations and Truth / PHIL 110
+
+
+
+     Truth on an Interpretation
+5. To say which sentences of PL are true on a given interpretation, we’ll first say how to determine which atomic sentences
+   are true, and then work our way up to the more complicated sentences.
+
+6. Recall: an atomic sentence is an N -place predicate R followed by N terms, t1, t2, . . . , tN. We say that an atomic
+   sentence is true on an interpretation iff the things referred to by the terms are true of the predicate they follow (in the
+   order in which they follow the predicate).
+
+                              An atomic sentence ‘Rt1 t2 . . . tN’ is true on I iff, according to I, R is true
+                              of the objects named by t1, t2, . . . , tN (in that order).
+
+
+7. The semantics for ¬, ∧, ∨, →, and ←
+                                     → are the same as they were for SL. In particular:
+
+                                ¬)    ‘¬ A’ is true on I iff ‘ A’ is false on I
+
+                                ∧)    ‘(A ∧ B)’ is true on I iff both ‘ A’ and ‘B’ are true on I
+                                ∨)    ‘(A ∨ B)’ is true on I iff either ‘ A’ or ‘ B’ is true on I
+                                →)    ‘(A → B)’ is true on I iff either ‘ A’ is false on I or ‘ B’ is true on I
+                                ←
+                                →)    ‘(A ←
+                                          → B)’ is true on I iff ‘ A’ and ‘B’ have the same truth-value on I
+
+
+8.   To introduce the semantics for the quantifiers, we first need the notion of a modified interpretation.
+       ◃   If I is an interpretation, d is something in the domain of I, and x is a variable, then the modified interpretation
+           I[x : d ] is the interpretation which is exactly like I, except that the variable x refers to d .
+       ◃   For instance,
+
+                                 I                                        I[y : Amy]                              I[y : Bruce]
+
+                 Domain : Amy and Bruce                         Domain : Amy and Bruce                  Domain : Amy and Bruce
+                     F : Bruce                                      F : Bruce                               F : Bruce
+                                                                     y : Amy                                 y : Bruce
+
+     (a)   Now: to check whether ‘∃y F y’ is true on I, we check whether ‘F y’ is true on either of I[y : Amy] or I[y : Bruce].
+           Since ‘F y’ is true on I[y : Bruce], ‘∃y F y’ is true on I.
+     (b)   To check whether ‘∀y F y’ is true on I, we check whether ‘F y’ is true on both I[y : Amy] and I[y : Bruce]. Since
+           ‘F y’ is false on I[y : Amy], ‘∀y F y’ is false on I.
+9.   In general,
+
+                           ∃)    ‘∃x A’ is true on I iff ‘A’ is true on I[x : d ] for some d in the domain of I
+                           ∀)    ‘∀x A’ is true on I iff ‘A’ is true on I[x : d ] for every d in the domain of I
+
+
+       ◃   That is: ‘∀x A’ is true on an interpretation iff ‘ A’ is true on that interpretation, no matter what we let ‘x’ name.
+       ◃   And ‘∃x A’ is true on an interpretation iff there’s something we can let ‘x’ name which will make ‘ A’ is true on
+           that interpretation.
+
+
+
+
+                                                                           126
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 126
+

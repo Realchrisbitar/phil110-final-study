@@ -1,0 +1,5046 @@
+Sentential Logic
+Entailment, Satisfiability, Tautologies, and
+Contradictions
+
+
+
+phil 110
+September 22nd, 2026
+Outline
+
+
+
+  Semantics for SL
+
+
+  Semantic Notions
+     Entailment
+     Satisfiability
+     Tautologies and Contradictions
+
+
+
+
+                                      24
+Outline
+
+
+
+  Semantics for SL
+
+
+  Semantic Notions
+     Entailment
+     Satisfiability
+     Tautologies and Contradictions
+
+
+
+
+                                      25
+Validity and Entailment
+
+
+
+
+  Validity
+  An argument A1, A2, . . . , AN ∴ C is valid if and only if there
+  is no possibility in which A1, A2, . . . , AN are all true while C is
+  false.
+
+
+
+
+                                                                          26
+Validity and Entailment
+
+
+
+
+  Validity
+  An argument A1, A2, . . . , AN ∴ C is valid if and only if there
+  is no possibility in which A1, A2, . . . , AN are all true while C is
+  false.
+  Entailment
+  A1, A2, . . . , AN entail C if and only if there is no valuation on
+  which A1, A2, . . . , AN are all true while C is false.
+
+
+
+                                                                          26
+Notation
+
+
+
+
+    • We will write:
+                           A1, A2, . . . , AN |= C
+      to mean that A1 , A2 , . . . , AN entail C.
+
+
+
+
+                                                     27
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T
+             T   F
+             F   T
+             F   F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T
+             T   F   T
+             F   T   F
+             F   F   F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T   T
+             T   F   T   F
+             F   T   F   T
+             F   F   F   F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T T T
+             T   F   T   F
+             F   T   F   T
+             F   F   F   F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T T T
+             T   F   T F F
+             F   T   F   T
+             F   F   F   F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T T T
+             T   F   T F F
+             F   T   F T T
+             F   F   F   F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T T T
+             T   F   T F F
+             F   T   F T T
+             F   F   F T F
+
+
+                                     28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T
+             T   F   F
+             F   T   T
+             F   F   T
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T     T
+             T   F   F     F
+             F   T   T     T
+             F   F   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F T
+             T   F   F     F
+             F   T   T     T
+             F   F   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F T
+             T   F   F   T F
+             F   T   T     T
+             F   F   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F T
+             T   F   F   T F
+             F   T   T   F T
+             F   F   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F T
+             T   F   F   T F
+             F   T   T   F T
+             F   F   T   T F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F
+             T   F   F   T
+             F   T   T   F
+             F   F   T   T
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F     T
+             T   F   F   T     T
+             F   T   T   F     F
+             F   F   T   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F T
+             T   F   F   T     T
+             F   T   T   F     F
+             F   F   T   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F T
+             T   F   F   T   F T
+             F   T   T   F     F
+             F   F   T   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F T
+             T   F   F   T   F T
+             F   T   T   F   T F
+             F   F   T   T     F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F T
+             T   F   F   T   F T
+             F   T   T   F   T F
+             F   F   T   T   T F
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F
+             T   F   F   T   F
+             F   T   T   F   T
+             F   F   T   T   T
+
+
+                                   28
+Entailment
+
+
+                           ?
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F
+             T   F   F   T   F
+             F   T   T   F   T
+             F   F   T   T   T
+
+
+                                   28
+Entailment
+
+
+                           X
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q P → Q ¬ Q ¬ P
+             T   T   T   F   F
+             T   F   F   T   F
+             F   T   T   F   T
+             F   F   T   T   T
+
+
+                                   28
+Entailment
+
+
+                           X
+                 P → Q, ¬Q |= ¬P
+
+
+
+
+             P   Q   P → Q ¬ Q ¬ P
+             T   T   T T T F T F T
+             T   F   T F F T F F T
+             F   T   F T T F T T F
+             F   F   F T F T F T F
+
+
+                                     28
+Entailment
+
+
+
+                       ?
+             P ∨ Q, ¬P |= Q
+
+
+
+
+                              29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T
+             T   F
+             F   T
+             F   F
+
+
+
+                                       29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P ∨ Q ¬ P       Q
+             T   T    T
+             T   F    T
+             F   T    F
+             F   F    F
+
+
+
+                                          29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P ∨ Q ¬ P       Q
+             T   T    T   T
+             T   F    T   F
+             F   T    F   T
+             F   F    F   F
+
+
+
+                                          29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P ∨ Q ¬ P       Q
+             T   T    T T T
+             T   F    T   F
+             F   T    F   T
+             F   F    F   F
+
+
+
+                                          29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P ∨ Q ¬ P       Q
+             T   T    T T T
+             T   F    T T F
+             F   T    F   T
+             F   F    F   F
+
+
+
+                                          29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P   ∨   Q ¬ P   Q
+             T   T    T   T   T
+             T   F    T   T   F
+             F   T    F   T   T
+             F   F    F       F
+
+
+
+                                          29
+Entailment
+
+
+
+                               ?
+                     P ∨ Q, ¬P |= Q
+
+
+
+             P   Q    P   ∨   Q ¬ P   Q
+             T   T    T   T   T
+             T   F    T   T   F
+             F   T    F   T   T
+             F   F    F   F   F
+
+
+
+                                          29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T   T
+             T   F   T
+             F   T   T
+             F   F   F
+
+
+
+                                       29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P Q
+             T   T   T     T
+             T   F   T     T
+             F   T   T     F
+             F   F   F     F
+
+
+
+                                   29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P Q
+             T   T   T   F T
+             T   F   T     T
+             F   T   T     F
+             F   F   F     F
+
+
+
+                                   29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P Q
+             T   T   T   F T
+             T   F   T   F T
+             F   T   T     F
+             F   F   F     F
+
+
+
+                                   29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P Q
+             T   T   T   F T
+             T   F   T   F T
+             F   T   T   T F
+             F   F   F     F
+
+
+
+                                   29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P Q
+             T   T   T   F T
+             T   F   T   F T
+             F   T   T   T F
+             F   F   F   T F
+
+
+
+                                   29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T   T   F
+             T   F   T   F
+             F   T   T   T
+             F   F   F   T
+
+
+
+                                       29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T   T   F         T
+             T   F   T   F         F
+             F   T   T   T         T
+             F   F   F   T         F
+
+
+
+                                       29
+Entailment
+
+
+
+                            ?
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T   T   F         T
+             T   F   T   F         F
+             F   T   T   T         T
+             F   F   F   T         F
+
+
+
+                                       29
+Entailment
+
+
+
+                           X
+                  P ∨ Q, ¬P |= Q
+
+
+
+             P   Q P ∨ Q ¬ P       Q
+             T   T   T   F         T
+             T   F   T   F         F
+             F   T   T   T         T
+             F   F   F   T         F
+
+
+
+                                       29
+Entailment
+
+                                   ?
+             P ∨ Q , P → R , Q → R |= R
+
+
+
+
+                                          30
+Entailment
+
+                                   ?
+             P ∨ Q , P → R , Q → R |= R
+
+
+        P Q R P ∨ Q P → R Q → R           R
+
+
+
+
+                                              30
+Entailment
+
+                                   ?
+             P ∨ Q , P → R , Q → R |= R
+
+
+        P Q R P ∨ Q P → R Q → R           R
+        T
+        T
+        T
+        T
+
+
+
+
+                                              30
+Entailment
+
+                                   ?
+             P ∨ Q , P → R , Q → R |= R
+
+
+        P Q R P ∨ Q P → R Q → R           R
+        T
+        T
+        T
+        T
+        F
+        F
+        F
+        F
+                                              30
+Entailment
+
+                                   ?
+             P ∨ Q , P → R , Q → R |= R
+
+
+        P Q R P ∨ Q P → R Q → R           R
+        T T
+        T T
+        T
+        T
+        F
+        F
+        F
+        F
+                                              30
+Entailment
+
+                                     ?
+               P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q R P ∨ Q P → R Q → R          R
+        T    T
+        T    T
+        T    F
+        T    F
+        F
+        F
+        F
+        F
+                                                30
+Entailment
+
+                                     ?
+               P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q R P ∨ Q P → R Q → R          R
+        T    T
+        T    T
+        T    F
+        T    F
+        F    T
+        F    T
+        F
+        F
+                                                30
+Entailment
+
+                                     ?
+               P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q R P ∨ Q P → R Q → R          R
+        T    T
+        T    T
+        T    F
+        T    F
+        F    T
+        F    T
+        F    F
+        F    F
+                                                30
+Entailment
+
+                                     ?
+               P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q R P ∨ Q P → R Q → R          R
+        T    T T
+        T    T
+        T    F
+        T    F
+        F    T
+        F    T
+        F    F
+        F    F
+                                                30
+Entailment
+
+                                     ?
+               P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q R P ∨ Q P → R Q → R          R
+        T    T T
+        T    T F
+        T    F
+        T    F
+        F    T
+        F    T
+        F    F
+        F    F
+                                                30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F
+        F    T
+        F    T
+        F    F
+        F    F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F   F
+        F    T
+        F    T
+        F    F
+        F    F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F   F
+        F    T   T
+        F    T
+        F    F
+        F    F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F   F
+        F    T   T
+        F    T   F
+        F    F
+        F    F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F   F
+        F    T   T
+        F    T   F
+        F    F   T
+        F    F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T
+        T    T   F
+        T    F   T
+        T    F   F
+        F    T   T
+        F    T   F
+        F    F   T
+        F    F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P ∨ Q P → R Q → R        R
+        T    T   T   T
+        T    T   F   T
+        T    F   T   T
+        T    F   F   T
+        F    T   T   F
+        F    T   F   F
+        F    F   T   F
+        F    F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P ∨ Q P → R Q → R        R
+        T    T   T   T   T
+        T    T   F   T   T
+        T    F   T   T   F
+        T    F   F   T   F
+        F    T   T   F   T
+        F    T   F   F   T
+        F    F   T   F   F
+        F    F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P ∨ Q P → R Q → R        R
+        T    T   T   T T T
+        T    T   F   T   T
+        T    F   T   T   F
+        T    F   F   T   F
+        F    T   T   F   T
+        F    T   F   F   T
+        F    F   T   F   F
+        F    F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P ∨ Q P → R Q → R        R
+        T    T   T   T T T
+        T    T   F   T T T
+        T    F   T   T   F
+        T    F   F   T   F
+        F    T   T   F   T
+        F    T   F   F   T
+        F    F   T   F   F
+        F    F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T       F
+        F    T   T   F       T
+        F    T   F   F       T
+        F    F   T   F       F
+        F    F   F   F       F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T   T   F
+        F    T   T   F       T
+        F    T   F   F       T
+        F    F   T   F       F
+        F    F   F   F       F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T   T   F
+        F    T   T   F   T   T
+        F    T   F   F       T
+        F    F   T   F       F
+        F    F   F   F       F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T   T   F
+        F    T   T   F   T   T
+        F    T   F   F   T   T
+        F    F   T   F       F
+        F    F   F   F       F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T   T   F
+        F    T   T   F   T   T
+        F    T   F   F   T   T
+        F    F   T   F   F   F
+        F    F   F   F       F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R   P   ∨   Q P → R Q → R    R
+        T    T   T   T   T   T
+        T    T   F   T   T   T
+        T    F   T   T   T   F
+        T    F   F   T   T   F
+        F    T   T   F   T   T
+        F    T   F   F   T   T
+        F    F   T   F   F   F
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T
+        T    T   F   T
+        T    F   T   T
+        T    F   F   T
+        F    T   T   T
+        F    T   F   T
+        F    F   T   F
+        F    F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T
+        T    T   F   T   T
+        T    F   T   T   T
+        T    F   F   T   T
+        F    T   T   T   F
+        F    T   F   T   F
+        F    F   T   F   F
+        F    F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T   T
+        T    T   F   T   T   F
+        T    F   T   T   T   T
+        T    F   F   T   T   F
+        F    T   T   T   F   T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T   F
+        T    F   T   T   T   T
+        T    F   F   T   T   F
+        F    T   T   T   F   T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T   T
+        T    F   F   T   T   F
+        F    T   T   T   F   T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T   F
+        F    T   T   T   F   T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T F F
+        F    T   T   T   F   T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T F F
+        F    T   T   T   F T T
+        F    T   F   T   F   F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T F F
+        F    T   T   T   F T T
+        F    T   F   T   F T F
+        F    F   T   F   F   T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T F F
+        F    T   T   T   F T T
+        F    T   F   T   F T F
+        F    F   T   F   F T T
+        F    F   F   F   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T   T T T
+        T    T   F   T   T F F
+        T    F   T   T   T T T
+        T    F   F   T   T F F
+        F    T   T   T   F T T
+        F    T   F   T   F T F
+        F    F   T   F   F T T
+        F    F   F   F   F T F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T
+        T    T   F   T     F
+        T    F   T   T     T
+        T    F   F   T     F
+        F    T   T   T     T
+        F    T   F   T     T
+        F    F   T   F     T
+        F    F   F   F     T
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T
+        T    T   F   T     F   T
+        T    F   T   T     T   F
+        T    F   F   T     F   F
+        F    T   T   T     T   T
+        F    T   F   T     T   T
+        F    F   T   F     T   F
+        F    F   F   F     T   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T   T
+        T    T   F   T     F   T   F
+        T    F   T   T     T   F   T
+        T    F   F   T     F   F   F
+        F    T   T   T     T   T   T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T   F
+        T    F   T   T     T   F   T
+        T    F   F   T     F   F   F
+        F    T   T   T     T   T   T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F   T
+        T    F   F   T     F   F   F
+        F    T   T   T     T   T   T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F   F
+        F    T   T   T     T   T   T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F T F
+        F    T   T   T     T   T   T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F T F
+        F    T   T   T     T   T T T
+        F    T   F   T     T   T   F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F T F
+        F    T   T   T     T   T T T
+        F    T   F   T     T   T F F
+        F    F   T   F     T   F   T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F T F
+        F    T   T   T     T   T T T
+        F    T   F   T     T   T F F
+        F    F   T   F     T   F T T
+        F    F   F   F     T   F   F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T   T T T
+        T    T   F   T     F   T F F
+        T    F   T   T     T   F T T
+        T    F   F   T     F   F T F
+        F    T   T   T     T   T T T
+        F    T   F   T     T   T F F
+        F    F   T   F     T   F T T
+        F    F   F   F     T   F T F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T     T
+        T    T   F   T     F     F
+        T    F   T   T     T     T
+        T    F   F   T     F     T
+        F    T   T   T     T     T
+        F    T   F   T     T     F
+        F    F   T   F     T     T
+        F    F   F   F     T     T
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T     T
+        T    T   F   T     F     F
+        T    F   T   T     T     T
+        T    F   F   T     F     T
+        F    T   T   T     T     T
+        F    T   F   T     T     F
+        F    F   T   F     T     T
+        F    F   F   F     T     T
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T     T            T
+        T    T   F   T     F     F            F
+        T    F   T   T     T     T            T
+        T    F   F   T     F     T            F
+        F    T   T   T     T     T            T
+        F    T   F   T     T     F            F
+        F    F   T   F     T     T            T
+        F    F   F   F     T     T            F
+                                                  30
+Entailment
+
+                                       ?
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T     T            T
+        T    T   F   T     F     F            F
+        T    F   T   T     T     T            T
+        T    F   F   T     F     T            F
+        F    T   T   T     T     T            T
+        F    T   F   T     T     F            F
+        F    F   T   F     T     T            T
+        F    F   F   F     T     T            F
+                                                  30
+Entailment
+
+                                       X
+                 P ∨ Q , P → R , Q → R |= R
+
+
+        P    Q   R P ∨ Q P → R Q → R          R
+        T    T   T   T     T     T            T
+        T    T   F   T     F     F            F
+        T    F   T   T     T     T            T
+        T    F   F   T     F     T            F
+        F    T   T   T     T     T            T
+        F    T   F   T     T     F            F
+        F    F   T   F     T     T            T
+        F    F   F   F     T     T            F
+                                                  30
+Entailment
+
+
+
+                       ?
+             B → A, ¬B |= ¬A
+
+
+
+
+                               31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T
+             T   F
+             F   T
+             F   F
+
+
+
+                                          31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T
+             T   F   F
+             F   T   T
+             F   F   F
+
+
+
+                                             31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T   T
+             T   F   F   T
+             F   T   T   F
+             F   F   F   F
+
+
+
+                                             31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T T T
+             T   F   F   T
+             F   T   T   F
+             F   F   F   F
+
+
+
+                                             31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T T T
+             T   F   F T T
+             F   T   T   F
+             F   F   F   F
+
+
+
+                                             31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T T T
+             T   F   F T T
+             F   T   T F F
+             F   F   F   F
+
+
+
+                                             31
+Entailment
+
+
+
+                               ?
+                     B → A, ¬B |= ¬A
+
+
+
+             A   B   B → A ¬ B         ¬ A
+             T   T   T T T
+             T   F   F T T
+             F   T   T F F
+             F   F   F T F
+
+
+
+                                             31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T
+             T   F   T
+             F   T   F
+             F   F   T
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B ¬ A
+             T   T   T     T
+             T   F   T     F
+             F   T   F     T
+             F   F   T     F
+
+
+
+                                    31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B ¬ A
+             T   T   T   F T
+             T   F   T     F
+             F   T   F     T
+             F   F   T     F
+
+
+
+                                    31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B ¬ A
+             T   T   T   F T
+             T   F   T   T F
+             F   T   F     T
+             F   F   T     F
+
+
+
+                                    31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B ¬ A
+             T   T   T   F T
+             T   F   T   T F
+             F   T   F   F T
+             F   F   T     F
+
+
+
+                                    31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B ¬ A
+             T   T   T   F T
+             T   F   T   T F
+             F   T   F   F T
+             F   F   T   T F
+
+
+
+                                    31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F
+             T   F   T   T
+             F   T   F   F
+             F   F   T   T
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F            T
+             T   F   T   T            T
+             F   T   F   F            F
+             F   F   T   T            F
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F          F T
+             T   F   T   T            T
+             F   T   F   F            F
+             F   F   T   T            F
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F          F T
+             T   F   T   T          F T
+             F   T   F   F            F
+             F   F   T   T            F
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬   A
+             T   T   T   F          F   T
+             T   F   T   T          F   T
+             F   T   F   F          T   F
+             F   F   T   T              F
+
+
+
+                                            31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬   A
+             T   T   T   F          F   T
+             T   F   T   T          F   T
+             F   T   F   F          T   F
+             F   F   T   T          T   F
+
+
+
+                                            31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F          F
+             T   F   T   T          F
+             F   T   F   F          T
+             F   F   T   T          T
+
+
+
+                                          31
+Entailment
+
+
+
+                            ?
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F          F
+             T   F   T   T          F
+             F   T   F   F          T
+             F   F   T   T          T
+
+
+
+                                          31
+Entailment
+
+
+
+                            ×
+                  B → A, ¬B |= ¬A
+
+
+
+             A   B B → A ¬ B        ¬ A
+             T   T   T   F          F
+             T   F   T   T          F
+             F   T   F   F          T
+             F   F   T   T          T
+
+
+
+                                          31
+Entailment and Validity
+
+
+
+
+    ◃ A := It is pouring
+
+
+
+
+                           32
+Entailment and Validity
+
+
+
+
+    ◃ A := It is pouring
+    ◃ B := It is raining
+
+
+
+
+                           32
+Entailment and Validity
+
+
+
+
+    ◃ A := It is pouring
+    ◃ B := It is raining
+
+
+                    B→A
+                    ¬B
+                 ∴ ¬A
+
+
+
+
+                           32
+Entailment and Validity
+
+
+
+
+    ◃ A := It is pouring
+    ◃ B := It is raining
+
+
+                    If it’s raining, then it’s pouring
+                    It’s not raining
+                 ∴ It’s not pouring
+
+
+
+
+                                                         32
+Entailment and Validity
+
+
+
+
+    • If A1, A2, . . . , AN entail C, then the argument
+      A1, A2, . . . , AN ∴ C is valid.
+
+
+
+
+                                                          33
+Entailment and Validity
+
+
+
+
+    • If A1, A2, . . . , AN entail C, then the argument
+      A1, A2, . . . , AN ∴ C is valid.
+    ◃ But just because A1, A2, . . . , AN don’t entail C, this doesn’t
+      mean that A1, A2, . . . , AN ∴ C is invalid.
+
+
+
+
+                                                                         33
+Entailment and Validity
+
+
+
+
+    • If A1, A2, . . . , AN entail C, then the argument
+      A1, A2, . . . , AN ∴ C is valid.
+    ◃ But just because A1, A2, . . . , AN don’t entail C, this doesn’t
+      mean that A1, A2, . . . , AN ∴ C is invalid.
+    ◃ Let S := Sally is taller than John, and J := John is taller
+      than Sally.
+
+
+
+
+                                                                         33
+Entailment and Validity
+
+
+
+
+    • If A1, A2, . . . , AN entail C, then the argument
+      A1, A2, . . . , AN ∴ C is valid.
+    ◃ But just because A1, A2, . . . , AN don’t entail C, this doesn’t
+      mean that A1, A2, . . . , AN ∴ C is invalid.
+    ◃ Let S := Sally is taller than John, and J := John is taller
+      than Sally.
+    ◃ S doesn’t entail ¬J. But S ∴ ¬J is a valid argument.
+
+
+
+                                                                         33
+Entailment and Validity
+
+
+
+
+    • All possibilities are represented in some valuation.
+
+
+
+
+                                                             34
+Entailment and Validity
+
+
+
+
+    • All possibilities are represented in some valuation.
+    • But not all valuations correspond to some possibility.
+
+
+
+
+                                                               34
+Entailment and Validity
+
+
+
+
+    • All possibilities are represented in some valuation.
+    • But not all valuations correspond to some possibility.
+    ◃ Consider the valuation which makes S true and J true.
+
+
+
+
+                                                               34
+Entailment and Validity
+
+
+
+
+                          35
+Entailment and Validity
+
+
+
+
+    • If we know something about every valuation, then we know
+      something about every possibility.
+
+
+
+
+                                                                 36
+Entailment and Validity
+
+
+
+
+    • If we know something about every valuation, then we know
+      something about every possibility.
+    • But, just because we know something about some
+      valuation, that doesn’t tell us anything about any possibility.
+
+
+
+
+                                                                        36
+Entailment and Validity
+
+
+
+
+    ◃ Entailment ⇒ Valid Argument
+
+
+
+
+                                    37
+Entailment and Validity
+
+
+
+
+    ◃ Entailment ⇒ Valid Argument
+    ◃ Not an Entailment ; Not a Valid Argument
+
+
+
+
+                                                 37
+Special Cases of Entailment
+
+
+
+
+                       P , ¬P |= Q
+
+
+
+
+                                     38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q P ¬ P       Q
+                    T   T
+                    T   F
+                    F   T
+                    F   F
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P ¬ P     Q
+                    T   T   T
+                    T   F   T
+                    F   T   F
+                    F   F   F
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P ¬ P Q
+                    T   T   T   T
+                    T   F   T   T
+                    F   T   F   F
+                    F   F   F   F
+
+
+
+                                      38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P ¬ P Q
+                    T   T   T F T
+                    T   F   T   T
+                    F   T   F   F
+                    F   F   F   F
+
+
+
+                                      38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P ¬ P Q
+                    T   T   T F T
+                    T   F   T F T
+                    F   T   F   F
+                    F   F   F   F
+
+
+
+                                      38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P   ¬   P Q
+                    T   T   T   F   T
+                    T   F   T   F   T
+                    F   T   F   T   F
+                    F   F   F       F
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P   ¬   P Q
+                    T   T   T   F   T
+                    T   F   T   F   T
+                    F   T   F   T   F
+                    F   F   F   T   F
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P   ¬ P   Q
+                    T   T   T   F
+                    T   F   T   F
+                    F   T   F   T
+                    F   F   F   T
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                        P , ¬P |= Q
+
+
+                    P   Q   P   ¬ P   Q
+                    T   T   T   F     T
+                    T   F   T   F     F
+                    F   T   F   T     T
+                    F   F   F   T     F
+
+
+
+                                          38
+Special Cases of Entailment
+
+
+
+
+                      Q |= P ∨ ¬P
+
+
+
+
+                                    39
+Special Cases of Entailment
+
+
+
+
+                       Q |= P ∨ ¬P
+
+
+                  P   Q Q     P ∨ ¬ P
+                  T   T
+                  T   F
+                  F   T
+                  F   F
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T
+                  T   F    F
+                  F   T    T
+                  F   F    F
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T         T
+                  T   F    F         T
+                  F   T    T         F
+                  F   F    F         F
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T       F T
+                  T   F    F         T
+                  F   T    T         F
+                  F   F    F         F
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T       F T
+                  T   F    F       F T
+                  F   T    T         F
+                  F   F    F         F
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬    P
+                  T   T    T       F    T
+                  T   F    F       F    T
+                  F   T    T       T    F
+                  F   F    F            F
+
+
+
+                                            39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬    P
+                  T   T    T       F    T
+                  T   F    F       F    T
+                  F   T    T       T    F
+                  F   F    F       T    F
+
+
+
+                                            39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T       F
+                  T   F    F       F
+                  F   T    T       T
+                  F   F    F       T
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q P ∨ ¬ P
+                  T   T    T T   F
+                  T   F    F T   F
+                  F   T    T F   T
+                  F   F    F F   T
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q P ∨ ¬ P
+                  T   T    T T T F
+                  T   F    F T   F
+                  F   T    T F   T
+                  F   F    F F   T
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q P ∨ ¬ P
+                  T   T    T T T F
+                  T   F    F T T F
+                  F   T    T F   T
+                  F   F    F F   T
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q P ∨ ¬ P
+                  T   T    T T T F
+                  T   F    F T T F
+                  F   T    T F T T
+                  F   F    F F   T
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q P ∨ ¬ P
+                  T   T    T T T F
+                  T   F    F T T F
+                  F   T    T F T T
+                  F   F    F F T T
+
+
+
+                                        39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T     T
+                  T   F    F     T
+                  F   T    T     T
+                  F   F    F     T
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T     T
+                  T   F    F     T
+                  F   T    T     T
+                  F   F    F     T
+
+
+
+                                         39
+Special Cases of Entailment
+
+
+
+
+                          Q |= P ∨ ¬P
+
+
+                  P   Q    Q   P ∨ ¬ P
+                  T   T    T     T
+                  T   F    F     T
+                  F   T    T     T
+                  F   F    F     T
+
+
+
+                                         39
+Outline
+
+
+
+  Semantics for SL
+
+
+  Semantic Notions
+     Entailment
+     Satisfiability
+     Tautologies and Contradictions
+
+
+
+
+                                      40
+Joint Possibility and Satisfiability
+
+
+
+
+   Joint Possibility
+   A1, A2, . . . , AN are jointly possible if and only if there is some
+   possibility in which A1, A2, . . . , AN are all true.
+
+
+
+
+                                                                          41
+Joint Possibility and Satisfiability
+
+
+
+
+   Joint Possibility
+   A1, A2, . . . , AN are jointly possible if and only if there is some
+   possibility in which A1, A2, . . . , AN are all true.
+   Satisfiability
+   A1, A2, . . . , AN are satisfiable if and only if there is some
+   valuation on which A1, A2, . . . , AN are all true.
+
+
+
+
+                                                                          41
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T
+                 T   F
+                 F   T
+                 F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T
+                 T   F   T
+                 F   T   F
+                 F   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T     T
+                 T   F   T     F
+                 F   T   F     T
+                 F   F   F     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T   F T
+                 T   F   T     F
+                 F   T   F     T
+                 F   F   F     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T   F T
+                 T   F   T   T F
+                 F   T   F     T
+                 F   F   F     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T   F T
+                 T   F   T   T F
+                 F   T   F   F T
+                 F   F   F     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T   F T
+                 T   F   T   T F
+                 F   T   F   F T
+                 F   F   F   T F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T   F
+                 T   F   T   T
+                 F   T   F   F
+                 F   F   F   T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T F F
+                 T   F   T   T
+                 F   T   F   F
+                 F   F   F   T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T F F
+                 T   F   T T T
+                 F   T   F   F
+                 F   F   F   T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T F F
+                 T   F   T T T
+                 F   T   F T F
+                 F   F   F   T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q   P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   T F F
+                 T   F   T T T
+                 F   T   F T F
+                 F   F   F F T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F
+                 T   F   T
+                 F   T   T
+                 F   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F       T
+                 T   F   T       T
+                 F   T   T       F
+                 F   F   F       F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F T
+                 T   F   T       T
+                 F   T   T       F
+                 F   F   F       F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F T
+                 T   F   T     F T
+                 F   T   T       F
+                 F   F   F       F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F T
+                 T   F   T     F T
+                 F   T   T     T F
+                 F   F   F       F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F T
+                 T   F   T     F T
+                 F   T   T     T F
+                 F   F   F     T F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F
+                 T   F   T     F
+                 F   T   T     T
+                 F   F   F     T
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T
+                 T   F   T     F   F
+                 F   T   T     T   T
+                 F   F   F     T   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T   T
+                 T   F   T     F   F   T
+                 F   T   T     T   T   F
+                 F   F   F     T   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T T T
+                 T   F   T     F   F   T
+                 F   T   T     T   T   F
+                 F   F   F     T   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T T T
+                 T   F   T     F   F T T
+                 F   T   T     T   T   F
+                 F   F   F     T   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T T T
+                 T   F   T     F   F T T
+                 F   T   T     T   T T F
+                 F   F   F     T   F   F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F   T T T
+                 T   F   T     F   F T T
+                 F   T   T     T   T T F
+                 F   F   F     T   F F F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F     T
+                 T   F   T     F     T
+                 F   T   T     T     T
+                 F   F   F     T     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable ?
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F     T
+                 T   F   T     F     T
+                 F   T   T     T     T
+                 F   F   F     T     F
+
+
+
+                                                       42
+Satisfiability
+
+
+
+             Are P ↔ ¬Q, ¬P, and Q ∨ P satisfiable X
+
+
+
+                 P   Q P ↔ ¬ Q ¬ P Q ∨ P
+                 T   T   F     F     T
+                 T   F   T     F     T
+                 F   T   T     T     T
+                 F   F   F     T     F
+
+
+
+                                                       42
+Joint Impossibility and Unsatisfiability
+
+
+
+
+  Joint Impossibility
+  A1, A2, . . . , AN are jointly impossible if and only if there is no
+  possibility in which A1, A2, . . . , AN are all true.
+
+
+
+
+                                                                         43
+Joint Impossibility and Unsatisfiability
+
+
+
+
+  Joint Impossibility
+  A1, A2, . . . , AN are jointly impossible if and only if there is no
+  possibility in which A1, A2, . . . , AN are all true.
+  Satisfiability
+  A1, A2, . . . , AN are unsatisfiable if and only if there is no
+  valuation on which A1, A2, . . . , AN are all true.
+
+
+
+
+                                                                         43
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T
+              T    F
+              F    T
+              F    F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T   T
+              T    F   T
+              F    T    F
+              F    F    F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T   T    T
+              T    F   T    F
+              F    T    F   T
+              F    F    F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T   T T T
+              T    F   T    F
+              F    T    F   T
+              F    F    F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T   T T T
+              T    F   T T F
+              F    T    F   T
+              F    F    F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P   ∨ Q) P → Q P
+              T    T   T    T T
+              T    F   T    T F
+              F    T    F   T T
+              F    F    F     F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P   ∨ Q) P → Q P
+              T    T   T    T T
+              T    F   T    T F
+              F    T    F   T T
+              F    F    F   F F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T      T
+              T    F      T
+              F    T      T
+              F    F      F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T F    T
+              T    F      T
+              F    T      T
+              F    F      F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q ¬ (P ∨ Q) P → Q P
+              T    T F    T
+              T    F F    T
+              F    T      T
+              F    F      F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F    T
+              T    F   F    T
+              F    T   F    T
+              F    F        F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F    T
+              T    F   F    T
+              F    T   F    T
+              F    F   T    F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F
+              T    F   F
+              F    T   F
+              F    F   T
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T
+              T    F   F         T
+              F    T   F         F
+              F    F   T         F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T   T
+              T    F   F         T   F
+              F    T   F         F   T
+              F    F   T         F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T T T
+              T    F   F         T   F
+              F    T   F         F   T
+              F    F   T         F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T T T
+              T    F   F         T F F
+              F    T   F         F   T
+              F    F   T         F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T T T
+              T    F   F         T F F
+              F    T   F         F T T
+              F    F   T         F   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F         T T T
+              T    F   F         T F F
+              F    T   F         F T T
+              F    F   T         F T F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F           T
+              T    F   F           F
+              F    T   F           T
+              F    F   T           T
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F           T   T
+              T    F   F           F   T
+              F    T   F           T   F
+              F    F   T           T   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ?
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F           T   T
+              T    F   F           F   T
+              F    T   F           T   F
+              F    F   T           T   F
+
+
+
+                                                       44
+Unsatisfiability
+
+
+
+            Are ¬(P ∨ Q), P → Q, and P satisfiable ×
+
+
+
+              P    Q   ¬ (P ∨ Q) P → Q P
+              T    T   F           T   T
+              T    F   F           F   T
+              F    T   F           T   F
+              F    F   T           T   F
+
+
+
+                                                       44
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If a collection of sentences of SL are unsatisfiable, then they
+       are jointly impossible.
+
+
+
+
+                                                                         45
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If a collection of sentences of SL are unsatisfiable, then they
+       are jointly impossible.
+     ◃ But just because a collection of sentences of Sl are satisfiable,
+       this doesn’t mean that they are jointly possible.
+
+
+
+
+                                                                           45
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If a collection of sentences of SL are unsatisfiable, then they
+       are jointly impossible.
+     ◃ But just because a collection of sentences of Sl are satisfiable,
+       this doesn’t mean that they are jointly possible.
+     ◃ Consider: S := Sally is taller than John, and J := John is
+       taller than Sally.
+
+
+
+
+                                                                           45
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If a collection of sentences of SL are unsatisfiable, then they
+       are jointly impossible.
+     ◃ But just because a collection of sentences of Sl are satisfiable,
+       this doesn’t mean that they are jointly possible.
+     ◃ Consider: S := Sally is taller than John, and J := John is
+       taller than Sally.
+     ◃ S and J are satisfiable, but not jointly possible.
+
+
+
+                                                                           45
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • All possibilities are represented in some valuation.
+
+
+
+
+                                                              46
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • All possibilities are represented in some valuation.
+     • But not all valuations correspond to some possibility.
+
+
+
+
+                                                                46
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • All possibilities are represented in some valuation.
+     • But not all valuations correspond to some possibility.
+     ◃ Consider the valuation which makes both S true and J true.
+
+
+
+
+                                                                    46
+Unsatisfiability and Joint Impossibility
+
+
+
+
+                                           47
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If we know something about every valuation, then we know
+       something about every possibility.
+
+
+
+
+                                                                  48
+Unsatisfiability and Joint Impossibility
+
+
+
+
+     • If we know something about every valuation, then we know
+       something about every possibility.
+     • But, just because we know something about some
+       valuation, that doesn’t tell us anything about any possibility.
+
+
+
+
+                                                                         48
+Entailment and Validity
+
+
+
+
+    ◃ Unsatisfiable ⇒ Jointly Impossible
+
+
+
+
+                                           49
+Entailment and Validity
+
+
+
+
+    ◃ Unsatisfiable ⇒ Jointly Impossible
+    ◃ Satisfiable ; Jointly Possible
+
+
+
+
+                                           49
+Outline
+
+
+
+  Semantics for SL
+
+
+  Semantic Notions
+     Entailment
+     Satisfiability
+     Tautologies and Contradictions
+
+
+
+
+                                      50
+Necessary Truth and Tautology
+
+
+
+
+  Necessary Truth
+  A sentence A is a necessary truth if and only if it is true in every
+  possibility.
+
+
+
+
+                                                                         51
+Necessary Truth and Tautology
+
+
+
+
+  Necessary Truth
+  A sentence A is a necessary truth if and only if it is true in every
+  possibility.
+  Tautology
+  A sentence A is a tautology if and only if it is true on every
+  valuation.
+
+
+
+
+                                                                         51
+Necessary Falsehood and Contradiction
+
+
+
+
+  Necessary Falsehood
+  A sentence A is a necessary falsehood if and only if it is false in
+  every possibility.
+
+
+
+
+                                                                        52
+Necessary Falsehood and Contradiction
+
+
+
+
+  Necessary Falsehood
+  A sentence A is a necessary falsehood if and only if it is false in
+  every possibility.
+  Contradiction
+  A sentence A is a contradiction if and only if it is false on every
+  valuation.
+
+
+
+
+                                                                        52
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T
+                     F
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T     T
+                     F      F
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T     T    T
+                     F      F   F
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T     T T T
+                     F      F   F
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T     T T T
+                     F      F T F
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T        T
+                     F        T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T T      T
+                     F F      T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T T T    T
+                     F F      T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T T T    T
+                     F F T    T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T   T
+                     F   T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+     Is P → (P → P) a tautology, a contradiction, or neither?
+
+
+
+                     P P → (P → P)
+                     T   T
+                     F   T
+
+
+
+
+                                                                53
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T
+                       F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T       T
+                       F       F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T     F T
+                       F       F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T     F T
+                       F     T F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T     F
+                       F     T
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T T   F
+                       F F   T
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T T F F
+                       F F   T
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T T F F
+                       F F F T
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T   F
+                       F   F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+
+       Is P ↔ ¬P a tautology, a contradiction, or neither?
+
+
+
+                       P P ↔ ¬ P
+                       T   F
+                       F   F
+
+
+
+
+                                                             54
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T
+              T   F
+              F   T
+              F   F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T
+              T   F T
+              F   T F
+              F   F F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T    T
+              T   F T    F
+              F   T F    T
+              F   F F    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T T T
+              T   F T    F
+              F   T F    T
+              F   F F    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T T T
+              T   F T F F
+              F   T F    T
+              F   F F    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T T T
+              T   F T F F
+              F   T F F T
+              F   F F    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T T T T
+              T   F T F F
+              F   T F F T
+              F   F F F F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T
+              T   F    F
+              F   T    F
+              F   F    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T        T
+              T   F    F        T
+              F   T    F         F
+              F   F    F         F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T        T    T
+              T   F    F        T    F
+              F   T    F         F   T
+              F   F    F         F   F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T        T T T
+              T   F    F        T    F
+              F   T    F         F   T
+              F   F    F         F   F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T        T T T
+              T   F    F        T T F
+              F   T    F         F   T
+              F   F    F         F   F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P             ∨ Q)
+              T   T    T        T              T T
+              T   F    F        T              T F
+              F   T    F         F             T T
+              F   F    F         F               F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P             ∨ Q)
+              T   T    T        T              T T
+              T   F    F        T              T F
+              F   T    F         F             T T
+              F   F    F         F             F F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T           T
+              T   F    F           T
+              F   T    F           T
+              F   F    F           F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T      F    T
+              T   F    F           T
+              F   T    F           T
+              F   F    F           F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T      F    T
+              T   F    F      F    T
+              F   T    F           T
+              F   F    F           F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T      F    T
+              T   F    F      F    T
+              F   T    F      F    T
+              F   F    F           F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T      F    T
+              T   F    F      F    T
+              F   T    F      F    T
+              F   F    F      T    F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T      F
+              T   F    F      F
+              F   T    F      F
+              F   F    F      T
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T    F F
+              T   F    F      F
+              F   T    F      F
+              F   F    F      T
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T    F F
+              T   F    F    T F
+              F   T    F      F
+              F   F    F      T
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T    F F
+              T   F    F    T F
+              F   T    F    T F
+              F   F    F      T
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T    T    F F
+              T   F    F    T F
+              F   T    F    T F
+              F   F    F    F T
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T         F
+              T   F         T
+              F   T         T
+              F   F         F
+
+
+
+                                                                     55
+Tautologies and Contradictions
+
+
+
+  Is (P ∧ Q) ↔ ¬(P ∨ Q) a tautology, a contradiction, or neither ?
+
+
+
+              P   Q (P ∧ Q) ↔ ¬ (P ∨ Q)
+              T   T         F
+              T   F         T
+              F   T         T
+              F   F         F
+
+
+
+                                                                     55
+Necessary Truths and Tautologies
+
+
+
+
+    • If a sentence is a tautology, then it is a necessary truth.
+
+
+
+
+                                                                    56
+Necessary Truths and Tautologies
+
+
+
+
+    • If a sentence is a tautology, then it is a necessary truth.
+    ◃ But just because a sentence is not a tautology, this doesn’t
+      mean that it isn’t a necessary truth.
+
+
+
+
+                                                                     56
+Necessary Truths and Tautologies
+
+
+
+
+    • If a sentence is a tautology, then it is a necessary truth.
+    ◃ But just because a sentence is not a tautology, this doesn’t
+      mean that it isn’t a necessary truth.
+    ◃ Consider: T := There’s no one who is taller than
+      themselves.
+
+
+
+
+                                                                     56
+Necessary Truths and Tautologies
+
+
+
+
+    • If a sentence is a tautology, then it is a necessary truth.
+    ◃ But just because a sentence is not a tautology, this doesn’t
+      mean that it isn’t a necessary truth.
+    ◃ Consider: T := There’s no one who is taller than
+      themselves.
+    ◃ T is a not a tautology, but is a necessary truth.
+
+
+
+
+                                                                     56
+Necessary Truths and Tautologies
+
+
+
+
+    • All possibilities are represented in some valuation.
+
+
+
+
+                                                             57
+Necessary Truths and Tautologies
+
+
+
+
+    • All possibilities are represented in some valuation.
+    • But not all valuations correspond to some possibility.
+
+
+
+
+                                                               57
+Necessary Truths and Tautologies
+
+
+
+
+    • All possibilities are represented in some valuation.
+    • But not all valuations correspond to some possibility.
+    ◃ Consider the valuation which makes T true.
+
+
+
+
+                                                               57
+Necessary Truths and Tautologies
+
+
+
+
+                                   58
+Necessary Truths and Tautologies
+
+
+
+
+    • If we know something about every valuation, then we know
+      something about every possibility.
+
+
+
+
+                                                                 59
+Necessary Truths and Tautologies
+
+
+
+
+    • If we know something about every valuation, then we know
+      something about every possibility.
+    • But, just because we know something about some
+      valuation, that doesn’t tell us anything about any possibility.
+
+
+
+
+                                                                        59
+Necessary Truths and Tautologies
+
+
+
+
+    ◃ Tautology ⇒ Necessary Truth
+
+
+
+
+                                    60
+Necessary Truths and Tautologies
+
+
+
+
+    ◃ Tautology ⇒ Necessary Truth
+    ◃ Not a tautology ; Not a necessary truth
+
+
+
+
+                                                60
+Necessary Falsehoods and Contradictions
+
+
+
+
+    ◃ Contradiction ⇒ Necessary Falsehood
+
+
+
+
+                                            61
+Necessary Falsehoods and Contradictions
+
+
+
+
+    ◃ Contradiction ⇒ Necessary Falsehood
+    ◃ Not a contradiction ; Not a necessary falsehood
+
+
+
+
+                                                        61
+Special Cases of Entailment
+
+
+
+
+                        ?
+                        |= P ∨ ¬P
+
+
+
+
+                                    62
+Special Cases of Entailment
+
+
+
+
+                        ?
+                        |= P ∨ ¬P
+
+
+                     P P ∨ ¬ P
+                     T T T F T
+                     F F T T F
+
+
+
+
+                                    62
+Special Cases of Entailment
+
+
+
+
+                        X
+                        |= P ∨ ¬P
+
+
+                     P P ∨ ¬ P
+                     T T T F T
+                     F F T T F
+
+
+
+
+                                    62
+Special Cases of Entailment
+
+
+
+
+                              ?
+                       P ∧ ¬P |=
+
+
+
+
+                                   63
+Special Cases of Entailment
+
+
+
+
+                              ?
+                       P ∧ ¬P |=
+
+
+                     P P ∧ ¬ P
+                     T T F F T
+                     F F F T F
+
+
+
+
+                                   63
+Special Cases of Entailment
+
+
+
+
+                              X
+                       P ∧ ¬P |=
+
+
+                     P P ∧ ¬ P
+                     T T F F T
+                     F F F T F
+
+
+
+
+                                   63
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+
+
+
+
+                                  64
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+        ◃ A tautology is entailed by anything!
+
+
+
+
+                                                 64
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+        ◃ A tautology is entailed by anything!
+    • A is a contradiction iff A |=
+
+
+
+
+                                                 64
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+        ◃ A tautology is entailed by anything!
+    • A is a contradiction iff A |=
+        ◃ A contradiction entails anything!
+
+
+
+
+                                                 64
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+        ◃ A tautology is entailed by anything!
+    • A is a contradiction iff A |=
+        ◃ A contradiction entails anything!
+        ◃ ex falso quodlibet
+
+
+
+
+                                                 64
+Tautologies and Contradictions
+
+
+
+
+    • A is a tautology iff |= A
+        ◃ A tautology is entailed by anything!
+    • A is a contradiction iff A |=
+        ◃ A contradiction entails anything!
+        ◃ ex falso quodlibet
+        ◃ explosion
+
+
+
+
+                                                 64
+

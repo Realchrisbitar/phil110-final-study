@@ -1,0 +1,270 @@
+phil 110 · Predicate Logic                                   Due Tuesday, November 24, 2026
+
+
+
+Problem Set 5
+
+1 Translation
+Choose the correct answer.
+ Domain         People involved in the campaign
+ Sx             x is a senator.
+ Fx             x is a funder.
+ Rxy            x threaten(s) y.
+ Txy            x trust(s) y.
+ j              J.D.
+ m              Marco
+
+1-1.    Some funders trust J.D., and some don’t.
+        (a) ∃x[Fx ∧ (Txj ∧ ¬Txj)]
+        (b) ∃x(Fx ∧ Txj) ∧ ¬∃y(Fy ∧ Tyj)
+        (c) ∃x(Fx ∧ Txj) ∧ ∃y(Fy ∧ ¬Tyj)
+        (d) ∃x(Fx ∧ Tjx) ∧ ∃y(Fy ∧ ¬Tjy)
+1-2.    J.D. trusts only senators or funders. (There are two correct answers.)
+        (a) ∀x[Tjx → (Sx ∨ Fx)]
+        (b) ∀x[(Sx ∨ Fx) → Tjx]
+        (c) ∀x[Tjx → (Sx ∧ Fx)]
+        (d) ¬∃x[Tjx ∧ ¬(Sx ∨ Fx)]
+1-3.    Which sentence translates this formula?
+        ∀x[(Sx ∧ Rxj) → Tmx]
+        (a) Every senator who threatens J.D. trusts Marco.
+        (b) Marco trusts every senator who threatens J.D.
+        (c) Marco trusts every senator J.D. threatens.
+        (d) Every senator Marco trusts threatens J.D.
+
+1-4.    Every senator who funds the campaign trusts exactly one of J.D. and Marco.
+        (a) ∀x[(Sx ∧ Fx) → (Txj ∨ Txm)]
+        (b) ∀x[(Sx ∧ Fx) → ¬(Txj ∧ Txm)]
+        (c) ∀x[(Sx ∧ Fx) → ((Txj ∨ Txm) ∧ ¬(Txj ∧ Txm))]
+        (d) ∀x[(Sx ∧ Fx) → Txj] ∨ ∀x[(Sx ∧ Fx) → Txm]
+
+
+
+
+                                                   1
+phil 110 · Predicate Logic                                        Due Tuesday, November 24, 2026
+
+
+
+1 Translation (continued)
+
+1-5.    Every funder trusts Marco unless J.D. threatens them.
+        (a) ∀x[(Fx ∧ Rjx) → ¬Txm]
+        (b) ∀x[(Fx ∧ ¬Rxj) → Txm]
+        (c) ∀x[(Fx ∧ ¬Rjx) → Tmx]
+        (d) ∀x[(Fx ∧ ¬Rjx) → Txm]
+
+
+1-6.    If any funders trust J.D., at least one of them also trusts Marco.
+        (a) ∀x[(Fx ∧ Txj) → Txm]
+        (b) ∃x(Fx ∧ Txj) → ∃y[(Fy ∧ Tyj) ∧ Tym]
+        (c) ∃x(Fx ∧ Txj) → ∃y(Fy ∧ Tym)
+        (d) ∃x[(Fx ∧ Txj) ∧ Txm]
+
+
+1-7.    Which sentence translates this formula?
+        ¬∀x[(Fx ∧ Txm) → Txj]
+        (a) No funder who trusts Marco trusts J.D.
+        (b) Some funder trusts J.D. but doesn’t trust Marco.
+        (c) Some funder trusts Marco but doesn’t trust J.D.
+        (d) Some funder whom Marco trusts isn’t trusted by J.D.
+
+
+
+
+                                                  2
+phil 110 · Predicate Logic                                  Due Tuesday, November 24, 2026
+
+
+
+2 Translate into predicate logic
+In Albuquerque, people are dealing with human stuff: power and money.
+Translate each claim independently.
+
+ Domain         People in the story
+ Dx             x is in debt.
+ Oxy            x has offered money to y.
+ Axy            x would accept money from y.
+ Wxy            x would work for y.
+ Rxy            x respects y.
+ h              Walter White
+ e              Elliott Schwartz
+ g              Gus Fring
+ j              Jesse Pinkman
+ m              Mike Ehrmantraut
+
+2-1.    Elliott has offered Walter money, but Walter won’t take it from him.
+
+
+2-2.    Walter would work for Gus, even though he doesn’t respect him.
+
+
+2-3.    There is someone Walter respects whose money he won’t take.
+
+
+2-4.    Gus has offered money only to people who are willing to work for him.
+
+
+2-5.    Jesse would work for anyone who respects him, while Walter would work only for
+        someone who respects him.
+
+
+2-6.    Mike has offered money to both Walter and Jesse. Jesse would take Mike’s money, but
+        Walter wouldn’t.
+
+
+2-7.    Everyone Mike respects has offered money to someone in debt.
+
+
+2-8.    Anyone who has offered money to someone in debt respects someone who has done
+        the same.
+
+
+2-9.    People who respect someone who has offered money to a person in debt would work
+        for people in debt and for people who have offered money to someone in debt only if
+        the prospective employer respects the prospective worker.
+
+
+
+
+                                               3
+phil 110 · Predicate Logic                                   Due Tuesday, November 24, 2026
+
+
+
+2 Translate into predicate logic
+When Eren and Historia are abducted, the Scouts face human opponents and take prisoners
+of their own.
+Translate each claim independently. In the last item, “you” means anyone in the domain.
+
+ Domain         People in the conflict
+ Sx             x is a Scout.
+ Cx             x is a captive.
+ Kxy            x took y captive.
+ Vxy            x spoke up for y.
+ Txy            x trust(s) y.
+ e              Eren
+ h              Historia
+ a              Armin
+ j              Jean
+ m              Mikasa
+
+2-10.   Someone took both Eren and Historia captive.
+
+
+2-11.   Armin spoke up for someone Jean had taken captive.
+
+
+2-12.   Mikasa trusts Eren, and Eren trusts her in return.
+
+
+2-13.   Armin spoke up for a captive he did not trust.
+
+
+2-14.   A Scout spoke up for someone who had once taken that Scout captive.
+
+
+2-15.   Everyone Eren trusts has spoken up for a captive.
+
+
+2-16.   Anyone who has spoken up for a captive trusts someone who has done the same.
+
+
+2-17.   Suppose you trust someone who has spoken up for a captive. Then there is a captive
+        for whom both you and someone who trusts you have spoken up.
+
+
+
+
+                                               4
+phil 110 · Predicate Logic                                   Due Tuesday, November 24, 2026
+
+
+
+3 Working with predicate logic
+Use the hearing key below, except where 3-1 changes the domain.
+
+ Domain         People at a hearing
+ Lx             x is a lawyer.
+ Wx             x is a witness.
+ Qxy            x questioned y.
+ Txy            x trust(s) y.
+ n              Nora
+ b              Blake
+
+3-1.    Translate “Every lawyer trusts at least one lawyer” twice.
+        (a) The domain is lawyers.
+
+
+
+        (b) The domain is people at the hearing.
+
+
+
+
+3-2.    Write a PL formula for each claim. Then use the facts about the hearing to mark each
+        claim true or false.
+
+        Nora and Blake are the only lawyers. Nora questioned Chen and no one else. Blake
+        questioned Diaz and no one else. Chen and Diaz are two different witnesses.
+
+        (i) Each lawyer questioned at least one witness.
+
+
+
+
+        (ii) There is a witness whom every lawyer questioned.
+
+
+
+
+3-3.    The following expression is meant to say “No lawyer questioned Blake.” Correct it by
+        adding one pair of parentheses.
+        ¬∃x Lx ∧ Qxb
+
+
+
+
+                                               5
+phil 110 · Predicate Logic                                        Due Tuesday, November 24, 2026
+
+
+
+3 Working with predicate logic (continued)
+3-4.    Rewrite the formula using y for the variable bound by the inner quantifier. Then
+        choose the English translation of the formula.
+        ∀x[Lx → (Txn ∧ ∃x Qnx)]
+
+
+
+        (a) Every lawyer trusts Nora and was questioned by her.
+        (b) Every lawyer trusts Nora, and Nora questioned every person that lawyer trusts.
+        (c) For each lawyer, that lawyer trusts Nora and Nora questioned someone.
+
+3-5.    Match each sentence to a formula. One formula goes unused.
+
+        (i) Nora is a witness.
+        (ii) Nora trusts a witness.
+        (iii) As a rule, a witness trusts any lawyer who questioned them.
+        A. ∃x(Wx ∧ Tnx)
+        B. ∀x[Wx → ∀y((Ly ∧ Qyx) → Txy)]
+        C. Wn
+        D. ∀x[Wx → ∀y((Ly ∧ Qyx) → Tyx)]
+
+3-6.    Modify the open sentence below to express each claim.
+        Hint: An open sentence contains at least one free variable occurrence.
+        ∃y(Wy ∧ Txy)
+        (i) Nora trusts a witness.
+
+
+
+        (ii) Every lawyer trusts a witness.
+
+
+
+        (iii) A witness trusts Nora.
+
+
+
+
+                                                   6
+

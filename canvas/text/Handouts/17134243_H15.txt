@@ -1,0 +1,35 @@
+Natural Deduction for SL 4: Derived Rules · phil 110 · 10/2/2026
+
+
+
+
+                      Reiteration (R)                        Modus Tollens (MT)
+                  A                                           A→ B
+           ◃      A                                           ¬B
+                                                      ◃       ¬A
+
+
+
+               Disjunctive Syllogism (DS)             Law of Excluded Middle (LEM )
+                  A∨ B                                             A
+                  ¬A                                              ..
+                                                                   .
+           ◃      B                                               B
+                                                                  ¬A
+                  A∨ B                                            ..
+                                                                   .
+                  ¬B                                              B
+           ◃      A                                   ◃       B
+
+
+
+                                                           DeMorgan’s Rules (DeM)
+          Double Negation Elimination (DNE)
+                  ¬¬A                                     ¬( A ∧ B)    ▹◃   ¬A ∨ ¬B
+           ◃      A                                       ¬( A ∨ B)    ▹◃   ¬A ∧ ¬B
+
+
+
+
+                                              63
+

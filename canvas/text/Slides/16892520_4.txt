@@ -1,0 +1,1550 @@
+The Validity of Arguments and the Validity
+of Argument Forms
+
+
+phil 110
+September 3rd, 2026
+
+
+
+
+                                             1
+Outline
+
+
+
+
+  Argument Forms
+
+
+  Validity of Argument Forms
+
+
+  Validity of Arguments and Validity of Argument Forms
+
+
+
+
+                                                         2
+Validity and Invalidity
+
+
+
+
+   An argument is valid iff it is impossible for its premises to all be
+   true while its conclusion is false
+
+
+
+   An argument is invalid iff it is possible for its premises to all be
+   true while its conclusion is false
+
+
+
+
+                                                                          3
+Proving Invalidity
+
+
+
+
+     • To prove that an argument is invalid, it is enough to
+       describe a possibility in which the premises are all true and
+       in which the conclusion is false.
+
+
+
+
+                                                                       4
+Proving Validity?
+
+
+
+
+    • To prove that an argument is invalid, it is enough to
+      describe a possibility in which the premises are all true and
+      in which the conclusion is false.
+    • How do we prove that an argument is valid?
+
+
+
+
+                                                                      4
+Outline
+
+
+
+
+  Argument Forms
+
+
+  Validity of Argument Forms
+
+
+  Validity of Arguments and Validity of Argument Forms
+
+
+
+
+                                                         5
+Similar Arguments
+
+
+
+
+      John went to the store unless it rained
+      It didn’t rain
+    ∴ John went to the store
+
+
+
+
+                                                6
+Similar Arguments
+
+
+
+
+      Tabitha will be late unless she hurries
+      Tabitha won’t hurry
+    ∴ Tabitha will be late
+
+
+
+
+                                                6
+Similar Arguments
+
+
+
+
+      The test is Friday unless I’m mistaken
+      I’m not mistaken
+    ∴ The test is Friday
+
+
+
+
+                                               6
+Similar Arguments
+
+
+
+
+               A unless B
+               It is not the case that B
+             ∴ A
+
+
+
+
+                                           6
+Similar Arguments
+
+
+
+
+      If the gym is closed, then Aroosa will come to the party
+      Aroosa doesn’t come to the party
+    ∴ The gym isn’t closed
+
+
+
+
+                                                                 7
+Similar Arguments
+
+
+
+
+      If the solution is acidic, then the paper will turn red
+      The paper doesn’t turn red
+    ∴ The solution isn’t acidic
+
+
+
+
+                                                                7
+Similar Arguments
+
+
+
+
+      If the Butler did it, then his blood is at the scene of the crime
+      The Butler’s blood is not at the scene of the crime
+    ∴ The Butler didn’t do it
+
+
+
+
+                                                                          7
+Similar Arguments
+
+
+
+
+               If A, then B
+               It is not the case that B
+             ∴ It is not the case that A
+
+
+
+
+                                           7
+Argument Forms
+
+
+
+
+    • These arguments have the same form
+
+
+
+
+                                           8
+Argument Forms
+
+
+
+
+    • These arguments have the same form
+    • Recognizing the form of these arguments is all that it takes
+      to see that they are valid
+
+
+
+
+                                                                     8
+Argument Forms
+
+
+
+
+    • These arguments have the same form
+    • Recognizing the form of these arguments is all that it takes
+      to see that they are valid
+    • We can see that any arguments with this form will be valid
+
+
+
+
+                                                                     8
+Argument Forms
+
+
+
+
+                 If A, then B
+                 A
+            ∴ B
+
+
+
+
+                                9
+Argument Forms
+
+
+
+
+                 Either A or B
+                 It is not the case that A
+            ∴ B
+
+
+
+
+                                             9
+Argument Forms
+
+
+
+
+                 Both A and B
+            ∴ A
+
+
+
+
+                                9
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+
+
+
+
+                                                            10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(5) = 52
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                   f(24) = 242
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                  f(Bob) = Bob2
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                 Bob loves Mary.
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                              Sabeen loves Sabeen.
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                     f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                       Spaghetti is tasty loves it is raining.
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+
+
+
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                                  If A, then B.
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                     x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                          If it is raining, then I am sad.
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                    If Sam is late, then Gerald will leave him.
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                    If today is Tuesday, then today is Tuesday.
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                                If Sabeen, then 5.
+
+                                                                         10
+Variables
+
+    • A variable is just a place holder for which you can
+      substitute some kind of thing.
+         • We could use ‘x’ as a variable for which you can substitute
+           a number, as in an equation
+
+                                    f(x) = x2
+
+         • We could use ‘x’ and ‘y’ as variables for which you can
+           substitute names, as in
+                                    x loves y.
+         • We will use ‘A’ and ‘ B’ as variables for which you can
+           substitute statements, as in
+                                  If A, then B.
+
+                                                                         10
+Variables
+
+
+
+    • Some things can take the place of a variable, and other
+      things cannot
+
+
+
+
+                                                                11
+Variables
+
+
+
+    • Some things can take the place of a variable, and other
+      things cannot
+    • When we use a variable, we must say which sorts of things
+      can take the place of that variable
+
+
+
+
+                                                                  11
+Variables
+
+
+
+    • Some things can take the place of a variable, and other
+      things cannot
+    • When we use a variable, we must say which sorts of things
+      can take the place of that variable
+    • For the script letters like ‘ A’, ‘B’, and ‘ C’, the only things
+      that can take their place is a statement
+
+
+
+
+                                                                         11
+Variables
+
+
+
+    • Some things can take the place of a variable, and other
+      things cannot
+    • When we use a variable, we must say which sorts of things
+      can take the place of that variable
+    • For the script letters like ‘ A’, ‘B’, and ‘ C’, the only things
+      that can take their place is a statement
+    • The things you get to replace a variable with are the things
+      in the range of the variable
+
+
+
+                                                                         11
+Variables
+
+
+
+    • Some things can take the place of a variable, and other
+      things cannot
+    • When we use a variable, we must say which sorts of things
+      can take the place of that variable
+    • For the script letters like ‘ A’, ‘B’, and ‘ C’, the only things
+      that can take their place is a statement
+    • The things you get to replace a variable with are the things
+      over which the variable ranges
+
+
+
+                                                                         11
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                      It is both the case that A and that B
+
+           where A and B range over statements
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+             It is both the case that Eli is hungry and that Bob is sad
+
+           where A and B range over statements
+
+
+
+
+                                                                          12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                      It is both the case that A and that B
+
+           where A and B range over statements
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                                   x loves y
+
+           where x and y range over names
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                             Sabeen loves Matthew
+
+           where x and y range over names
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                                   x loves y
+
+           where x and y range over names
+
+
+
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                                    x loves y
+
+           where x and y range over names
+         • However,
+
+                         It is both the case that x and y
+
+           where x and y range over names is not a statement form.
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                                    x loves y
+
+           where x and y range over names
+         • However,
+
+                      It is both the case that Bob and Mary
+
+           where x and y range over names is not a statement form.
+
+                                                                     12
+Statement Forms
+
+    • A statement form is a string of words containing variables
+      such that, if you replace the variable with something in its
+      range, then you get a statement.
+         • E.g.,
+
+                                    x loves y
+
+           where x and y range over names
+         • However,
+
+                         It is both the case that x and y
+
+           where x and y range over names is not a statement form.
+
+                                                                     12
+Argument Forms
+
+    • An argument form is a collection of statement forms, one of
+      which is labeled as the conclusion; and the other of which
+      are labeled as the premises.
+
+
+
+
+                                                                    13
+Argument Forms
+
+    • An argument form is a collection of statement forms, one of
+      which is labeled as the conclusion; and the other of which
+      are labeled as the premises.
+    • For instance,
+                             x loves y
+                         ∴ y loves x
+
+                            Either A or B
+                       ∴    Both A and B
+
+                            x is the brother of y
+                       ∴    y is the brother of x
+                                                                    13
+Outline
+
+
+
+
+  Argument Forms
+
+
+  Validity of Argument Forms
+
+
+  Validity of Arguments and Validity of Argument Forms
+
+
+
+
+                                                         14
+Substitution Instances
+
+
+
+
+     • Take a statement form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that statement form.
+
+
+
+
+                                                                     15
+Substitution Instances
+
+
+
+
+     • Take a statement form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that statement form.
+
+
+
+
+                                                                     15
+Substitution Instances
+
+
+
+
+     • Take a statement form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that statement form.
+    ◃ E.g.,
+               if Eli is hungry, then Barcelona is in France
+
+
+
+
+                                                                     15
+Substitution Instances
+
+
+
+
+     • Take a statement form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that statement form.
+    ◃ E.g.,
+                              if A, then B
+
+
+
+
+                                                                     15
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+
+
+
+
+                                                                     16
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+
+
+
+
+                                                                     16
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+    ◃ E.g.,
+           All people are mortal.
+           Socrates is a person.
+         ∴ Socrates is mortal.
+
+
+
+
+                                                                     16
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+    ◃ E.g.,
+           All Ps are Q.
+           S is a P.
+         ∴ S is Q.
+
+
+
+
+                                                                     16
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+    ◃ E.g.,
+           All people are mortal.
+           Socrates is a person.
+         ∴ Aristotle is mortal.
+
+
+
+
+                                                                     16
+Substitution Instances
+
+
+
+
+     • Take an argument form and uniformly replace its variables
+       with anything in the range of those variables. What you get
+       is a substitution instance of that argument form.
+    ◃ E.g.,
+           All people are mortal.
+           Socrates is a person.
+         ∴ Aristotle is mortal.
+
+
+
+
+                                                                     16
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+                    Either A or B
+                    It is not the case that B
+                    ∴A
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+      Either Trump is president or Obama is president [T]
+      It is not the case that Obama is president      [T]
+      ∴ Trump is president                            [T]
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+                    Either A or B
+                    It is not the case that B
+                    ∴A
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+     Either Pitt is in California or Pitt is in Pennsylvania   [T]
+     It is not the case that Pitt is in Pennsylvania           [F]
+     ∴ Pitt is in California                                   [F]
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+                    Either A or B
+                    It is not the case that B
+                    ∴A
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+         Either it is 2019 or I’m a monkey’s uncle    [T]
+         It is not the case that I’m a monkey’s uncle [T]
+         ∴ It is 2019                                 [T]
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+                    Either A or B
+                    It is not the case that B
+                    ∴A
+
+
+
+                                                                     17
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+  Both A and it is not the case that A.
+  ∴ B.
+
+
+
+                                                                     18
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+  Both snow is white and it is not the case that snow is white. [F]
+  ∴ The Atlanta Braves won the Superbowl.                       [F]
+
+
+
+                                                                      18
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+  Both A and it is not the case that A.
+  ∴ B.
+
+
+
+                                                                     18
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+  Both it is Tuesday and it is not the case that it is Tuesday.   [F]
+  ∴ Grass is green.                                               [T]
+
+
+
+                                                                        18
+Validity of Argument Forms
+
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+  Both A and it is not the case that A.
+  ∴ B.
+
+
+
+                                                                     18
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+
+
+                                                                      19
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+                        Some Ps are Qs
+                        Some Qs are Rs
+                        ∴ Some Ps are Rs
+
+
+
+
+                                                                      20
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+                        Some Ps are Qs
+                        Some Qs are Rs
+                        ∴ Some Ps are Rs
+
+
+
+
+                                                                      20
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+               Some politicians are Democrats [T]
+               Some Democrats are bald        [T]
+               ∴ Some politicians are bald    [T]
+
+
+
+
+                                                                      20
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+                        Some Ps are Qs
+                        Some Qs are Rs
+                        ∴ Some Ps are Rs
+
+
+
+
+                                                                      20
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+           Some politicians are Democrats         [T]
+           Some Democrats are non-politicians     [T]
+           ∴ Some politicians are non-politicians [F]
+
+
+
+
+                                                                      20
+Invalidity of Argument Forms
+
+
+
+
+   An argument form is invalid if and only if there is some substi-
+   tution instance with all true premises and a false conclusion.
+
+
+                        Some Ps are Qs
+                        Some Qs are Rs
+                        ∴ Some Ps are Rs
+
+
+
+
+                                                                      20
+Proving Invalidity of Argument Forms
+
+
+
+
+    • To prove that an argument form is invalid, it is enough to
+      provide a substitution instance which has all true premises
+      and a false conclusion.
+
+
+
+
+                                                                    21
+Proving Validity of Argument Forms
+
+
+
+
+    • To prove that an argument form is invalid, it is enough to
+      provide a substitution instance which has all true premises
+      and a false conclusion.
+    • How do we prove that an argument form is valid?
+
+
+
+
+                                                                    21
+Outline
+
+
+
+
+  Argument Forms
+
+
+  Validity of Argument Forms
+
+
+  Validity of Arguments and Validity of Argument Forms
+
+
+
+
+                                                         22
+Validity and Formal Validity
+
+
+
+
+     • What is the relationship between the validity of arguments
+       and the validity of argument forms?
+
+
+
+
+                                                                    23
+Validity and Formal Validity
+
+
+
+
+   An argument is valid if and only if it is impossible for its
+   premises to be true while its conclusion is false.
+
+
+
+   An argument form is valid if and only if every substitution in-
+   stance of the argument form which has all true premises has a
+   true conclusion as well.
+
+
+
+                                                                     24
+Validity and Formal Validity
+
+
+
+
+    ◃ A bold and provocative and completely non-obvious claim:
+
+
+
+    If an argument has a valid form, then it is a valid argument.
+
+
+
+
+                                                                    25
+Validity and Formal Validity
+
+
+
+
+    ◃ A false and pernicious claim:
+
+
+                          THIS IS FALSE
+   If an argument has a invalid form, then it is a invalid argument.
+                          THIS IS FALSE
+
+
+
+
+                                                                       26
+Validity and Formal Validity
+
+
+
+
+           I am in the capital of the U.S.A.
+           Washington D.C. is the capital of the U.S.A.
+         ∴ I am in Washington D.C.
+
+
+
+
+                                                          27
+Validity and Formal Validity
+
+
+
+
+           A
+           B
+         ∴ C
+
+
+
+
+                               27
+Validity and Formal Validity
+
+
+
+
+    ◃ A false and pernicious claim:
+
+
+                          THIS IS FALSE
+   If an argument has a invalid form, then it is a invalid argument.
+                          THIS IS FALSE
+
+
+
+
+                                                                       28
+Validity and Formal Validity
+
+
+
+
+    ◃ A bold and provocative and completely non-obvious claim:
+
+
+
+    If an argument has a valid form, then it is a valid argument.
+
+
+
+
+                                                                    29
+Proving Validity
+
+
+
+
+    • To prove that an argument is invalid, it is enough to
+      describe a possibility in which the premises are all true and
+      in which the conclusion is false.
+    • How do we prove that an argument is valid?
+
+
+
+
+                                                                      4
+Proving Validity
+
+
+
+
+    ◃ A strategy for proving validity: to prove that an argument
+      is valid, we can show that it has a valid form.
+
+
+
+
+                                                                   29
+Proving Validity
+
+
+
+
+    ◃ A strategy for proving validity: to prove that an argument
+      is valid, we can show that it has a valid form.
+    ◃ Since arguments with valid forms are valid, this will suffice
+      to show that the original argument is itself valid.
+
+
+
+
+                                                                      29
+Proving Validity of Argument Forms
+
+
+
+
+    • To prove that an argument form is invalid, it is enough to
+      provide a substitution instance which has all true premises
+      and a false conclusion.
+    • How do we prove that an argument form is valid?
+
+
+
+
+                                                                    20
+Proving Validity
+
+
+
+
+    • Our plan: to prove that an argument is valid, we will:
+
+
+
+
+                                                               30
+Proving Validity
+
+
+
+
+    • Our plan: to prove that an argument is valid, we will:
+    ◃ Uncover the form of that argument
+
+
+
+
+                                                               30
+Proving Validity
+
+
+
+
+    • Our plan: to prove that an argument is valid, we will:
+    ◃ Uncover the form of that argument
+    ◃ Prove that its form is valid
+
+
+
+
+                                                               30
+Proving Validity
+
+
+
+
+    • Our plan: to prove that an argument is valid, we will:
+    ◃ Uncover the form of that argument
+    ◃ Prove that its form is valid
+    ◃ Conclude that the argument itself is valid
+
+
+
+
+                                                               30
+Proving Validity
+
+
+
+
+    • Our plan: to prove that an argument is valid, we will:
+    ◃ Uncover the form of that argument
+    ◃ Prove that its form is valid
+    ◃ Conclude that the argument itself is valid
+
+
+
+
+                                                               30
+

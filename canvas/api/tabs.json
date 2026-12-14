@@ -1,0 +1,137 @@
+[
+ {
+  "id": "home",
+  "html_url": "/courses/168701",
+  "full_url": "https://canvas.emory.edu/courses/168701",
+  "position": 1,
+  "visibility": "public",
+  "label": "Home",
+  "type": "internal"
+ },
+ {
+  "id": "announcements",
+  "html_url": "/courses/168701/announcements",
+  "full_url": "https://canvas.emory.edu/courses/168701/announcements",
+  "position": 2,
+  "visibility": "public",
+  "label": "Announcements",
+  "type": "internal"
+ },
+ {
+  "id": "assignments",
+  "html_url": "/courses/168701/assignments",
+  "full_url": "https://canvas.emory.edu/courses/168701/assignments",
+  "position": 3,
+  "visibility": "public",
+  "label": "Assignments",
+  "type": "internal"
+ },
+ {
+  "id": "discussions",
+  "html_url": "/courses/168701/discussion_topics",
+  "full_url": "https://canvas.emory.edu/courses/168701/discussion_topics",
+  "position": 4,
+  "visibility": "public",
+  "label": "Discussions",
+  "type": "internal"
+ },
+ {
+  "id": "grades",
+  "html_url": "/courses/168701/grades",
+  "full_url": "https://canvas.emory.edu/courses/168701/grades",
+  "position": 5,
+  "visibility": "public",
+  "label": "Grades",
+  "type": "internal"
+ },
+ {
+  "id": "people",
+  "html_url": "/courses/168701/users",
+  "full_url": "https://canvas.emory.edu/courses/168701/users",
+  "position": 6,
+  "visibility": "public",
+  "label": "People",
+  "type": "internal"
+ },
+ {
+  "id": "files",
+  "html_url": "/courses/168701/files",
+  "full_url": "https://canvas.emory.edu/courses/168701/files",
+  "position": 7,
+  "visibility": "public",
+  "label": "Files",
+  "type": "internal"
+ },
+ {
+  "id": "syllabus",
+  "html_url": "/courses/168701/assignments/syllabus",
+  "full_url": "https://canvas.emory.edu/courses/168701/assignments/syllabus",
+  "position": 8,
+  "visibility": "public",
+  "label": "Syllabus",
+  "type": "internal"
+ },
+ {
+  "id": "context_external_tool_2288",
+  "html_url": "/courses/168701/external_tools/2288",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/2288",
+  "position": 9,
+  "visibility": "public",
+  "label": "Namecoach",
+  "type": "external"
+ },
+ {
+  "id": "context_external_tool_2159",
+  "html_url": "/courses/168701/external_tools/2159",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/2159",
+  "position": 10,
+  "visibility": "public",
+  "label": "Library Course Reserves",
+  "type": "external"
+ },
+ {
+  "id": "context_external_tool_2161",
+  "html_url": "/courses/168701/external_tools/2161",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/2161",
+  "position": 11,
+  "visibility": "public",
+  "label": "Microsoft Education",
+  "type": "external"
+ },
+ {
+  "id": "collaborations",
+  "html_url": "/courses/168701/collaborations",
+  "full_url": "https://canvas.emory.edu/courses/168701/collaborations",
+  "position": 12,
+  "visibility": "public",
+  "label": "Collaborations",
+  "type": "internal"
+ },
+ {
+  "id": "context_external_tool_1517",
+  "html_url": "/courses/168701/external_tools/1517",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/1517",
+  "position": 13,
+  "visibility": "members",
+  "label": "Course Analytics",
+  "type": "external"
+ },
+ {
+  "id": "context_external_tool_1560",
+  "html_url": "/courses/168701/external_tools/1560",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/1560",
+  "position": 14,
+  "visibility": "public",
+  "label": "Course Evaluations",
+  "type": "external"
+ },
+ {
+  "id": "context_external_tool_1584",
+  "html_url": "/courses/168701/external_tools/1584",
+  "full_url": "https://canvas.emory.edu/courses/168701/external_tools/1584",
+  "position": 15,
+  "visibility": "public",
+  "label": "Gradescope",
+  "type": "external"
+ }
+]

@@ -1,0 +1,65 @@
+11. Entailment, Satisfiability, Tautologies, and Contradictions · phil 110 · 9/22/2026
+
+
+     Entailment
+4.   If every valuation which makes all of A1, A2, . . . , AN true also makes C true, then we will say that A1, A2, . . . , AN entail
+     C.
+
+                A1, A2, . . . , AN entail C iff there is no valuation on which A1, A2, . . . , AN are all true and C is false.
+
+
+       ◃   Notation: if A1, A2, . . . , AN entail C, then we will write ‘ A1, A2, . . . , AN |= C’.
+
+
+
+
+5. If A1, A2, . . . , AN entail C, then the argument A1, A2, . . . , AN ∴ C is valid.
+     (a)   But just because A1, A2, . . . , AN doesn’t entail C, this doesn’t tell us that the argument A1, A2, . . . , AN ∴ C is
+           invalid
+     (b)   In general, every possible assignment of truth-values is represented in some valuation. But not every valuation
+           represents some possible assignment of truth-values. There are some bogus valuations.
+            ◃    For instance, let S := Sally is taller than John and let J := John is taller than Sally. Then, there will be a
+                 valuation which makes both S and J true—but there is no possibility in which S and J are both true.
+     (c)   In general, then, if we know something about every valuation, then we know something about every possibility.
+     (d)   But just because we know something about some valuation, this doesn’t tell us anything about any possibility.
+     (e)   When we learn that A1, A2, . . . , AN doesn’t entail C, we learn that there is some valuation which makes all of
+           A1, A2, . . . , AN true and which makes C false. But this doesn’t tell us that there is a possibility like this. This
+           valuation might be a bogus valuation.
+     (f)   On the other hand, if we learn that A1, A2, . . . , AN does entail C, we learn that every valuation either makes
+           one of A1, A2, . . . , AN false or else it makes C true. So we can infer that every possibility either makes one of
+           A1, A2, . . . , AN false, or else it makes C true. So we can infer that the argument A1, A2, . . . , AN ∴ C is valid.
+11. Entailment, Satisfiability, Tautologies, and Contradictions · phil 110 · 9/22/2026
+
+
+
+    Satisfiability
+6. If there is a valuation which makes a collection of sentences A1, A2, . . . , AN true, then we will say that A1, A2, . . . , AN
+   are satisfiable. Otherwise, we will say that they are unsatisfiable.
+
+               A1, A2, . . . , AN are satsifiable iff there is some valuation on which A1, A2, . . . , AN are all true.
+
+               A1, A2, . . . , AN are unsatsifiable iff there is no valuation on which A1, A2, . . . , AN are all true.
+
+
+    (a)   If A1, A2, . . . , AN are unsatisfiable, then they are jointly impossible.
+           ◃   If A1, A2, . . . , AN are unsatisfiable, then we know that every valuation makes one of them false.
+    (b)   However, just because A1, A2, . . . , AN are satisfiable, this doesn’t mean that they are jointly possible.
+           ◃   Learning that A1, A2, . . . , AN are satisfiable only tells us that there is some valuation which makes them all
+               true.
+
+
+    Tautologies and Contradictions
+7. A sentence is a tautology iff it is true in every valuation. A sentence is a contradiction iff it is false in every valuation.
+
+                                        A is a tautology iff A is true on every valuation.
+
+                                      A is a contradiction iff A is false on every valuation.
+
+
+    (a)   If a sentence is a tautology, then it is a necessary truth. If it is a contradiction, then it is a necessary falsehood.
+           ◃   If A is a tautology/contradiction, then it is true/false on every valuation.
+    (b)   However, just because a sentence is neither a tautology nor a contradiction, this doesn’t mean that it’s not a nec-
+          essary truth or a necessary falsehood.
+           ◃   Learning that A is neither a tautology nor a contradiction tells us simply that there are some valuations which
+               make it true and some which make it false.
+

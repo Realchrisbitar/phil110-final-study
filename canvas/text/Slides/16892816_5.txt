@@ -1,0 +1,775 @@
+Translation into SL
+phil 110
+September 4th, 2026
+1Validity and Formal Validity
+An argument is valid if and only if it is impossible for its
+premises to be true while its conclusion is false.
+An argument form is valid if and only if there is no substitution
+instance of the argument form which has all true premises and
+a false conclusion.
+2Validity and Formal Validity
+• To show that an argument is valid:
+3Validity and Formal Validity
+• To show that an argument is valid:
+◃ Show that it has a certain form
+3Validity and Formal Validity
+• To show that an argument is valid:
+◃ Show that it has a certain form
+◃ Show that that form is valid
+3Validity and Formal Validity
+• To show that an argument is valid:
+◃ Show that it has a certain form
+◃ Show that that form is valid
+3Preliminary Orientation
+• The problem: English is messy and complicated
+4Preliminary Orientation
+• The problem: English is messy and complicated
+• The plan: introduce a formal language (SL) which is less
+messy and less complicated.
+4Preliminary Orientation
+• The problem: English is messy and complicated
+• The plan: introduce a formal language (SL) which is less
+messy and less complicated.
+◃ SL will allow us to think about the validity of (some)
+argument forms
+4Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+5Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+6Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+7Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+◃ It is not the case that A
+7Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+◃ It is not the case that A
+◃ Both Aand B
+7Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+◃ It is not the case that A
+◃ Both Aand B
+◃ Either Aor B
+7Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+◃ It is not the case that A
+◃ Both Aand B
+◃ Either Aor B
+◃ If A, then B
+7Some common statement forms
+• We’re going tobe focused onthe followingstatementforms:
+◃ It is not the case that A
+◃ Both Aand B
+◃ Either Aor B
+◃ If A, then B
+◃ Aif and only if B
+7Symbolization: Logical Operators
+It is not the case that A ¬A
+8Symbolization: Logical Operators
+It is not the case that A ¬A
+Both Aand B (A∧ B)
+8Symbolization: Logical Operators
+It is not the case that A ¬A
+Both Aand B (A∧ B)
+Either Aor B (A∨ B)
+8Symbolization: Logical Operators
+It is not the case that A ¬A
+Both Aand B (A∧ B)
+Either Aor B (A∨ B)
+If A, then B (A→ B)
+8Symbolization: Logical Operators
+It is not the case that A ¬A
+Both Aand B (A∧ B)
+Either Aor B (A∨ B)
+If A, then B (A→ B)
+Aif and only if B (A↔ B)
+8Atomic Statements
+• Statements without any of these forms are atomic
+9Atomic Statements
+• Statements without any of these forms are atomic
+• Atomic statements will be represented with statement
+letters
+9Atomic Statements
+• Statements without any of these forms are atomic
+• Atomic statements will be represented with statement
+letters
+◃ E.g., we may use ‘A’ for ‘Albino rhinos throw dough in the
+rodeo’
+9Atomic Statements
+• Statements without any of these forms are atomic
+• Atomic statements will be represented with statement
+letters
+◃ E.g., we may use ‘A’ for ‘Albino rhinos throw dough in the
+rodeo’
+◃ And we may use ‘B’ for ‘Bold marigolds got a foothold in
+the old scaffold.’
+9Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+10Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+10Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+◃ ¬S
+10Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+◃ ¬S
+◃ (N ∧ A)
+10Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+◃ ¬S
+◃ (N ∧ A)
+◃ (¬A → S)
+10Symbolization
+• We will provide a symbolization key to help us translate
+from English into SL
+N : Nobody knows the trouble I’ve seen
+A : Ants ate my car keys
+S : Santa Claus exists
+◃ ¬S
+◃ (N ∧ A)
+◃ (¬A → S)
+◃ ¬(A ∨ S)
+10Statement letters and statement variables
+• ‘A’ and ‘B’ are variables. They don’t represent any
+particular statement.
+11Statement letters and statement variables
+• ‘A’ and ‘B’ are variables. They don’t represent any
+particular statement.
+• ‘A’ and ‘B’ are statement letters. They represent a particular
+statement.
+11Statement letters and statement variables
+• ‘A’ and ‘B’ are variables. They don’t represent any
+particular statement.
+• ‘A’ and ‘B’ are statement letters. They represent a particular
+statement.
+◃ The symbolization key tells us which statements letters like
+‘A’ and ‘B’ represent.
+11Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+12Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+13Negation
+• In SL, a sentence of the form ‘¬A’ is a negation.
+14Negation
+• In SL, a sentence of the form ‘¬A’ is a negation.
+• ‘¬A’ means ‘It is not the case that A’.
+14Negation
+• Symbolization key:
+A : Abelard loves Heloise
+15Negation
+• Symbolization key:
+A : Abelard loves Heloise
+◃ English: ‘Abelard doesn’t love Heloise’
+15Negation
+• Symbolization key:
+A : Abelard loves Heloise
+◃ English: ‘Abelard doesn’t love Heloise’
+◃ English: ‘It is not the case that Abelard loves Heloise’
+15Negation
+• Symbolization key:
+A : Abelard loves Heloise
+◃ English: ‘Abelard doesn’t love Heloise’
+◃ English: ‘It is not the case that Abelard loves Heloise’
+15Negation
+• Symbolization key:
+A : Abelard loves Heloise
+◃ English: ‘Abelard doesn’t love Heloise’
+◃ English: ‘It is not the case that Abelard loves Heloise’
+◃ SL: ‘¬A’
+15Negation
+• Symbolization key:
+G : I believe God exists
+16Negation
+• Symbolization key:
+G : I believe God exists
+◃ English: ‘I believe God doesn’t exist’
+16Negation
+• Symbolization key:
+G : I believe God exists
+◃ English: ‘I believe God doesn’t exist’
+16Negation
+• Symbolization key:
+G : I believe God exists
+◃ English: ‘I believe God doesn’t exist’
+◃ SL: ‘¬G’ ?
+16Negation
+• Symbolization key:
+G : I believe God exists
+◃ English: ‘I believe God doesn’t exist’
+◃ SL: ‘¬G’ ?
+◃ No
+16Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+17Conjunction
+• In SL, a sentence of the form ‘(A∧ B)’ is a conjunction.
+18Conjunction
+• In SL, a sentence of the form ‘(A∧ B)’ is a conjunction.
+◃ In this sentence, ‘A’ and ‘B’ are called conjuncts.
+18Conjunction
+• In SL, a sentence of the form ‘(A∧ B)’ is a conjunction.
+◃ In this sentence, ‘A’ and ‘B’ are called conjuncts.
+• ‘(A∧ B)’ means ‘Both Aand B’.
+18Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+19Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+◃ English: ‘Abelard loves Heloise and Heloise doesn’t love
+Abelard’
+19Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+◃ English: ‘Abelard loves Heloise and Heloise doesn’t love
+Abelard’
+◃ SL: ‘(A ∧ ¬H)’
+19Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+20Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+◃ English: ‘Abelard loves Heloise, but Heloise doesn’t love
+Abelard’
+20Conjunction
+• Symbolization key:
+A : Abelard loves Heloise
+H : Heloise loves Abelard
+◃ English: ‘Abelard loves Heloise, but Heloise doesn’t love
+Abelard’
+◃ SL: ‘(A ∧ ¬H)’
+20Conjunction
+Aand B
+A, but B
+A; however, B
+A, though B
+Aas well as B
+        
+      
+
+→ (A∧ B)
+21Conjunction
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+22Conjunction
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam and Betsy won’t both go to the party’
+22Conjunction
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam and Betsy won’t both go to the party’
+◃ SL: ‘¬(A ∧ B)’
+22Conjunction
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam and Betsy both won’t go to the party’
+◃ SL: ‘¬(A ∧ B)’
+22Conjunction
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam and Betsy both won’t go to the party’
+◃ SL: ‘(¬A ∧ ¬B)’
+22Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+23Disjunction
+• In SL, a sentence of the form ‘(A∨ B)’ is a disjunction.
+24Disjunction
+• In SL, a sentence of the form ‘(A∨ B)’ is a disjunction.
+◃ In this sentence, ‘A’ and ‘B’ are called disjuncts.
+24Disjunction
+• In SL, a sentence of the form ‘(A∨ B)’ is a disjunction.
+◃ In this sentence, ‘A’ and ‘B’ are called disjuncts.
+• ‘(A∨ B)’ means ‘Either Aor B’.
+24Disjunction
+Inclusive ‘or’
+If ‘or’ is inclusive, then ‘Either Aor B’ is true when both ‘A’ and
+‘B’ are true.
+Exclusive ‘or’
+If ‘or’ is exclusive, then ‘Either Aor B’ is false when both ‘A’ and
+‘B’ are true.
+25Disjunction
+• Exclusive ‘or’: ‘Either you clean your room or you’re
+grounded’
+26Disjunction
+• Exclusive ‘or’: ‘Either you clean your room or you’re
+grounded’
+• Inclusive ‘or’: ‘Either Adam or Betsy could lift that’
+26Disjunction
+• In SL, ‘(A∨ B)’ translates the inclusive ‘or’.
+27Disjunction
+• In SL, ‘(A∨ B)’ translates the inclusive ‘or’.
+• In this class, whenever we say ‘or’, we mean the inclusive ‘or’.
+27Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+28Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+◃ English: ‘Tamara bought either a bicycle or a motorcycle’
+28Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+◃ English: ‘Tamara bought either a bicycle or a motorcycle’
+◃ SL: ‘(B ∨ M)’
+28Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+◃ English: ‘Tamara bought neither a bicycle nor a motorcycle’
+◃ SL: ‘(B ∨ M)’
+28Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+◃ English: ‘Tamara bought neither a bicycle nor a motorcycle’
+◃ SL: ‘¬(B ∨ M)’
+28Disjunction
+• Symbolization key:
+B : Tamara bought a bicycle
+M : Tamara bought a motorcycle
+◃ English: ‘Tamara bought neither a bicycle nor a motorcycle’
+◃ SL: ‘(¬B ∧ ¬M)’
+28Disjunction
+• Symbolization key:
+C : Craig will go sailing on Monday
+R : It rains on Monday
+29Disjunction
+• Symbolization key:
+C : Craig will go sailing on Monday
+R : It rains on Monday
+◃ English: ‘Craig will go sailing on Monday, unless it rains’
+29Disjunction
+• Symbolization key:
+C : Craig will go sailing on Monday
+R : It rains on Monday
+◃ English: ‘Craig will go sailing on Monday, unless it rains’
+◃ SL: ‘(C ∨ R)’
+29Disjunction
+Either Aor B
+Aunless B
+}
+→ (A∨ B)
+30Disjunction
+Either Aor B
+Aunless B
+}
+→ (A∨ B)
+Neither Anor B
+}
+→ ¬(A∨ B)
+30Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+31Conditional
+• In SL, a sentence of the form ‘(A→ B)’ is a conditional.
+32Conditional
+• In SL, a sentence of the form ‘(A→ B)’ is a conditional.
+◃ In ‘(A→ B)’, ‘A’ is called the antecedent
+32Conditional
+• In SL, a sentence of the form ‘(A→ B)’ is a conditional.
+◃ In ‘(A→ B)’, ‘A’ is called the antecedent
+◃ In ‘(A→ B)’, ‘B’ is called the consequent
+32Conditional
+• In SL, a sentence of the form ‘(A→ B)’ is a conditional.
+◃ In ‘(A→ B)’, ‘A’ is called the antecedent
+◃ In ‘(A→ B)’, ‘B’ is called the consequent
+• ‘(A→ B)’ means ‘If A, then B’.
+32Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘If Adam goes to the party, then Betsy will, too.’
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘If Adam goes to the party, then Betsy will, too.’
+◃ SL: ‘(A → B)’
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam will go to the party only if Betsy does, too’
+◃ SL:
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Adam will go to the party only if Betsy does, too’
+◃ SL: ‘(A → B)’
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Betsy will go to the party if Adam does’
+◃ SL:
+33Conditional
+• Symbolization key:
+A : Adam will go to the party
+B : Betsy will go to the party
+◃ English: ‘Betsy will go to the party if Adam does’
+◃ SL: ‘(A → B)’
+33Conditional
+If A, then B
+Aonly if B
+Bif A
+    
+  
+
+→ (A→ B)
+34Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+35Biconditional
+• In SL, a sentence of the form ‘(A↔ B)’ is a biconditional.
+36Biconditional
+• In SL, a sentence of the form ‘(A↔ B)’ is a biconditional.
+◃ In ‘(A↔ B)’, ‘A’ is called the left-hand-side
+36Biconditional
+• In SL, a sentence of the form ‘(A↔ B)’ is a biconditional.
+◃ In ‘(A↔ B)’, ‘A’ is called the left-hand-side
+◃ In ‘(A↔ B)’, ‘B’ is called the right-hand-side
+36Biconditional
+• In SL, a sentence of the form ‘(A↔ B)’ is a biconditional.
+◃ In ‘(A↔ B)’, ‘A’ is called the left-hand-side
+◃ In ‘(A↔ B)’, ‘B’ is called the right-hand-side
+• ‘(A↔ B)’ means ‘Aif and only if B’.
+36Biconditional
+• In SL, a sentence of the form ‘(A↔ B)’ is a biconditional.
+◃ In ‘(A↔ B)’, ‘A’ is called the left-hand-side
+◃ In ‘(A↔ B)’, ‘B’ is called the right-hand-side
+• ‘(A↔ B)’ means ‘Aif and only if B’.
+◃ We will see that it means the same thing as
+‘((A→ B) ∧ (B→ A))’.
+36Biconditional
+• Symbolization key:
+R : Rusty runs for Mayor
+S : Sandy votes for Teddy
+37Biconditional
+• Symbolization key:
+R : Rusty runs for Mayor
+S : Sandy votes for Teddy
+◃ English: ‘Sandy will vote for Teddy if and only if Rusty runs
+for Mayor.’
+37Biconditional
+• Symbolization key:
+R : Rusty runs for Mayor
+S : Sandy votes for Teddy
+◃ English: ‘Sandy will vote for Teddy if and only if Rusty runs
+for Mayor.’
+◃ SL: ‘(S ↔ R)’
+37Biconditional
+• Symbolization key:
+R : Rusty runs for Mayor
+S : Sandy votes for Teddy
+◃ English: ‘Sandy will vote for Teddy if and only if Rusty
+doesn’t run for Mayor.’
+◃ SL: ‘(S ↔ ¬R)’
+37Biconditional
+Aif and only if B
+Awhen and only when B
+}
+→ (A↔ B)
+38Outline
+The Language SL
+The Logical Operators
+Negation
+Conjunction
+Disjunction
+Conditional
+Biconditional
+Translation Tips
+39Canonical Logical Expressions
+◃ It is not the case that A
+◃ Both Aand B
+◃ Either Aor B
+◃ If A, then B
+◃ Aif and only if B
+40Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Canonical Logical Form
+• An English sentence is in canonical logical form iff it uses
+only the canonical logical expressions.
+• English: ‘If both John loves Andrew and it is not the case
+that Andrew loves John, then it is not the case that John and
+Andrew will be friends.’
+• Let J = ‘John loves Andrew’, A = Andrew loves John, and
+F = ‘John and Andrew will be friends’. Then, in SL:
+((J ∧ ¬A) → ¬F)
+41Translation into SL
+• John and Andrew won’t be friends if John loves Andrew but
+Andrew doesn’t love him back
+42Translation into SL
+• John and Andrew won’t be friends if John loves Andrew but
+Andrew doesn’t love him back
+• If John loves Andrew but Andrew doesn’t love him back, John
+and Andrew won’t be friends
+42Translation into SL
+• John and Andrew won’t be friends if John loves Andrew but
+Andrew doesn’t love him back
+• If John loves Andrew but Andrew doesn’t love him back, John
+and Andrew won’t be friends
+• If both John loves Andrew and Andrew doesn’t love John,
+then John and Andrew won’t be friends
+42Translation into SL
+• John and Andrew won’t be friends if John loves Andrew but
+Andrew doesn’t love him back
+• If John loves Andrew but Andrew doesn’t love him back, John
+and Andrew won’t be friends
+• If both John loves Andrew and Andrew doesn’t love John,
+then John and Andrew won’t be friends
+• If both John loves Andrew and it is not the case that Andrew
+loves John, then it is not the case that John and Andrew will
+be friends.
+42Translation into SL
+• John and Andrew won’t be friends if John loves Andrew but
+Andrew doesn’t love him back
+• If John loves Andrew but Andrew doesn’t love him back, John
+and Andrew won’t be friends
+• If both John loves Andrew and Andrew doesn’t love John,
+then John and Andrew won’t be friends
+• If both John loves Andrew and it is not the case that Andrew
+loves John, then it is not the case that John and Andrew will
+be friends.
+• ((J ∧ ¬A) → ¬F)
+42Translation into SL
+• A general strategy:
+43Translation into SL
+• A general strategy:
+◃ To translate a sentence of English into SL, find another
+sentence of English which is synonymous with the first,
+and which is in canonical logical form.
+43Translation into SL
+• A general strategy:
+◃ To translate a sentence of English into SL, find another
+sentence of English which is synonymous with the first,
+and which is in canonical logical form.
+◃ Then, translate the sentence into SL using the translation
+guide:
+It is not the case that A 7→ ¬A
+Both Aand B 7→ (A∧ B)
+Either Aor B 7→ (A∨ B)
+If A, then B 7→ (A→ B)
+Aif and only if B 7→ (A↔ B)
+43Translation into SL
+◃ I won’t go if John does
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+◃ If John goes, then it is not the case that I go
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+◃ If John goes, then it is not the case that I go
+◃ (John goes → it is not the case that I go)
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+◃ If John goes, then it is not the case that I go
+◃ (John goes → it is not the case that I go)
+◃ (John goes → ¬ I go)
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+◃ If John goes, then it is not the case that I go
+◃ (John goes → it is not the case that I go)
+◃ (John goes → ¬ I go)
+◃ (J → ¬I)
+44Translation into SL
+◃ I won’t go if John does
+◃ If John goes, then I won’t go
+◃ If John goes, then it is not the case that I go
+◃ (John goes → it is not the case that I go)
+◃ (John goes → ¬ I go)
+◃ (J → ¬I)
+44Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+45Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+◃ Both I hate getting what I want and it is not the case that I
+hate getting what I want
+45Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+◃ Both I hate getting what I want and it is not the case that I
+hate getting what I want
+◃ ( I hate getting what I want ∧ it is not the case that I hate
+getting what I want )
+45Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+◃ Both I hate getting what I want and it is not the case that I
+hate getting what I want
+◃ ( I hate getting what I want ∧ it is not the case that I hate
+getting what I want )
+◃ ( I hate getting what I want ∧¬ I hate getting what I want )
+45Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+◃ Both I hate getting what I want and it is not the case that I
+hate getting what I want
+◃ ( I hate getting what I want ∧ it is not the case that I hate
+getting what I want )
+◃ ( I hate getting what I want ∧¬ I hate getting what I want )
+◃ (H ∧ ¬H)
+45Translation into SL
+◃ I hate getting what I want and I hate not getting what I want
+◃ Both I hate getting what I want and it is not the case that I
+hate getting what I want
+◃ ( I hate getting what I want ∧ it is not the case that I hate
+getting what I want )
+◃ ( I hate getting what I want ∧¬ I hate getting what I want )
+◃ (H ∧ ¬H)
+• Oh no! We started off with a truth and ended up with a
+necessary falsehood. Where did we go wrong?
+45

@@ -1,0 +1,106 @@
+     H21 / Statement Forms and Quantifier Order / PHIL 110
+
+1. Recall,
+
+                          If I is an interpretation, d is something in the domain of I, and x is a variable, then
+                          the modified interpretation I[x : d ] is the interpretation which is exactly like I,
+                          except that the variable x refers to d .
+
+
+                           ∃)    ‘∃x A’ is true on I iff ‘A’ is true on I[x : d ] for some d in the domain of I
+                           ∀)    ‘∀x A’ is true on I iff ‘A’ is true on I[x : d ] for every d in the domain of I
+
+
+
+     Four Important Statement Forms
+2. I said that ‘∀x( Fx → Gx)’ translates ‘All Fs are Gs’. Let’s think this through now that we know the semantics for PL.
+       ◃   There’s one way for ‘All Fs are Gs’ to be false. There could be something in the domain which is F but not G.
+           Otherwise, ‘All F s are Gs’ is true. We’ll show that ‘∀x( Fx → Gx)’ is false iff something in the domain is F but
+           not G.
+       ◃   Suppose we have an interpretation, I, in which something in the domain is F but not G. Just to give it a name,
+           call that thing ‘Bob’. Then, in the modified interpretation I[x : Bob], ‘ Fx’ will be true and ‘ Gx’ will be false. So
+           ‘ Fx → Gx’ will be false on I[x : Bob]. So ‘∀x( Fx → Gx)’ is false on I.
+       ◃   Suppose on the other hand we have an interpretation, I, in which everything in the domain is either not F or it is
+           G. Then, for every modified interpretation I[x : d ], either ‘ Fx’ is false, or else ‘ Gx’ is true. So, for every modified
+           interpretation, ‘( Fx → Gx)’ is true. So ‘∀x( Fx → Gx)’ is true on the interpretation I.
+3.   I said that ‘∀x( Fx → ¬ Gx)’ translates ‘No Fs are G’. Let’s think this through with our formal semantics.
+       ◃   ‘No Fs are G’s is false if there is something in the domain which is F and G. Otherwise it is true. We’ll show that
+           ‘∀x( Fx → ¬ Gx)’ is false iff there’s something in the domain which if F and G.
+       ◃   Suppose we have an interpretation I, and there is something in the domain which is F and G. Just to give it
+           a name, call that thing ‘Fred’. Then, in the modified interpretation I[x : Fred], ‘ Fx’ will be true and ‘ Gx’ will
+           be true. So ‘¬ Gx’ will be false. So ‘ Fx → ¬ Gx’ will be false on the modified interpretation I[x : Fred]. So
+           ‘∀x( Fx → ¬ Gx)’ will be false on the interpretation I.
+       ◃   Suppose on the other hand that we have an interpretation I in which nothing in the domain is both F and G.
+           Then, everything in the domain is either not F or not G. Then, for every modified interpretation I[x : d ], either
+           ‘ Fx’ is false or else ‘¬ Gx’ is true. So, for every modified interpretation I[x : d ], ‘ Fx → ¬ Gx’ is true. So, on the
+           interpretation I, ‘∀x( Fx → ¬ Gx)’ is true.
+4.   I said that ‘∃x( Fx ∧ Gx)’ translates ‘Some Fs are Gs’. Let’s think this through with the formal semantics.
+       ◃   ‘Some Fs are Gs is true if there’s something in the domain which is both F and G. Otherwise, it’s false. We’ll show
+           that ‘∃x( Fx ∧ Gx)’ is true iff there’s something in the domain which if F and G.
+       ◃   Suppose we have an interpretation I, and there is something in the domain which is F and G. Just to give it a
+           name, call that thing ‘Jim’. Then, in the modified interpretation I[x : Jim], ‘ Fx’ will be true and ‘ Gx’ will be true.
+           So ‘ Fx ∧ Gx’ will be true on the modified interpretation I[x : Fred]. So ‘∃x( Fx ∧ Gx)’ will be true on the
+           interpretation I.
+       ◃   Suppose on the other hand that we have an interpretation I in which nothing in the domain is both F and G.
+           Then, everything in the domain is either not F or not G. Then, for every modified interpretation I[x : d ], either
+           ‘ Fx’ is false or else ‘ Gx’ is false. So ‘∀x( Fx → ¬ Gx)’ is true on the interpretation I.
+
+
+                                                                           127
+
+     J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 127
+      H21 / Statement Forms and Quantifier Order / PHIL 110
+
+
+
+ 5. Finally, I said that ‘∃x( Fx ∧ ¬ Gx)’ translates ‘Some Fs are not Gs’.
+        ◃   ‘Some Fs are not Gs is true if there’s something in the domain which is both F and not G. Otherwise, it’s false.
+            We’ll show that ‘∃x( Fx ∧ ¬ Gx)’ is true iff there’s something in the domain which if F and not G.
+        ◃   Suppose we have an interpretation, I, in which something in the domain is F but not G. Just to give it a name,
+            call that thing ‘Sally’. Then, in the modified interpretation I[x : Sally], ‘ Fx’ will be true and ‘ Gx’ will be false. So
+            ‘¬ Gx’ will be true. So ‘ Fx ∧ ¬ Gx’ will be true on I[x : Sally]. So ‘∃x( Fx ∧ ¬ Gx)’ is true on I.
+        ◃   Suppose on the other hand we have an interpretation, I, in which everything in the domain is either not F or
+            it is G. Then, for every modified interpretation I[x : d ], either ‘ Fx’ is false, or else ‘ Gx’ is true. So, for every
+            modified interpretation I[x : d ], either ‘ Fx’ is false or else ‘¬ Gx’ is false. So, for every modified interpretation,
+            ‘( Fx ∧ ¬ Gx)’ is false. So ‘∃x( Fx ∧ ¬ Gx)’ is false on the interpretation I.
+
+
+      Overlapping Quantifiers
+ 6. Submitted for your approval: if our domain contains only people, and if ‘Lxy’ translates ‘             x   loves     y   ’, then the
+    following four sentences of PL should be translated into English as follows:
+
+                                                   ∀x ∃y Lxy        Everyone loves someone
+                                                   ∃y ∀x Lxy        Someone is loved by everyone
+                                                   ∃y ∀x Lyx        Someone loves everyone
+                                                   ∀x ∃y Lyx        Everyone is loved by someone
+
+ 7. Let’s think each of these through, starting with ‘∀x ∃y Lxy’.
+        ◃   ‘∀x ∃y Lxy’ says that ‘∃y Lxy’ is true no matter who we let ‘x’ refer to.
+        ◃   Let ‘x’ refer to Abelard. Then, ‘∃y Lxy’ says that Abelard loves someone.
+        ◃   ‘∀x ∃y Lxy’ says that this isn’t just true of Abelard—it is true of everyone.
+        ◃   So: ‘∀x ∃y Lxy’ says that everyone loves someone.
+ 8.   Next, consider ‘∃y ∀x Lxy’.
+
+        ◃   ‘∃y ∀x Lxy’ says that ‘∀x Lxy’ is true when we let ‘y’ refer to some particular person.
+        ◃   Let ‘y’ refer to Abelard. Then, ‘∀x Lxy’ says that Abelard is loved by everyone.
+        ◃   ‘∃y ∀x Lxy’ says that this isn’t necessarily true of Abelard—but it’s true of someone.
+        ◃   So, ‘∃y ∀x Lxy’ says that someone is loved by everyone.
+ 9.   Next, consider, ‘∃y ∀x Lyx’.
+
+        ◃   ‘∃y ∀x Lyx’ says that ‘∀x Lyx’ is true when we let ‘y’ refer to some particular person.
+        ◃   Let ‘y’ refer to Abelard. Then, ‘∀x Lyx’ says that Abelard loves everyone.
+        ◃   ‘∃y ∀x Lyx’ says that this isn’t necessarily true of Abelard—but it’s true of someone.
+        ◃   So ‘∃y ∀x Lyx’ says that someone loves everyone.
+
+10.   Finally: ‘∀x ∃y Lyx’.
+        ◃   ‘∀x ∃y Lyx’ says that ‘∃y Lyx’ is true no matter who we let ‘x’ refer to.
+        ◃   Let ‘x refer to Abelard. Then, ‘∃y Lyx’ says that Abelard is loved by someone.
+        ◃   ‘∀x ∃y Lyx’ says that this isn’t just true of Abelard—it’s true of everyone.
+        ◃   So ‘∀x ∃y Lyx’ says that everyone is loved by someone.
+
+
+
+                                                                            128
+
+      J. Dmitri Gallow, Course Materials for Introduction to Logic (2019), p. 128
+
