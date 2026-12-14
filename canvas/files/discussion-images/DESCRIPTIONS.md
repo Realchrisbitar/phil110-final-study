@@ -1,0 +1,7 @@
+# Discussion images: descriptions
+
+- `16944373_Screenshot_2026-09-07_at_12.13.51_AM.png`: Meme. An armored knight with a sword; the top caption reads "Philosophy majors thinking they can avoid math", and the bottom panel shows an arrow hitting the knight, captioned "Predicate logic".
+- `17126744_Zeno_Paradox.png`: Diagram of Zeno's paradox of motion: a runner and a tortoise, where at each stage the runner reaches the tortoise's previous spot while the tortoise has moved ahead, so the gap shrinks without closing.
+- `17213038_Lewis-Carroll-1863.webp`: Black-and-white studio photograph of a seated man in a dark jacket and bow tie, holding a pale object on his lap. No text and no logic content.
+- `17213091_Screenshot_2026-10-22_at_11.54.31_PM.png`: Book page, "Chapter IV: Tweedledum and Tweedledee", with two paragraphs of prose and an engraving of Alice beside two stout twins whose collars read "DUM" and "DEE". No logic content.
+- `17215534_IMG_1661.jpeg`: Hand-drawn comic on graph paper, dated 10/22/2026, titled "Dogs and Cats Part 1" (a person's name in the title is omitted), headed "#1 NOT OR" with the identity ¬(P∨Q) ≡ ¬P∧¬Q. The asker says "Do you have a dog or a cat?" (P∨Q?). The reply is "It is not the case that I have a dog or a cat!" (¬(P∨Q)!). A listener reads it as "he doesn't have a dog... AND he also doesn't have a cat" (¬P∧¬Q). Later a character says to state it as "I don't have a dog AND I don't have a cat!", and the final panel reads "ok... ¬P∧¬Q".

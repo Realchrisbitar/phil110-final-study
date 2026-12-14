@@ -22,16 +22,16 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 | Navigation tabs | 15 | Table below |
 | External tools installed | 58 | Only Gradescope is course-relevant (see tabs) |
 | Gradescope assignments | 0 released | `canvas/gradescope/INDEX.md` |
-| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | `canvas/her-submissions/FEEDBACK.md` (her handwritten scans are kept out of git: they carry her name) |
+| Student's submissions with instructor comments | 13 submissions; comments on PS1, PS2, PS3, PS5 | `canvas/her-submissions/FEEDBACK.md` (her handwritten scans of PS1, PS2, PS3 are kept out of git: they carry her name). The instructor's PS5 key (comment attachment) is in git with a transcription of its handwritten answers: `canvas/her-submissions/PS5_key_answers.md` |
 
 ## Files (73)
 
 | Canvas id | Name | Folder | Original | Text copy |
 |---|---|---|---|---|
 | 16957692 | 2 practices + solutions.pdf | Additional-Exercises | `canvas/files/Additional-Exercises/16957692_2_practices_+_solutions.pdf` | `canvas/text/Additional-Exercises/16957692_2_practices_+_solutions.layout.txt`<br>`canvas/text/Additional-Exercises/16957692_2_practices_+_solutions.txt` |
-| 16852420 | 2.pdf | Slides | `canvas/files/Slides/16852420_2.pdf` | `canvas/text/Slides/16852420_2.txt` |
+| 16852420 | 2.pdf | Slides | `canvas/files/Slides/16852420_2.pdf` | `canvas/text/Slides/16852420_2.txt`<br>`canvas/text/Slides/16852420_2.images.md` |
 | 16989841 | 3 practices + solutions.pdf | Additional-Exercises | `canvas/files/Additional-Exercises/16989841_3_practices_+_solutions.pdf` | `canvas/text/Additional-Exercises/16989841_3_practices_+_solutions.layout.txt`<br>`canvas/text/Additional-Exercises/16989841_3_practices_+_solutions.txt` |
-| 16878154 | 3_revised.pdf | Slides | `canvas/files/Slides/16878154_3_revised.pdf` | `canvas/text/Slides/16878154_3_revised.txt` |
+| 16878154 | 3_revised.pdf | Slides | `canvas/files/Slides/16878154_3_revised.pdf` | `canvas/text/Slides/16878154_3_revised.images.md`<br>`canvas/text/Slides/16878154_3_revised.txt` |
 | 16892520 | 4.pdf | Slides | `canvas/files/Slides/16892520_4.pdf` | `canvas/text/Slides/16892520_4.txt` |
 | 16892816 | 5.pdf | Slides | `canvas/files/Slides/16892816_5.pdf` | `canvas/text/Slides/16892816_5.txt`<br>`canvas/text/Slides/16892816_5.layout.txt` |
 | 16926627 | 6.pdf | Slides | `canvas/files/Slides/16926627_6.pdf` | `canvas/text/Slides/16926627_6.txt` |
@@ -39,7 +39,7 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 | 16852345 | forallxyyc-solutions.pdf | Calgary-Edition-and-Solution | `canvas/files/Calgary-Edition-and-Solution/16852345_forallxyyc-solutions.pdf` | `canvas/text/Calgary-Edition-and-Solution/16852345_forallxyyc-solutions.txt` |
 | 16853235 | forallxyyc.pdf | Calgary-Edition-and-Solution | `canvas/files/Calgary-Edition-and-Solution/16853235_forallxyyc.pdf` | `canvas/text/Calgary-Edition-and-Solution/16853235_forallxyyc.txt` |
 | 16857771 | H1.pdf | Handouts | `canvas/files/Handouts/16857771_H1.pdf` | `canvas/text/Handouts/16857771_H1.txt` |
-| 16854322 | H2.pdf | Handouts | `canvas/files/Handouts/16854322_H2.pdf` | `canvas/text/Handouts/16854322_H2.txt` |
+| 16854322 | H2.pdf | Handouts | `canvas/files/Handouts/16854322_H2.pdf` | `canvas/text/Handouts/16854322_H2.images.md`<br>`canvas/text/Handouts/16854322_H2.txt` |
 | 16872230 | H3_revised (1).pdf | Handouts | `canvas/files/Handouts/16872230_H3_revised_1_.pdf` | `canvas/text/Handouts/16872230_H3_revised_1_.txt` |
 | 16889718 | H4.pdf | Handouts | `canvas/files/Handouts/16889718_H4.pdf` | `canvas/text/Handouts/16889718_H4.txt` |
 | 16893185 | H5.pdf | Handouts | `canvas/files/Handouts/16893185_H5.pdf` | `canvas/text/Handouts/16893185_H5.txt`<br>`canvas/text/Handouts/16893185_H5.layout.txt` |
@@ -59,7 +59,7 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 | 17470789 | H19.pdf | Handouts | `canvas/files/Handouts/17470789_H19.pdf` | `canvas/text/Handouts/17470789_H19.layout.txt`<br>`canvas/text/Handouts/17470789_H19.txt` |
 | 17475148 | H20.pdf | Handouts | `canvas/files/Handouts/17475148_H20.pdf` | `canvas/text/Handouts/17475148_H20.layout.txt`<br>`canvas/text/Handouts/17475148_H20.txt` |
 | 17535966 | H21.pdf | Handouts | `canvas/files/Handouts/17535966_H21.pdf` | `canvas/text/Handouts/17535966_H21.txt` |
-| 17195858 | Midterm Practice.pdf | Exams | `canvas/files/Exams/17195858_Midterm_Practice.pdf` | `canvas/text/Exams/17195858_Midterm_Practice.txt` |
+| 17195858 | Midterm Practice.pdf | Exams | `canvas/files/Exams/17195858_Midterm_Practice.pdf` | `canvas/text/Exams/17195858_Midterm_Practice.txt`<br>`canvas/text/Exams/17195858_Midterm_Practice.images.md` |
 | 17572715 | Midterm_Logic_Challenge (3).pdf | unfiled | `canvas/files/unfiled/17572715_Midterm_Logic_Challenge_3_.pdf` | `canvas/text/unfiled/17572715_Midterm_Logic_Challenge_3_.txt`<br>`canvas/text/unfiled/17572715_Midterm_Logic_Challenge_3_.layout.txt` |
 | 17640044 | Mock Final Key.pdf | Exams | `canvas/files/Exams/17640044_Mock_Final_Key.pdf` | `canvas/text/Exams/17640044_Mock_Final_Key.txt` |
 | 17640045 | Mock Final.pdf | Exams | `canvas/files/Exams/17640045_Mock_Final.pdf` | `canvas/text/Exams/17640045_Mock_Final.txt` |
@@ -77,7 +77,7 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 | 16893196 | Quiz 1 Sample.pdf | Additional-Exercises | `canvas/files/Additional-Exercises/16893196_Quiz_1_Sample.pdf` | `canvas/text/Additional-Exercises/16893196_Quiz_1_Sample.txt` |
 | 16957540 | S8.pdf | Slides | `canvas/files/Slides/16957540_S8.pdf` | `canvas/text/Slides/16957540_S8.txt` |
 | 16983171 | S10.pdf | Slides | `canvas/files/Slides/16983171_S10.pdf` | `canvas/text/Slides/16983171_S10.txt` |
-| 16989850 | S11.pdf | Slides | `canvas/files/Slides/16989850_S11.pdf` | `canvas/text/Slides/16989850_S11.txt` |
+| 16989850 | S11.pdf | Slides | `canvas/files/Slides/16989850_S11.pdf` | `canvas/text/Slides/16989850_S11.images.md`<br>`canvas/text/Slides/16989850_S11.txt` |
 | 17032121 | S12.pdf | Slides | `canvas/files/Slides/17032121_S12.pdf` | `canvas/text/Slides/17032121_S12.layout.txt`<br>`canvas/text/Slides/17032121_S12.txt` |
 | 17063533 | S13.pdf | Slides | `canvas/files/Slides/17063533_S13.pdf` | `canvas/text/Slides/17063533_S13.txt`<br>`canvas/text/Slides/17063533_S13.layout.txt` |
 | 17105347 | S14.pdf | Slides | `canvas/files/Slides/17105347_S14.pdf` | `canvas/text/Slides/17105347_S14.txt`<br>`canvas/text/Slides/17105347_S14.layout.txt` |
@@ -104,7 +104,7 @@ Pulled Dec 14, 2026 through the Canvas REST API in the student's signed-in brows
 
 Duplicates on Canvas (same bytes, kept under each id): ND rules (17156731, 17195887); PS6 Key (17640050, 17640152, 17640159); Mock Final (17640045, 17640155); Mock Final Key (17640044, 17640157); PL3 Syntax (17470787, 17475109); SL Challenge and Midterm Logic Challenge (17572717, 17572715).
 
-Text extraction: `pdftotext -layout`. Files whose PDFs draw ↔ as two glyphs also got a `-raw` copy as the main `.txt` (with ↔ restored by `tools/fix-symbols.ts`) and keep the layout copy as `.layout.txt`. Every PDF had a text layer; no OCR was needed.
+Text extraction: `pdftotext -layout`. Files whose PDFs draw ↔ as two glyphs also got a `-raw` copy as the main `.txt` (with ↔ restored by `tools/fix-symbols.ts`) and keep the layout copy as `.layout.txt`. Every PDF had a text layer. Pictures inside the PDFs (drawn tables, proofs, diagrams) were checked page by page: `canvas/text/IMAGE-AUDIT.md`, with transcriptions in `*.images.md` beside the text copies.
 
 ## Assignments (12)
 
@@ -138,7 +138,7 @@ Text extraction: `pdftotext -layout`. Files whose PDFs draw ↔ as two glyphs al
 
 ## Discussion: Logic Lounge
 
-Opening post by the instructor links the P. D. Magnus lectures and edition (captured in `canvas/external/`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are hidden images embedded in posts, not study material, and were not downloaded.
+Opening post by the instructor links the P. D. Magnus lectures and edition (captured in `canvas/external/`). Four replies: a meme, a Zeno paradox image, a Lewis Carroll note pointing to "Through the Looking Glass" (file 17213102, captured), and a De Morgan illustration. The five reply images (files 16944373, 17126744, 17213038, 17213091, 17215534) are saved in `canvas/files/discussion-images/`; descriptions in `canvas/files/discussion-images/DESCRIPTIONS.md`.
 
 ## Navigation tabs (15)
 
