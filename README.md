@@ -6,9 +6,15 @@ Everything from Canvas for the Emory PHIL 110 (Introduction to Logic, Fall 2026)
 
 ## Option 1: Google Antigravity (recommended)
 
-1. Clone the repo. In Antigravity, ask the agent: "Clone `<repo HTTPS URL>` and open it." Or run `git clone <repo HTTPS URL>` yourself and open the folder. Clone it rather than downloading a ZIP: a clone gets updates, a ZIP does not.
-2. Tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point the agent there automatically and tell it to run `git pull` at the start of every session, so new material shows up on its own.
-3. Your progress is saved in `tutor/progress.md` on your computer. It is never pushed.
+The repo is private: https://github.com/Realchrisbitar/phil110-final-study
+
+1. Get access: the repo owner adds your GitHub account as a collaborator. Accept the email invite (or open github.com/notifications).
+2. Sign in to GitHub on your computer so git can clone a private repo. Easiest: install GitHub Desktop and sign in, or run `gh auth login` if you have the GitHub CLI. (Antigravity's agent can also run `gh auth login` for you and show you the one-time code.)
+3. In Antigravity, open a new workspace and tell the agent: **"Clone https://github.com/Realchrisbitar/phil110-final-study.git and open the folder."** Or run `git clone https://github.com/Realchrisbitar/phil110-final-study.git` in a terminal and open the folder in Antigravity. Clone it rather than downloading a ZIP: a clone gets updates, a ZIP does not.
+4. With the folder open, tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point the agent there and tell it to run `git pull` at the start of every session, so new material shows up on its own.
+5. Your progress is saved in `tutor/progress.md` on your computer. It is never pushed.
+
+No time for setup? Download the ZIP from the repo page (Code > Download ZIP), unzip it, open the folder in Antigravity, and do step 4. You will not get updates that way.
 
 ## Option 2: Claude Code
 
