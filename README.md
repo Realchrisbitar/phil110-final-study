@@ -51,7 +51,7 @@ Clone or download the repo, give Cowork the folder, and say: "Follow PROJECT-INS
 | `canvas/text/` | Text copies of every course file (handouts, slides, exams, problem sets and keys, textbooks) |
 | `canvas/files/` | The original PDFs |
 | `canvas/api/` | Raw Canvas data (announcements, assignments, files, syllabus) with student ids removed |
-| `canvas/external/` | Public links from Canvas (the Magnus edition, his syllabus, his YouTube lecture list and captions) |
+| `canvas/external/` | Public links from Canvas (the Magnus edition, his syllabus, his YouTube lecture list; recordings excluded by request) |
 | `canvas/COVERAGE.md` | What was taken from Canvas and where it is |
 | `tutor/progress.md` | Your progress (empty to start) |
 | `tools/` | Small scripts used to build the repo |

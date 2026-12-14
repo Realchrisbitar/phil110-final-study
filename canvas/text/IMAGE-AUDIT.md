@@ -111,3 +111,7 @@ Truth tables, natural-deduction proof boxes and grid lines are often drawn as ve
 - The `Exams/17195858_Midterm_Practice` page 4 bar placement for options (b) and (c) is the least certain reading. Check the original PDF.
 - The key for Midterm Q11 is not in the files I scanned.
 - Slide numbers differ from PDF page numbers. The `.images.md` files use PDF page numbers and give slide numbers in brackets.
+
+## Second pass: vector-drawn pages
+
+A second scan listed every page (outside the textbooks) with under 120 text characters and more than 15 vector paths: 1,243 pages, almost all slide builds (one slide revealed step by step). Spot checks rendered the six pages with the most drawing (S11 pp. 94-99, truth tables) and a sparse S20 page (p. 20, "∃zHz → Fa"). In every case the text layer holds all the symbols and table values; the vector paths are table rules, header bars and colour highlights. What the text copies lose: colour (S11 marks the rows that matter in orange) and boxes around main-operator columns. No content-bearing vector diagram was found. Pages not individually viewed: the rest of the 1,243.

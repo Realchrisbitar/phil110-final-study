@@ -162,4 +162,4 @@ Opening post by the instructor links the P. D. Magnus lectures and edition (capt
 
 ## External links found on Canvas
 
-See `canvas/external/INDEX.md`: the Magnus forall x PDF, his syllabus, his homepage, his YouTube playlists (all video titles listed; YouTube's bot check blocked most caption downloads, 2 of 31 topic videos have captions), the Zoom link for Nov 24 (not followed), and an anonymous class poll (Google Form, title only, not opened or filled).
+See `canvas/external/INDEX.md`: the Magnus forall x PDF, his syllabus, his homepage, his YouTube lecture playlists (**recordings: excluded by request**; titles and links listed only, no media or transcripts), the Zoom link for Nov 24 (not followed), and an anonymous class poll (Google Form, title only, not opened or filled).
